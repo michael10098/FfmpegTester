@@ -1,0 +1,43 @@
+﻿@model IEnumerable<FfmpegTester.Models.HardwareInfoModel>
+
+<script type="text/javascript" src="https://code.jquery.com/jquery-1.7.1.min.js"></script>
+
+@{
+    await Html.RenderPartialAsync("_Style");
+}
+
+<h1>CPU Load and Temperature</h1>
+
+<p>These values are refreshed every 15 seconds.</p>
+
+<div id="dvCPU">
+    <table>
+        <tr class="rowcolor">
+            <td>Hardware</td>
+            <td>Subhardware</td>
+            <td>Name</td>
+            <td>Type</td>
+            <td>Value</td>
+        </tr>
+
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>@item.Hardware</td>
+                <td>@item.Subhardware</td>
+                <td>@item.Name</td>
+                <td>@item.Type</td>
+                <td>@item.Value</td>
+            </tr>
+        }
+    </table>
+</div>
+
+<script>
+    const intervalID = setInterval(refreshCPU, 15000);
+
+    function refreshCPU()
+    {
+        $("#dvCPU").load(location.href + " #dvCPU");
+    }
+</script>

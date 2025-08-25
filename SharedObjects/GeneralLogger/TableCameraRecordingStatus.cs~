@@ -1,0 +1,58 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace SharedObjects.GeneralLogger
+{
+    class TableCameraRecordingStatus : Table
+    {
+        public TableCameraRecordingStatus(
+            byte[] nVRGuid,
+            string nVRIPAddress,
+            string nVRName,
+        public int UTCLastChanged { get; set; }
+        public int Recording { get; set; }
+        public int RecordingGaps { get; set; }
+        public double AverageStorageGBytesPerDay { get; set; }
+        public double DaysRecording { get; set; }
+        public double DaysRecordingConfigured { get; set; }
+        public double DaysThumbnailRetention { get; set; }
+        public int ThumbnailWidth { get; set; }
+        public int ThumbnailHeight { get; set; }
+        public double ThumbnailSecondsPerFrame { get; set; }
+        public double TotalGBytesPerDay { get; set; }
+        {
+            NVRGuid = nVRGuid;
+            NVRIPAddress = nVRIPAddress;
+            NVRName = nVRName;
+            Connected = connected;
+        }
+
+        /// <summary>
+        /// This table has an autoincrement ID.
+        /// </summary>
+        /// <returns></returns>
+        override public bool TableHasID() { return false; }
+
+        /// <summary>
+        /// The time the record id that corresponds to the TableRecord.
+        /// </summary>
+        public long Record_ID { get; set; }
+        public byte[] NVRGuid { get; set; }
+        public string NVRIPAddress { get; set; }
+        public string NVRName { get; set; }
+        public int UTCLastChanged { get; set; }
+        public int Recording { get; set; }
+        public int RecordingGaps { get; set; }
+        public double AverageStorageGBytesPerDay { get; set; }
+        public double DaysRecording { get; set; }
+        public double DaysRecordingConfigured { get; set; }
+        public double DaysThumbnailRetention { get; set; }
+        public int ThumbnailWidth { get; set; }
+        public int ThumbnailHeight { get; set; }
+        public double ThumbnailSecondsPerFrame { get; set; }
+        public double TotalGBytesPerDay { get; set; }
+    }
+}

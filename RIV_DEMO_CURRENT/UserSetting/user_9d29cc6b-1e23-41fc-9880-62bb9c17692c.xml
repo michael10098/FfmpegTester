@@ -1,0 +1,150 @@
+<?xml version="1.0"?>
+<UserSetting xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <UserName>administrator</UserName>
+  <UserGuid>9d29cc6b-1e23-41fc-9880-62bb9c17692c</UserGuid>
+  <MapWindowSettings />
+  <DisplayWindowSettings>
+    <DisplayWindowSetting>
+      <Index>0</Index>
+      <Name />
+      <Visible>true</Visible>
+      <DisplayWindowRectangle>
+        <Location>
+          <X>182</X>
+          <Y>182</Y>
+        </Location>
+        <Size>
+          <Width>1820</Width>
+          <Height>1030</Height>
+        </Size>
+        <X>182</X>
+        <Y>182</Y>
+        <Width>1820</Width>
+        <Height>1030</Height>
+      </DisplayWindowRectangle>
+      <PaneLayout>
+        <Rows>2</Rows>
+        <Columns>2</Columns>
+        <LeftPaneView>false</LeftPaneView>
+      </PaneLayout>
+      <PanePositions />
+      <AspectRatioState>Normal</AspectRatioState>
+    </DisplayWindowSetting>
+    <DisplayWindowSetting>
+      <Index>1</Index>
+      <Name />
+      <Visible>false</Visible>
+      <DisplayWindowRectangle>
+        <Location>
+          <X>208</X>
+          <Y>208</Y>
+        </Location>
+        <Size>
+          <Width>1820</Width>
+          <Height>1030</Height>
+        </Size>
+        <X>208</X>
+        <Y>208</Y>
+        <Width>1820</Width>
+        <Height>1030</Height>
+      </DisplayWindowRectangle>
+      <PaneLayout>
+        <Rows>2</Rows>
+        <Columns>2</Columns>
+        <LeftPaneView>false</LeftPaneView>
+      </PaneLayout>
+      <PanePositions />
+      <AspectRatioState>Normal</AspectRatioState>
+    </DisplayWindowSetting>
+    <DisplayWindowSetting>
+      <Index>2</Index>
+      <Name />
+      <Visible>false</Visible>
+      <DisplayWindowRectangle>
+        <Location>
+          <X>234</X>
+          <Y>234</Y>
+        </Location>
+        <Size>
+          <Width>1820</Width>
+          <Height>1030</Height>
+        </Size>
+        <X>234</X>
+        <Y>234</Y>
+        <Width>1820</Width>
+        <Height>1030</Height>
+      </DisplayWindowRectangle>
+      <PaneLayout>
+        <Rows>2</Rows>
+        <Columns>2</Columns>
+        <LeftPaneView>false</LeftPaneView>
+      </PaneLayout>
+      <PanePositions />
+      <AspectRatioState>Normal</AspectRatioState>
+    </DisplayWindowSetting>
+    <DisplayWindowSetting>
+      <Index>3</Index>
+      <Name />
+      <Visible>false</Visible>
+      <DisplayWindowRectangle>
+        <Location>
+          <X>52</X>
+          <Y>52</Y>
+        </Location>
+        <Size>
+          <Width>1820</Width>
+          <Height>1030</Height>
+        </Size>
+        <X>52</X>
+        <Y>52</Y>
+        <Width>1820</Width>
+        <Height>1030</Height>
+      </DisplayWindowRectangle>
+      <PaneLayout>
+        <Rows>2</Rows>
+        <Columns>2</Columns>
+        <LeftPaneView>false</LeftPaneView>
+      </PaneLayout>
+      <PanePositions />
+      <AspectRatioState>Normal</AspectRatioState>
+    </DisplayWindowSetting>
+  </DisplayWindowSettings>
+  <DisplayWindowPreConfigurations />
+  <AlarmWindowSettings>
+    <AlarmWindowSetting>
+      <Index>0</Index>
+      <Visible>true</Visible>
+      <AlarmWindowRectangle>
+        <Location>
+          <X>182</X>
+          <Y>182</Y>
+        </Location>
+        <Size>
+          <Width>1820</Width>
+          <Height>1030</Height>
+        </Size>
+        <X>182</X>
+        <Y>182</Y>
+        <Width>1820</Width>
+        <Height>1030</Height>
+      </AlarmWindowRectangle>
+      <PaneLayout>
+        <Rows>3</Rows>
+        <Columns>4</Columns>
+        <LeftPaneView>false</LeftPaneView>
+      </PaneLayout>
+      <AspectRatioState>Normal</AspectRatioState>
+    </AlarmWindowSetting>
+  </AlarmWindowSettings>
+  <BuildingMapWindowSettings />
+  <UserLocations />
+  <DrawCameraCoverageArea>false</DrawCameraCoverageArea>
+  <DrawGeoSpaceArea>false</DrawGeoSpaceArea>
+  <MapCenterLatitude>37.7473378968593</MapCenterLatitude>
+  <MapCenterLongitude>-97.61884285501</MapCenterLongitude>
+  <MapRange>5647164.7058823528</MapRange>
+  <DetectEventTimeout>600</DetectEventTimeout>
+  <PotentialDetectEventTimeout>300</PotentialDetectEventTimeout>
+  <PTZType>PTZMouse</PTZType>
+  <LastIncidentExportNameSelected>DEMO LIBRARY</LastIncidentExportNameSelected>
+</UserSetting>

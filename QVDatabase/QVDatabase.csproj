@@ -1,0 +1,129 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="12.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>8.0.30703</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{8E7E3B68-69C3-431A-874C-0F2A15DBAE18}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>QVDatabase</RootNamespace>
+    <AssemblyName>QVDatabase</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Security" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="AlarmEntry.cs" />
+    <Compile Include="AlarmScheduleProfile\AlarmScheduleProfile.cs" />
+    <Compile Include="AlarmScheduleProfile\AlarmScheduleProfiles.cs" />
+    <Compile Include="AlarmScheduleProfile\WeekOfMonthSchedule.cs" />
+    <Compile Include="AlarmScheduleProfile\MonthlySchedule.cs" />
+    <Compile Include="AlarmScheduleProfile\Period.cs" />
+    <Compile Include="AlarmScheduleProfile\RepeatingSchedule.cs" />
+    <Compile Include="AlarmScheduleProfile\AlarmSchedule.cs" />
+    <Compile Include="AlarmScheduleProfile\SimpleRepeatingSchedule.cs" />
+    <Compile Include="AlarmScheduleProfile\SingleSchedule.cs" />
+    <Compile Include="AlarmScheduleProfile\WeeklySchedule.cs" />
+    <Compile Include="AlarmScheduleProfile\YearlySchedule.cs" />
+    <Compile Include="AlarmSettings.cs" />
+    <Compile Include="ApplianceLocation.cs" />
+    <Compile Include="Building.cs" />
+    <Compile Include="BuildingMap.cs" />
+    <Compile Include="Buildings.cs" />
+    <Compile Include="Camera.cs" />
+    <Compile Include="CameraOrSitePermission.cs" />
+    <Compile Include="CameraSpecification.cs" />
+    <Compile Include="CameraSpecifications.cs" />
+    <Compile Include="CameraSystem.cs" />
+    <Compile Include="CameraSystems.cs" />
+    <Compile Include="Connection.cs" />
+    <Compile Include="Cryptography.cs" />
+    <Compile Include="Database.cs" />
+    <Compile Include="EmailAddresses.cs" />
+    <Compile Include="Exists.cs" />
+    <Compile Include="FileWatcherHandler.cs" />
+    <Compile Include="FolderLocations.cs" />
+    <Compile Include="FusionCameraParameters.cs" />
+    <Compile Include="Fusions.cs" />
+    <Compile Include="GeoSpaceActions.cs" />
+    <Compile Include="GeoSpaces.cs" />
+    <Compile Include="GlobalLocation.cs" />
+    <Compile Include="GlobalLocations.cs" />
+    <Compile Include="Group.cs" />
+    <Compile Include="Groups.cs" />
+    <Compile Include="IPermissions.cs" />
+    <Compile Include="LatLng.cs" />
+    <Compile Include="LoadCameraSpecifications.cs" />
+    <Compile Include="LoadQVDatabase.cs" />
+    <Compile Include="MapSettings.cs" />
+    <Compile Include="NTPServers.cs" />
+    <Compile Include="NVRCameraParameters.cs" />
+    <Compile Include="NVRs.cs" />
+    <Compile Include="OdbcLocations.cs" />
+    <Compile Include="PaneLayout.cs" />
+    <Compile Include="PaneLayouts.cs" />
+    <Compile Include="PermissionCalculator\CameraSystemPB.cs" />
+    <Compile Include="PermissionCalculator\CameraSystemsPB.cs" />
+    <Compile Include="PermissionCalculator\PermissionCalculator.cs" />
+    <Compile Include="PermissionCalculator\SitePB.cs" />
+    <Compile Include="PermissionCalculator\UserVerification.cs" />
+    <Compile Include="Preset.cs" />
+    <Compile Include="PrivacyMask.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="RSA1024Util.cs" />
+    <Compile Include="Site.cs" />
+    <Compile Include="SMTPSettings.cs" />
+    <Compile Include="User.cs" />
+    <Compile Include="UserOrGroupPermission.cs" />
+    <Compile Include="Users.cs" />
+    <Compile Include="NetworkNodes.cs" />
+    <Compile Include="UserSetting\AlarmWindowSetting.cs" />
+    <Compile Include="UserSetting\BuildingMapWindowSetting.cs" />
+    <Compile Include="UserSetting\DisplayWindowSetting.cs" />
+    <Compile Include="UserSetting\MapWindowSetting.cs" />
+    <Compile Include="UserSetting\PanePosition.cs" />
+    <Compile Include="UserSetting\UserLocation.cs" />
+    <Compile Include="UserSetting\UserSetting.cs" />
+    <Compile Include="UserSetting\UserSettingHandler.cs" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

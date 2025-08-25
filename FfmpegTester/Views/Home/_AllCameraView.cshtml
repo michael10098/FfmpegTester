@@ -1,0 +1,66 @@
+﻿@{
+    ViewData["Title"] = "Index";
+}
+
+<script type="text/javascript" src="https://code.jquery.com/jquery-1.7.1.min.js"></script>
+
+@{
+    await Html.RenderPartialAsync("_Style");
+}
+
+<h2>Cameras</h2>
+
+<input type="button" value="Refresh" onclick="refreshCameras();">
+
+<div id="dvCameras">
+    @{
+        await Html.RenderPartialAsync("_Cameras");
+    }
+</div>
+
+<form action="/">
+    <input type="submit" value="Back" />
+</form>
+
+<form action="/home/Codec">
+    <input type="submit" value="Codec" />
+</form>
+
+<script>
+    function startCamera(guidString, quality)
+    {
+        httpGetAsync(
+            "StartCamera?cameraGuidString=" + guidString + "&quality=" + quality,
+            startOrStopCompleted);
+    }
+
+    function stopCamera(guidString, quality)
+    {
+        httpGetAsync(
+            "StopCamera?cameraGuidString=" + guidString + "&quality=" + quality,
+            startOrStopCompleted);
+    }
+
+    function startOrStopCompleted(responseText)
+    {
+        setTimeout(function() {
+            refreshCameras();
+        }, 1000);
+    }
+
+    function refreshCameras()
+    {
+        $("#dvCameras").load(window.location.href + " #dvCameras");
+    }
+
+    function httpGetAsync(theUrl, callback)
+    {
+        var xmlHttp = new XMLHttpRequest();
+        xmlHttp.onreadystatechange = function()
+        {
+            callback(xmlHttp.responseText);
+        }
+        xmlHttp.open("GET", theUrl, true); // true for asynchronous
+        xmlHttp.send(null);
+    }
+</script>

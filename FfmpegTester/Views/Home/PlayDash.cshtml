@@ -1,0 +1,47 @@
+﻿@model FfmpegTester.Models.PlayerModel
+
+<!doctype html>
+<html>
+<head>
+    <title>@Model.CameraName</title>
+    <style>
+        video {
+            width: 1280px;
+            height: 720px;
+        }
+    </style>
+</head>
+<body>
+    <div>
+        <video id="videoPlayer" controls autoplay></video>
+    </div>
+    <script src="https://cdn.dashjs.org/latest/dash.all.min.js"></script>
+    <script>
+        (function(){
+            var url = "/FfmpegOutput/@Model.CameraPath/output.mpd";
+            var player = dashjs.MediaPlayer().create();
+            player.initialize(document.querySelector("#videoPlayer"), url, true);
+
+            // Update settings for LL-DASH
+            player.updateSettings({
+                streaming: {
+                    delay: {
+                        liveDelay: 6
+                    },
+                    liveCatchup: {
+                        enabled: true,
+                        maxDrift: 0,
+                        playbackRate: {
+                            min: -0.1,
+                            max: 0.1
+                        },
+                        mode: "liveCatchupModeDefault"
+                    },
+                }
+            });
+
+            player.play();
+        })();
+    </script>
+</body>
+</html>

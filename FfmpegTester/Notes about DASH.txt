@@ -1,0 +1,94 @@
+﻿..\..\..\ffmpeg\ffmpeg.exe -rtsp_transport tcp -i "rtsp://NVR:NVRr3c0rd@10.230.50.67/Mobile/media.smp" -c:v copy -c:a copy -ldash 1 -streaming 1 -use_template 1 -use_timeline 1 -adaptation_sets "id=0,streams=v id=1,streams=a" -seg_duration 4 -frag_duration 1 -frag_type duration -utc_timing_url "https://time.akamai.com/?iso" -window_size 30 -extra_window_size 30 -remove_at_exit 1 output.mpd
+
+<!doctype html>
+<html>
+<head>
+    <title>Dash</title>
+    <style>
+        video {
+            width: 1280px;
+            height: 720px;
+        }
+    </style>
+</head>
+<body>
+    <div>
+        <video id="videoPlayer" controls autoplay></video>
+    </div>
+    <script src="https://cdn.dashjs.org/latest/dash.all.min.js"></script>
+    <script>
+        (function(){
+            var url = "/FfmpegOutput/temp/output.mpd";
+            var player = dashjs.MediaPlayer().create();
+            player.initialize(document.querySelector("#videoPlayer"), url, true);
+
+            // Update settings for LL-DASH
+            player.updateSettings({
+                streaming: {
+                    delay: {
+                        liveDelay: 3
+                    },
+                    liveCatchup: {
+                        enabled: true,
+                        maxDrift: 0,
+                        playbackRate: {
+                            min: -0.1,
+                            max: 0.1
+                        },
+                        mode: "liveCatchupModeDefault"
+                    },
+                }
+            });
+
+            player.play();
+        })();
+    </script>
+</body>
+</html>
+
+..\..\..\ffmpeg\ffmpeg.exe -rtsp_transport tcp -i "rtsp://NVR:NVRr3c0rd@10.230.50.67/Mobile/media.smp" -c:v copy -c:a copy -ldash 1 -streaming 1 -use_template 1 -use_timeline 1 -adaptation_sets "id=0,streams=v id=1,streams=a" -seg_duration 2 -frag_duration 1 -frag_type duration -utc_timing_url "https://time.akamai.com/?iso" -window_size 30 -extra_window_size 30 -remove_at_exit 1 output.mpd
+<!doctype html>
+<html>
+<head>
+    <title>Dash</title>
+    <style>
+        video {
+            width: 1280px;
+            height: 720px;
+        }
+    </style>
+</head>
+<body>
+    <div>
+        <video id="videoPlayer" controls autoplay></video>
+    </div>
+    <script src="https://cdn.dashjs.org/latest/dash.all.min.js"></script>
+    <script>
+        (function(){
+            var url = "/FfmpegOutput/temp/output.mpd";
+            var player = dashjs.MediaPlayer().create();
+            player.initialize(document.querySelector("#videoPlayer"), url, true);
+
+            // Update settings for LL-DASH
+            player.updateSettings({
+                streaming: {
+                    delay: {
+                        liveDelay: 6
+                    },
+                    liveCatchup: {
+                        enabled: true,
+                        maxDrift: 0,
+                        playbackRate: {
+                            min: -0.1,
+                            max: 0.1
+                        },
+                        mode: "liveCatchupModeDefault"
+                    },
+                }
+            });
+
+            player.play();
+        })();
+    </script>
+</body>
+</html>

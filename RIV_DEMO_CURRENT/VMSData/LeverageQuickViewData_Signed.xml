@@ -1,0 +1,4137 @@
+<Database xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <SystemName>Leverage Riverside Demo</SystemName>
+  <SystemGuid>52ee7971-b1dd-42d7-aa7c-cfc2b2697ec3</SystemGuid>
+  <RevisionNumber>535</RevisionNumber>
+  <ApprovalUserGuid>5c5258aa-e981-41c1-99be-e4cf2278f0d3</ApprovalUserGuid>
+  <ApprovalUserDate>2025-06-17T16:37:19.7008543Z</ApprovalUserDate>
+  <AllowRemoveAlarms>true</AllowRemoveAlarms>
+  <AlarmCameraActionHoldOff>0</AlarmCameraActionHoldOff>
+  <InterviewCaseNumberMask>00-000000</InterviewCaseNumberMask>
+  <AllowFourViewWindows>true</AllowFourViewWindows>
+  <Buildings>
+    <BuildingList>
+      <Building>
+        <Latitude>34.0026146391943</Latitude>
+        <Longitude>-117.340282201767</Longitude>
+        <GUID>9d5fb748-4a2f-4e59-b240-2ade9f78aecb</GUID>
+        <Name>Leverage Information Systems3</Name>
+        <Address>1159 Iowa Avenue, Suite I, Riverside, CA 92507</Address>
+        <BuildingCameras />
+        <BuildingCameraGUIDs>
+          <guid>26aaed92-5a78-4846-903a-5c5c2ba7cfe7</guid>
+          <guid>4af47376-1ae2-4294-8565-08d88b544119</guid>
+          <guid>2e9b5e92-4bdb-487c-a2fa-dda4635cba1a</guid>
+          <guid>542efc9d-1662-4068-9912-2e56ef96c855</guid>
+          <guid>d7e1b6e0-e4e7-4a4d-9515-a0a30dfab6a7</guid>
+          <guid>07bc61a1-bf8e-4210-894d-ad1eee45e294</guid>
+          <guid>9be05bfc-67ff-4c16-879e-c5de07a42a6a</guid>
+          <guid>04910083-a623-4204-853a-58c8acb290f4</guid>
+          <guid>c7e9d4c8-9f48-42ac-bc25-da9feaf3c821</guid>
+        </BuildingCameraGUIDs>
+        <BuildingMaps>
+          <BuildingMap>
+            <Name>Leverage Riverside</Name>
+            <Filename>Riverside Floorplan 082417.PNG</Filename>
+            <MapLinks>
+              <MapLink>
+                <LinkTo>9be05bfc-67ff-4c16-879e-c5de07a42a6a</LinkTo>
+                <LinkType>LINK_TYPE_CAMERA</LinkType>
+                <XPos>170</XPos>
+                <YPos>212</YPos>
+                <BackgroundColor>#0000FF</BackgroundColor>
+              </MapLink>
+              <MapLink>
+                <LinkTo>26aaed92-5a78-4846-903a-5c5c2ba7cfe7</LinkTo>
+                <LinkType>LINK_TYPE_CAMERA</LinkType>
+                <XPos>199</XPos>
+                <YPos>198</YPos>
+                <BackgroundColor>#FFFF80</BackgroundColor>
+              </MapLink>
+              <MapLink>
+                <LinkTo>4af47376-1ae2-4294-8565-08d88b544119</LinkTo>
+                <LinkType>LINK_TYPE_CAMERA</LinkType>
+                <XPos>579</XPos>
+                <YPos>651</YPos>
+                <BackgroundColor>#FFFF80</BackgroundColor>
+              </MapLink>
+              <MapLink>
+                <LinkTo>4af47376-1ae2-4294-8565-08d88b544119</LinkTo>
+                <LinkType>LINK_TYPE_CAMERA</LinkType>
+                <XPos>608</XPos>
+                <YPos>197</YPos>
+                <BackgroundColor>#FFFF80</BackgroundColor>
+              </MapLink>
+              <MapLink>
+                <LinkTo>d7e1b6e0-e4e7-4a4d-9515-a0a30dfab6a7</LinkTo>
+                <LinkType>LINK_TYPE_CAMERA</LinkType>
+                <XPos>706</XPos>
+                <YPos>188</YPos>
+                <BackgroundColor>#00FF80</BackgroundColor>
+              </MapLink>
+              <MapLink>
+                <LinkTo>07bc61a1-bf8e-4210-894d-ad1eee45e294</LinkTo>
+                <LinkType>LINK_TYPE_CAMERA</LinkType>
+                <XPos>571</XPos>
+                <YPos>190</YPos>
+                <BackgroundColor>#0000FF</BackgroundColor>
+              </MapLink>
+              <MapLink>
+                <LinkTo>bc640505-8f21-4672-9917-4d51350b2a43</LinkTo>
+                <LinkType>LINK_TYPE_CAMERA</LinkType>
+                <XPos>459</XPos>
+                <YPos>587</YPos>
+                <BackgroundColor>#FF0000</BackgroundColor>
+              </MapLink>
+              <MapLink>
+                <LinkTo>04910083-a623-4204-853a-58c8acb290f4</LinkTo>
+                <LinkType>LINK_TYPE_CAMERA</LinkType>
+                <XPos>491</XPos>
+                <YPos>440</YPos>
+                <BackgroundColor>#FF8000</BackgroundColor>
+              </MapLink>
+              <MapLink>
+                <LinkTo>5fdf1c6f-0745-4ee7-8a1a-c80890c6825e</LinkTo>
+                <LinkType>LINK_TYPE_CAMERA</LinkType>
+                <XPos>709</XPos>
+                <YPos>539</YPos>
+                <BackgroundColor>#0000FF</BackgroundColor>
+              </MapLink>
+              <MapLink>
+                <LinkTo>c7e9d4c8-9f48-42ac-bc25-da9feaf3c821</LinkTo>
+                <LinkType>LINK_TYPE_CAMERA</LinkType>
+                <XPos>665</XPos>
+                <YPos>601</YPos>
+                <BackgroundColor>#00FF80</BackgroundColor>
+              </MapLink>
+              <MapLink>
+                <LinkTo>5e9c2a94-8b21-45cd-bf16-9f14a4315452</LinkTo>
+                <LinkType>LINK_TYPE_CAMERA</LinkType>
+                <XPos>579</XPos>
+                <YPos>475</YPos>
+                <BackgroundColor>LightGrey</BackgroundColor>
+              </MapLink>
+              <MapLink>
+                <LinkTo>c1439a9c-09f8-4a48-bebf-b32ee32d17d3</LinkTo>
+                <LinkType>LINK_TYPE_CAMERA</LinkType>
+                <XPos>517</XPos>
+                <YPos>274</YPos>
+                <BackgroundColor>LightGrey</BackgroundColor>
+              </MapLink>
+              <MapLink>
+                <LinkTo>cc7572a6-f7c2-4126-9dc4-95a24275f2fb</LinkTo>
+                <LinkType>LINK_TYPE_CAMERA</LinkType>
+                <XPos>514</XPos>
+                <YPos>309</YPos>
+                <BackgroundColor>LightGrey</BackgroundColor>
+              </MapLink>
+            </MapLinks>
+          </BuildingMap>
+        </BuildingMaps>
+      </Building>
+      <Building>
+        <Latitude>47.764497124756</Latitude>
+        <Longitude>-122.155359387545</Longitude>
+        <GUID>76bfd921-5828-4bde-850e-997382425c07</GUID>
+        <Name>Leverage Corporate Office</Name>
+        <Address />
+        <BuildingCameras />
+        <BuildingCameraGUIDs />
+        <BuildingMaps>
+          <BuildingMap>
+            <Name>Corporate Office</Name>
+            <Filename>Leverage Corporate Office.jpg</Filename>
+            <MapLinks />
+          </BuildingMap>
+        </BuildingMaps>
+      </Building>
+    </BuildingList>
+  </Buildings>
+  <CameraSystems>
+    <CameraSystemList>
+      <CameraSystem>
+        <CameraItem>
+          <Latitude>0</Latitude>
+          <Longitude>0</Longitude>
+          <GUID>759b5477-9b23-4fef-a0d7-76f19891305f</GUID>
+          <Name>Test Camera 1 - OLD</Name>
+          <ThreeDigitID>0</ThreeDigitID>
+          <IPAddress>10.230.50.105</IPAddress>
+          <VideoChannel>1</VideoChannel>
+          <CameraType>CAMERA_TYPE_SAMSUNG_SUNAPI</CameraType>
+          <Username>admin</Username>
+          <PasswordHash>3BYC0+c3LEC5O3LP3YPc9T9o40ifUCL9</PasswordHash>
+          <StreamURL />
+          <Indoor>false</Indoor>
+          <RealTime>true</RealTime>
+          <Range>0</Range>
+          <HasMicrophone>true</HasMicrophone>
+          <HasSpeaker>false</HasSpeaker>
+          <HasPTZ>false</HasPTZ>
+          <HasALPR>false</HasALPR>
+          <HasFusion>false</HasFusion>
+          <PTZType />
+          <PrivacyMaskList />
+        </CameraItem>
+        <PresetList />
+        <CameraCoverageList />
+        <Permissions>
+          <CameraOrSitePermission>
+            <UserOrGroupName>Johnny User</UserOrGroupName>
+            <SettingType>SETTING_TYPE_USER</SettingType>
+            <PermissionBitsDeny>0</PermissionBitsDeny>
+            <PermissionBitsAllow>1024</PermissionBitsAllow>
+          </CameraOrSitePermission>
+        </Permissions>
+        <AlarmEntryList />
+      </CameraSystem>
+      <CameraSystem>
+        <CameraItem>
+          <Latitude>0</Latitude>
+          <Longitude>0</Longitude>
+          <GUID>ca159e3d-6f86-4afb-a9be-614f34cd6149</GUID>
+          <Name>Test Camera 2 - OLD</Name>
+          <ThreeDigitID>0</ThreeDigitID>
+          <IPAddress>10.230.50.105</IPAddress>
+          <VideoChannel>2</VideoChannel>
+          <CameraType>CAMERA_TYPE_SAMSUNG_SUNAPI</CameraType>
+          <Username>admin</Username>
+          <PasswordHash>3BYC0+c3LEC5O3LP3YPc9T9o40ifUCL9</PasswordHash>
+          <StreamURL />
+          <Indoor>false</Indoor>
+          <RealTime>true</RealTime>
+          <Range>0</Range>
+          <HasMicrophone>false</HasMicrophone>
+          <HasSpeaker>false</HasSpeaker>
+          <HasPTZ>false</HasPTZ>
+          <HasALPR>false</HasALPR>
+          <HasFusion>false</HasFusion>
+          <PTZType />
+          <PrivacyMaskList />
+        </CameraItem>
+        <PresetList />
+        <CameraCoverageList />
+        <Permissions>
+          <CameraOrSitePermission>
+            <UserOrGroupName>Johnny User</UserOrGroupName>
+            <SettingType>SETTING_TYPE_USER</SettingType>
+            <PermissionBitsDeny>0</PermissionBitsDeny>
+            <PermissionBitsAllow>1024</PermissionBitsAllow>
+          </CameraOrSitePermission>
+        </Permissions>
+        <AlarmEntryList />
+      </CameraSystem>
+    </CameraSystemList>
+    <SiteList>
+      <Site>
+        <Name>Leverage Information Systems</Name>
+        <SiteType>SITE_TYPE_BUSINESSPARK</SiteType>
+        <CameraSystemList />
+        <Permissions>
+          <CameraOrSitePermission>
+            <UserOrGroupName>Tom.Hasslebeck</UserOrGroupName>
+            <SettingType>SETTING_TYPE_USER</SettingType>
+            <PermissionBitsDeny>1835008</PermissionBitsDeny>
+            <PermissionBitsAllow>0</PermissionBitsAllow>
+          </CameraOrSitePermission>
+          <CameraOrSitePermission>
+            <UserOrGroupName>keith.rhodes</UserOrGroupName>
+            <SettingType>SETTING_TYPE_USER</SettingType>
+            <PermissionBitsDeny>135266304</PermissionBitsDeny>
+            <PermissionBitsAllow>786432</PermissionBitsAllow>
+          </CameraOrSitePermission>
+          <CameraOrSitePermission>
+            <UserOrGroupName>Jen.Hasselbeck</UserOrGroupName>
+            <SettingType>SETTING_TYPE_USER</SettingType>
+            <PermissionBitsDeny>135266304</PermissionBitsDeny>
+            <PermissionBitsAllow>786432</PermissionBitsAllow>
+          </CameraOrSitePermission>
+          <CameraOrSitePermission>
+            <UserOrGroupName>Johnny User</UserOrGroupName>
+            <SettingType>SETTING_TYPE_USER</SettingType>
+            <PermissionBitsDeny>996</PermissionBitsDeny>
+            <PermissionBitsAllow>16</PermissionBitsAllow>
+          </CameraOrSitePermission>
+          <CameraOrSitePermission>
+            <UserOrGroupName>Luke LeBlond</UserOrGroupName>
+            <SettingType>SETTING_TYPE_USER</SettingType>
+            <PermissionBitsDeny>896</PermissionBitsDeny>
+            <PermissionBitsAllow>1</PermissionBitsAllow>
+          </CameraOrSitePermission>
+          <CameraOrSitePermission>
+            <UserOrGroupName>Evelin Sosa</UserOrGroupName>
+            <SettingType>SETTING_TYPE_USER</SettingType>
+            <PermissionBitsDeny>1</PermissionBitsDeny>
+            <PermissionBitsAllow>0</PermissionBitsAllow>
+          </CameraOrSitePermission>
+        </Permissions>
+        <SiteList>
+          <Site>
+            <Name>Hallways</Name>
+            <SiteType>SITE_TYPE_BUSINESSPARK</SiteType>
+            <CameraSystemList>
+              <CameraSystem>
+                <CameraItem>
+                  <Latitude>34.0024527410026</Latitude>
+                  <Longitude>-117.340248217836</Longitude>
+                  <GUID>d6930040-9b3c-4ad2-a868-f467baef44ab</GUID>
+                  <Name>Bosch IP Starlite Dome - test</Name>
+                  <ThreeDigitID>0</ThreeDigitID>
+                  <IPAddress>10.230.50.69</IPAddress>
+                  <VideoChannel>1</VideoChannel>
+                  <CameraType>CAMERA_TYPE_BOSCH</CameraType>
+                  <Username>service</Username>
+                  <PasswordHash>Ktzyh6fVVKxyX2w4vCVfWe/QjvZPOa0mVNhqEcGc0Rw=</PasswordHash>
+                  <StreamURL />
+                  <Indoor>false</Indoor>
+                  <RealTime>true</RealTime>
+                  <Range>0</Range>
+                  <HasMicrophone>false</HasMicrophone>
+                  <HasSpeaker>false</HasSpeaker>
+                  <HasPTZ>false</HasPTZ>
+                  <HasALPR>false</HasALPR>
+                  <HasFusion>false</HasFusion>
+                  <PTZType />
+                  <PrivacyMaskList />
+                </CameraItem>
+                <PresetList />
+                <CameraCoverageList />
+                <Permissions>
+                  <CameraOrSitePermission>
+                    <UserOrGroupName>SteveWolff</UserOrGroupName>
+                    <SettingType>SETTING_TYPE_USER</SettingType>
+                    <PermissionBitsDeny>768</PermissionBitsDeny>
+                    <PermissionBitsAllow>128</PermissionBitsAllow>
+                  </CameraOrSitePermission>
+                  <CameraOrSitePermission>
+                    <UserOrGroupName>Jen.Hasselbeck</UserOrGroupName>
+                    <SettingType>SETTING_TYPE_USER</SettingType>
+                    <PermissionBitsDeny>768</PermissionBitsDeny>
+                    <PermissionBitsAllow>128</PermissionBitsAllow>
+                  </CameraOrSitePermission>
+                </Permissions>
+                <AlarmEntryList />
+              </CameraSystem>
+              <CameraSystem>
+                <CameraItem>
+                  <Latitude>34.0026146391943</Latitude>
+                  <Longitude>-117.340282201767</Longitude>
+                  <GUID>4af47376-1ae2-4294-8565-08d88b544119</GUID>
+                  <Name>East Hallway - OLD</Name>
+                  <ThreeDigitID>0</ThreeDigitID>
+                  <IPAddress>10.230.50.42</IPAddress>
+                  <VideoChannel>1</VideoChannel>
+                  <CameraType>CAMERA_TYPE_AXIS</CameraType>
+                  <Username>NVR</Username>
+                  <PasswordHash>3N1Ba2iWQUljCKyPx91E3iOnc2RYR54V</PasswordHash>
+                  <StreamURL />
+                  <Indoor>true</Indoor>
+                  <RealTime>true</RealTime>
+                  <Range>0</Range>
+                  <HasMicrophone>false</HasMicrophone>
+                  <HasSpeaker>false</HasSpeaker>
+                  <HasPTZ>false</HasPTZ>
+                  <HasALPR>false</HasALPR>
+                  <HasFusion>false</HasFusion>
+                  <PTZType />
+                  <PrivacyMaskList />
+                </CameraItem>
+                <PresetList />
+                <CameraCoverageList />
+                <Permissions>
+                  <CameraOrSitePermission>
+                    <UserOrGroupName>SteveWolff</UserOrGroupName>
+                    <SettingType>SETTING_TYPE_USER</SettingType>
+                    <PermissionBitsDeny>640</PermissionBitsDeny>
+                    <PermissionBitsAllow>256</PermissionBitsAllow>
+                  </CameraOrSitePermission>
+                  <CameraOrSitePermission>
+                    <UserOrGroupName>Jen.Hasselbeck</UserOrGroupName>
+                    <SettingType>SETTING_TYPE_USER</SettingType>
+                    <PermissionBitsDeny>768</PermissionBitsDeny>
+                    <PermissionBitsAllow>128</PermissionBitsAllow>
+                  </CameraOrSitePermission>
+                </Permissions>
+                <AlarmEntryList />
+              </CameraSystem>
+              <CameraSystem>
+                <CameraItem>
+                  <Latitude>34.0026146391943</Latitude>
+                  <Longitude>-117.340282201767</Longitude>
+                  <GUID>26aaed92-5a78-4846-903a-5c5c2ba7cfe7</GUID>
+                  <Name>South Hallway - OLD</Name>
+                  <ThreeDigitID>6</ThreeDigitID>
+                  <IPAddress>10.230.50.41</IPAddress>
+                  <VideoChannel>1</VideoChannel>
+                  <CameraType>CAMERA_TYPE_AXIS</CameraType>
+                  <Username>NVR</Username>
+                  <PasswordHash>3N1Ba2iWQUmjyIRMdG9EijxCwRzxHacR</PasswordHash>
+                  <StreamURL />
+                  <Indoor>true</Indoor>
+                  <RealTime>true</RealTime>
+                  <Range>0</Range>
+                  <HasMicrophone>false</HasMicrophone>
+                  <HasSpeaker>false</HasSpeaker>
+                  <HasPTZ>false</HasPTZ>
+                  <HasALPR>false</HasALPR>
+                  <HasFusion>false</HasFusion>
+                  <PTZType />
+                  <PrivacyMaskList />
+                </CameraItem>
+                <PresetList />
+                <CameraCoverageList />
+                <Permissions>
+                  <CameraOrSitePermission>
+                    <UserOrGroupName>SteveWolff</UserOrGroupName>
+                    <SettingType>SETTING_TYPE_USER</SettingType>
+                    <PermissionBitsDeny>640</PermissionBitsDeny>
+                    <PermissionBitsAllow>256</PermissionBitsAllow>
+                  </CameraOrSitePermission>
+                  <CameraOrSitePermission>
+                    <UserOrGroupName>Jen.Hasselbeck</UserOrGroupName>
+                    <SettingType>SETTING_TYPE_USER</SettingType>
+                    <PermissionBitsDeny>768</PermissionBitsDeny>
+                    <PermissionBitsAllow>128</PermissionBitsAllow>
+                  </CameraOrSitePermission>
+                </Permissions>
+                <AlarmEntryList />
+              </CameraSystem>
+              <CameraSystem>
+                <CameraItem>
+                  <Latitude>34.0026146391943</Latitude>
+                  <Longitude>-117.340282201767</Longitude>
+                  <GUID>542efc9d-1662-4068-9912-2e56ef96c855</GUID>
+                  <Name>West Hallway - OLD</Name>
+                  <ThreeDigitID>7</ThreeDigitID>
+                  <IPAddress>10.230.50.44</IPAddress>
+                  <VideoChannel>1</VideoChannel>
+                  <CameraType>CAMERA_TYPE_AXIS</CameraType>
+                  <Username>NVR</Username>
+                  <PasswordHash>3N1Ba2iWQUmjyIRMdG9EijxCwRzxHacR</PasswordHash>
+                  <StreamURL />
+                  <Indoor>true</Indoor>
+                  <RealTime>true</RealTime>
+                  <Range>0</Range>
+                  <HasMicrophone>false</HasMicrophone>
+                  <HasSpeaker>false</HasSpeaker>
+                  <HasPTZ>false</HasPTZ>
+                  <HasALPR>false</HasALPR>
+                  <HasFusion>false</HasFusion>
+                  <PTZType />
+                  <PrivacyMaskList />
+                </CameraItem>
+                <PresetList />
+                <CameraCoverageList />
+                <Permissions>
+                  <CameraOrSitePermission>
+                    <UserOrGroupName>SteveWolff</UserOrGroupName>
+                    <SettingType>SETTING_TYPE_USER</SettingType>
+                    <PermissionBitsDeny>640</PermissionBitsDeny>
+                    <PermissionBitsAllow>256</PermissionBitsAllow>
+                  </CameraOrSitePermission>
+                  <CameraOrSitePermission>
+                    <UserOrGroupName>Jen.Hasselbeck</UserOrGroupName>
+                    <SettingType>SETTING_TYPE_USER</SettingType>
+                    <PermissionBitsDeny>768</PermissionBitsDeny>
+                    <PermissionBitsAllow>128</PermissionBitsAllow>
+                  </CameraOrSitePermission>
+                </Permissions>
+                <AlarmEntryList />
+              </CameraSystem>
+            </CameraSystemList>
+            <Permissions>
+              <CameraOrSitePermission>
+                <UserOrGroupName>Tom.Hasslebeck</UserOrGroupName>
+                <SettingType>SETTING_TYPE_USER</SettingType>
+                <PermissionBitsDeny>1835008</PermissionBitsDeny>
+                <PermissionBitsAllow>0</PermissionBitsAllow>
+              </CameraOrSitePermission>
+              <CameraOrSitePermission>
+                <UserOrGroupName>keith.rhodes</UserOrGroupName>
+                <SettingType>SETTING_TYPE_USER</SettingType>
+                <PermissionBitsDeny>135266304</PermissionBitsDeny>
+                <PermissionBitsAllow>786432</PermissionBitsAllow>
+              </CameraOrSitePermission>
+              <CameraOrSitePermission>
+                <UserOrGroupName>Jen.Hasselbeck</UserOrGroupName>
+                <SettingType>SETTING_TYPE_USER</SettingType>
+                <PermissionBitsDeny>135267072</PermissionBitsDeny>
+                <PermissionBitsAllow>786560</PermissionBitsAllow>
+              </CameraOrSitePermission>
+            </Permissions>
+            <SiteList />
+          </Site>
+          <Site>
+            <Name>Warehouse</Name>
+            <SiteType>SITE_TYPE_BUSINESSPARK</SiteType>
+            <CameraSystemList>
+              <CameraSystem>
+                <CameraItem>
+                  <Latitude>34.0026502165245</Latitude>
+                  <Longitude>-117.340386807919</Longitude>
+                  <GUID>9aaa8c98-d0d0-46e2-a61d-ff8e6e7a4a47</GUID>
+                  <Name>Warehouse Mini_PTZ</Name>
+                  <ThreeDigitID>0</ThreeDigitID>
+                  <IPAddress>10.230.50.60</IPAddress>
+                  <VideoChannel>1</VideoChannel>
+                  <CameraType>CAMERA_TYPE_SAMSUNG</CameraType>
+                  <Username>NVR</Username>
+                  <PasswordHash>3N1Ba2iWQUmjyIRMdG9EijxCwRzxHacR</PasswordHash>
+                  <StreamURL />
+                  <Indoor>false</Indoor>
+                  <RealTime>true</RealTime>
+                  <Range>0</Range>
+                  <HasMicrophone>false</HasMicrophone>
+                  <HasSpeaker>false</HasSpeaker>
+                  <HasPTZ>true</HasPTZ>
+                  <HasALPR>false</HasALPR>
+                  <HasFusion>false</HasFusion>
+                  <PTZType />
+                  <PrivacyMaskList />
+                </CameraItem>
+                <PresetList>
+                  <Preset>
+                    <Latitude>34.002512354287</Latitude>
+                    <Longitude>-117.340134680271</Longitude>
+                    <Name>Driveway Home</Name>
+                    <PresetID>1</PresetID>
+                  </Preset>
+                  <Preset>
+                    <Latitude>34.0018741826269</Latitude>
+                    <Longitude>-117.340129315853</Longitude>
+                    <Name>South Driveway</Name>
+                    <PresetID>2</PresetID>
+                  </Preset>
+                  <Preset>
+                    <Latitude>34.0030571311787</Latitude>
+                    <Longitude>-117.340131998062</Longitude>
+                    <Name>North Driveway</Name>
+                    <PresetID>3</PresetID>
+                  </Preset>
+                  <Preset>
+                    <Latitude>34.0048137349083</Latitude>
+                    <Longitude>-117.33983695507</Longitude>
+                    <Name>Iowa/Palmyrita</Name>
+                    <PresetID>4</PresetID>
+                  </Preset>
+                  <Preset>
+                    <Latitude>34.0025101703387</Latitude>
+                    <Longitude>-117.339846769943</Longitude>
+                    <Name>testing</Name>
+                    <PresetID>5</PresetID>
+                  </Preset>
+                </PresetList>
+                <CameraCoverageList />
+                <Permissions>
+                  <CameraOrSitePermission>
+                    <UserOrGroupName>SteveWolff</UserOrGroupName>
+                    <SettingType>SETTING_TYPE_USER</SettingType>
+                    <PermissionBitsDeny>640</PermissionBitsDeny>
+                    <PermissionBitsAllow>256</PermissionBitsAllow>
+                  </CameraOrSitePermission>
+                </Permissions>
+                <AlarmEntryList />
+              </CameraSystem>
+              <CameraSystem>
+                <CameraItem>
+                  <Latitude>34.0026146391943</Latitude>
+                  <Longitude>-117.340282201767</Longitude>
+                  <GUID>04910083-a623-4204-853a-58c8acb290f4</GUID>
+                  <Name>Warehouse Rollup Door - OLD</Name>
+                  <ThreeDigitID>0</ThreeDigitID>
+                  <IPAddress>10.230.50.52</IPAddress>
+                  <VideoChannel>1</VideoChannel>
+                  <CameraType>CAMERA_TYPE_AXIS</CameraType>
+                  <Username>NVR</Username>
+                  <PasswordHash>3N1Ba2iWQUmjyIRMdG9EijxCwRzxHacR</PasswordHash>
+                  <StreamURL />
+                  <Indoor>true</Indoor>
+                  <RealTime>true</RealTime>
+                  <Range>0</Range>
+                  <HasMicrophone>false</HasMicrophone>
+                  <HasSpeaker>false</HasSpeaker>
+                  <HasPTZ>false</HasPTZ>
+                  <HasALPR>false</HasALPR>
+                  <HasFusion>false</HasFusion>
+                  <PTZType />
+                  <PrivacyMaskList />
+                </CameraItem>
+                <PresetList />
+                <CameraCoverageList />
+                <Permissions>
+                  <CameraOrSitePermission>
+                    <UserOrGroupName>SteveWolff</UserOrGroupName>
+                    <SettingType>SETTING_TYPE_USER</SettingType>
+                    <PermissionBitsDeny>640</PermissionBitsDeny>
+                    <PermissionBitsAllow>256</PermissionBitsAllow>
+                  </CameraOrSitePermission>
+                </Permissions>
+                <AlarmEntryList />
+              </CameraSystem>
+            </CameraSystemList>
+            <Permissions>
+              <CameraOrSitePermission>
+                <UserOrGroupName>Johnny User</UserOrGroupName>
+                <SettingType>SETTING_TYPE_USER</SettingType>
+                <PermissionBitsDeny>112</PermissionBitsDeny>
+                <PermissionBitsAllow>0</PermissionBitsAllow>
+              </CameraOrSitePermission>
+              <CameraOrSitePermission>
+                <UserOrGroupName>keith.rhodes</UserOrGroupName>
+                <SettingType>SETTING_TYPE_USER</SettingType>
+                <PermissionBitsDeny>0</PermissionBitsDeny>
+                <PermissionBitsAllow>1</PermissionBitsAllow>
+              </CameraOrSitePermission>
+              <CameraOrSitePermission>
+                <UserOrGroupName>Jen.Hasselbeck</UserOrGroupName>
+                <SettingType>SETTING_TYPE_USER</SettingType>
+                <PermissionBitsDeny>768</PermissionBitsDeny>
+                <PermissionBitsAllow>128</PermissionBitsAllow>
+              </CameraOrSitePermission>
+            </Permissions>
+            <SiteList />
+          </Site>
+          <Site>
+            <Name>Exterior</Name>
+            <SiteType>SITE_TYPE_BUSINESSPARK</SiteType>
+            <CameraSystemList />
+            <Permissions>
+              <CameraOrSitePermission>
+                <UserOrGroupName>keith.rhodes</UserOrGroupName>
+                <SettingType>SETTING_TYPE_USER</SettingType>
+                <PermissionBitsDeny>768</PermissionBitsDeny>
+                <PermissionBitsAllow>128</PermissionBitsAllow>
+              </CameraOrSitePermission>
+              <CameraOrSitePermission>
+                <UserOrGroupName />
+                <SettingType>SETTING_TYPE_DEFAULT</SettingType>
+                <PermissionBitsDeny>0</PermissionBitsDeny>
+                <PermissionBitsAllow>1024</PermissionBitsAllow>
+              </CameraOrSitePermission>
+              <CameraOrSitePermission>
+                <UserOrGroupName>Johnny User</UserOrGroupName>
+                <SettingType>SETTING_TYPE_USER</SettingType>
+                <PermissionBitsDeny>992</PermissionBitsDeny>
+                <PermissionBitsAllow>16</PermissionBitsAllow>
+              </CameraOrSitePermission>
+              <CameraOrSitePermission>
+                <UserOrGroupName>Jen.Hasselbeck</UserOrGroupName>
+                <SettingType>SETTING_TYPE_USER</SettingType>
+                <PermissionBitsDeny>768</PermissionBitsDeny>
+                <PermissionBitsAllow>128</PermissionBitsAllow>
+              </CameraOrSitePermission>
+              <CameraOrSitePermission>
+                <UserOrGroupName>Ray Leblond</UserOrGroupName>
+                <SettingType>SETTING_TYPE_USER</SettingType>
+                <PermissionBitsDeny>768</PermissionBitsDeny>
+                <PermissionBitsAllow>128</PermissionBitsAllow>
+              </CameraOrSitePermission>
+            </Permissions>
+            <SiteList>
+              <Site>
+                <Name>Front</Name>
+                <SiteType>SITE_TYPE_BUSINESSPARK</SiteType>
+                <CameraSystemList>
+                  <CameraSystem>
+                    <CameraItem>
+                      <Latitude>34.0019706366425</Latitude>
+                      <Longitude>-117.340242043251</Longitude>
+                      <GUID>ff98a29a-5ba5-4586-8101-4ea448f144f6</GUID>
+                      <Name>Axis Q6315-LE</Name>
+                      <ThreeDigitID>0</ThreeDigitID>
+                      <IPAddress>10.230.50.75</IPAddress>
+                      <VideoChannel>1</VideoChannel>
+                      <CameraType>CAMERA_TYPE_AXIS</CameraType>
+                      <Username>NVR</Username>
+                      <PasswordHash>3BYC0+c3LEC5O3LP3YPc9T9o40ifUCL9</PasswordHash>
+                      <StreamURL />
+                      <Indoor>false</Indoor>
+                      <RealTime>true</RealTime>
+                      <Range>0</Range>
+                      <HasMicrophone>false</HasMicrophone>
+                      <HasSpeaker>false</HasSpeaker>
+                      <HasPTZ>true</HasPTZ>
+                      <HasALPR>false</HasALPR>
+                      <HasFusion>false</HasFusion>
+                      <PTZType />
+                      <PrivacyMaskList />
+                    </CameraItem>
+                    <PresetList>
+                      <Preset>
+                        <Latitude>34.0011754734493</Latitude>
+                        <Longitude>-117.339877262825</Longitude>
+                        <Name>Columbia and Iowa</Name>
+                        <PresetID>1</PresetID>
+                      </Preset>
+                      <Preset>
+                        <Latitude>34.0024793950132</Latitude>
+                        <Longitude>-117.340016737694</Longitude>
+                        <Name>East Entrance</Name>
+                        <PresetID>2</PresetID>
+                      </Preset>
+                      <Preset>
+                        <Latitude>34.0018888082688</Latitude>
+                        <Longitude>-117.34008111071</Longitude>
+                        <Name>South East Entrance</Name>
+                        <PresetID>3</PresetID>
+                      </Preset>
+                      <Preset>
+                        <Latitude>34.0018799818432</Latitude>
+                        <Longitude>-117.340519320749</Longitude>
+                        <Name>South West Building Corner</Name>
+                        <PresetID>4</PresetID>
+                      </Preset>
+                    </PresetList>
+                    <CameraCoverageList />
+                    <Permissions>
+                      <CameraOrSitePermission>
+                        <UserOrGroupName>Ray Leblond</UserOrGroupName>
+                        <SettingType>SETTING_TYPE_USER</SettingType>
+                        <PermissionBitsDeny>768</PermissionBitsDeny>
+                        <PermissionBitsAllow>128</PermissionBitsAllow>
+                      </CameraOrSitePermission>
+                      <CameraOrSitePermission>
+                        <UserOrGroupName>keith.rhodes</UserOrGroupName>
+                        <SettingType>SETTING_TYPE_USER</SettingType>
+                        <PermissionBitsDeny>768</PermissionBitsDeny>
+                        <PermissionBitsAllow>128</PermissionBitsAllow>
+                      </CameraOrSitePermission>
+                      <CameraOrSitePermission>
+                        <UserOrGroupName>SteveWolff</UserOrGroupName>
+                        <SettingType>SETTING_TYPE_USER</SettingType>
+                        <PermissionBitsDeny>768</PermissionBitsDeny>
+                        <PermissionBitsAllow>128</PermissionBitsAllow>
+                      </CameraOrSitePermission>
+                    </Permissions>
+                    <AlarmEntryList />
+                  </CameraSystem>
+                  <CameraSystem>
+                    <CameraItem>
+                      <Latitude>34.0025406061879</Latitude>
+                      <Longitude>-117.34025068207</Longitude>
+                      <GUID>12935d1a-f740-4992-9279-b348962ad713</GUID>
+                      <Name>Front Entrance AI 2</Name>
+                      <ThreeDigitID>0</ThreeDigitID>
+                      <IPAddress>10.230.50.67</IPAddress>
+                      <VideoChannel>1</VideoChannel>
+                      <CameraType>CAMERA_TYPE_SAMSUNG_SUNAPI</CameraType>
+                      <Username>NVR</Username>
+                      <PasswordHash>3N1Ba2iWQUmjyIRMdG9EijxCwRzxHacR</PasswordHash>
+                      <StreamURL />
+                      <Indoor>false</Indoor>
+                      <RealTime>true</RealTime>
+                      <Range>0</Range>
+                      <HasMicrophone>true</HasMicrophone>
+                      <HasSpeaker>false</HasSpeaker>
+                      <HasPTZ>false</HasPTZ>
+                      <HasALPR>false</HasALPR>
+                      <HasFusion>false</HasFusion>
+                      <PTZType />
+                      <PrivacyMaskList />
+                    </CameraItem>
+                    <PresetList>
+                      <Preset>
+                        <Latitude>34.0025393832175</Latitude>
+                        <Longitude>-117.340173032127</Longitude>
+                        <Name>Test</Name>
+                        <PresetID>1</PresetID>
+                      </Preset>
+                    </PresetList>
+                    <CameraCoverageList />
+                    <Permissions>
+                      <CameraOrSitePermission>
+                        <UserOrGroupName>SteveWolff</UserOrGroupName>
+                        <SettingType>SETTING_TYPE_USER</SettingType>
+                        <PermissionBitsDeny>640</PermissionBitsDeny>
+                        <PermissionBitsAllow>256</PermissionBitsAllow>
+                      </CameraOrSitePermission>
+                      <CameraOrSitePermission>
+                        <UserOrGroupName>administrator</UserOrGroupName>
+                        <SettingType>SETTING_TYPE_USER</SettingType>
+                        <PermissionBitsDeny>896</PermissionBitsDeny>
+                        <PermissionBitsAllow>0</PermissionBitsAllow>
+                      </CameraOrSitePermission>
+                      <CameraOrSitePermission>
+                        <UserOrGroupName>MikeV</UserOrGroupName>
+                        <SettingType>SETTING_TYPE_USER</SettingType>
+                        <PermissionBitsDeny>139460608</PermissionBitsDeny>
+                        <PermissionBitsAllow>786432</PermissionBitsAllow>
+                      </CameraOrSitePermission>
+                      <CameraOrSitePermission>
+                        <UserOrGroupName>Johnny User</UserOrGroupName>
+                        <SettingType>SETTING_TYPE_USER</SettingType>
+                        <PermissionBitsDeny>0</PermissionBitsDeny>
+                        <PermissionBitsAllow>1</PermissionBitsAllow>
+                      </CameraOrSitePermission>
+                    </Permissions>
+                    <AlarmEntryList>
+                      <AlarmEntry>
+                        <AlarmType>AlarmTypeMotionAnalytic1</AlarmType>
+                        <AlarmPosition>-1</AlarmPosition>
+                        <AlarmPreset>-1</AlarmPreset>
+                        <AlarmSoundFile />
+                      </AlarmEntry>
+                    </AlarmEntryList>
+                  </CameraSystem>
+                  <CameraSystem>
+                    <CameraItem>
+                      <Latitude>34.0025124141481</Latitude>
+                      <Longitude>-117.340250680685</Longitude>
+                      <GUID>98135ded-7880-4aed-b9a6-3e66a98b51b0</GUID>
+                      <Name>Driveway XNV-6120R</Name>
+                      <ThreeDigitID>0</ThreeDigitID>
+                      <IPAddress>10.230.50.72</IPAddress>
+                      <VideoChannel>1</VideoChannel>
+                      <CameraType>CAMERA_TYPE_SAMSUNG_SUNAPI</CameraType>
+                      <Username>admin</Username>
+                      <PasswordHash>3BYC0+c3LEC5O3LP3YPc9T9o40ifUCL9</PasswordHash>
+                      <StreamURL />
+                      <Indoor>false</Indoor>
+                      <RealTime>true</RealTime>
+                      <Range>0</Range>
+                      <HasMicrophone>false</HasMicrophone>
+                      <HasSpeaker>false</HasSpeaker>
+                      <HasPTZ>false</HasPTZ>
+                      <HasALPR>false</HasALPR>
+                      <HasFusion>false</HasFusion>
+                      <PTZType />
+                      <PrivacyMaskList />
+                    </CameraItem>
+                    <PresetList />
+                    <CameraCoverageList>
+                      <LatLng>
+                        <Latitude>34.0025463238321</Latitude>
+                        <Longitude>-117.3400988006</Longitude>
+                      </LatLng>
+                      <LatLng>
+                        <Latitude>34.0025357618008</Latitude>
+                        <Longitude>-117.339904675723</Longitude>
+                      </LatLng>
+                      <LatLng>
+                        <Latitude>34.0024607157514</Latitude>
+                        <Longitude>-117.33990668738</Longitude>
+                      </LatLng>
+                      <LatLng>
+                        <Latitude>34.002456824473</Latitude>
+                        <Longitude>-117.34008404845</Longitude>
+                      </LatLng>
+                      <LatLng>
+                        <Latitude>34.0025157495275</Latitude>
+                        <Longitude>-117.340239951849</Longitude>
+                      </LatLng>
+                    </CameraCoverageList>
+                    <Permissions>
+                      <CameraOrSitePermission>
+                        <UserOrGroupName>SteveWolff</UserOrGroupName>
+                        <SettingType>SETTING_TYPE_USER</SettingType>
+                        <PermissionBitsDeny>640</PermissionBitsDeny>
+                        <PermissionBitsAllow>256</PermissionBitsAllow>
+                      </CameraOrSitePermission>
+                      <CameraOrSitePermission>
+                        <UserOrGroupName>administrator</UserOrGroupName>
+                        <SettingType>SETTING_TYPE_USER</SettingType>
+                        <PermissionBitsDeny>896</PermissionBitsDeny>
+                        <PermissionBitsAllow>0</PermissionBitsAllow>
+                      </CameraOrSitePermission>
+                      <CameraOrSitePermission>
+                        <UserOrGroupName>Evelin Sosa</UserOrGroupName>
+                        <SettingType>SETTING_TYPE_USER</SettingType>
+                        <PermissionBitsDeny>0</PermissionBitsDeny>
+                        <PermissionBitsAllow>1</PermissionBitsAllow>
+                      </CameraOrSitePermission>
+                    </Permissions>
+                    <AlarmEntryList />
+                  </CameraSystem>
+                  <CameraSystem>
+                    <CameraItem>
+                      <Latitude>34.0026146391943</Latitude>
+                      <Longitude>-117.340282201767</Longitude>
+                      <GUID>2e9b5e92-4bdb-487c-a2fa-dda4635cba1a</GUID>
+                      <Name>Exterior Entrance - OLD</Name>
+                      <ThreeDigitID>0</ThreeDigitID>
+                      <IPAddress>10.230.50.43</IPAddress>
+                      <VideoChannel>1</VideoChannel>
+                      <CameraType>CAMERA_TYPE_SAMSUNG</CameraType>
+                      <Username>NVR</Username>
+                      <PasswordHash>3N1Ba2iWQUmjyIRMdG9EijxCwRzxHacR</PasswordHash>
+                      <StreamURL />
+                      <Indoor>true</Indoor>
+                      <RealTime>true</RealTime>
+                      <Range>0</Range>
+                      <HasMicrophone>false</HasMicrophone>
+                      <HasSpeaker>false</HasSpeaker>
+                      <HasPTZ>false</HasPTZ>
+                      <HasALPR>false</HasALPR>
+                      <HasFusion>false</HasFusion>
+                      <PTZType />
+                      <PrivacyMaskList />
+                    </CameraItem>
+                    <PresetList />
+                    <CameraCoverageList />
+                    <Permissions>
+                      <CameraOrSitePermission>
+                        <UserOrGroupName>SteveWolff</UserOrGroupName>
+                        <SettingType>SETTING_TYPE_USER</SettingType>
+                        <PermissionBitsDeny>640</PermissionBitsDeny>
+                        <PermissionBitsAllow>256</PermissionBitsAllow>
+                      </CameraOrSitePermission>
+                    </Permissions>
+                    <AlarmEntryList />
+                  </CameraSystem>
+                  <CameraSystem>
+                    <CameraItem>
+                      <Latitude>34.0026791230943</Latitude>
+                      <Longitude>-117.340254038572</Longitude>
+                      <GUID>23c4254e-d15c-409d-bf3c-d0d7d22db026</GUID>
+                      <Name>Front Entrance SightLogix - OLD</Name>
+                      <ThreeDigitID>0</ThreeDigitID>
+                      <IPAddress>10.230.50.53</IPAddress>
+                      <VideoChannel>1</VideoChannel>
+                      <CameraType>CAMERA_TYPE_SIGHTLOGIX</CameraType>
+                      <Username>root</Username>
+                      <PasswordHash>3BYC0+c3LEC5O3LP3YPc9T9o40ifUCL9</PasswordHash>
+                      <StreamURL />
+                      <Indoor>false</Indoor>
+                      <RealTime>true</RealTime>
+                      <Range>0</Range>
+                      <HasMicrophone>false</HasMicrophone>
+                      <HasSpeaker>false</HasSpeaker>
+                      <HasPTZ>false</HasPTZ>
+                      <HasALPR>false</HasALPR>
+                      <HasFusion>false</HasFusion>
+                      <PTZType />
+                      <PrivacyMaskList />
+                    </CameraItem>
+                    <PresetList>
+                      <Preset>
+                        <Latitude>34.0024523174362</Latitude>
+                        <Longitude>-117.340146750212</Longitude>
+                        <Name>Near Driveway</Name>
+                        <PresetID>1</PresetID>
+                      </Preset>
+                      <Preset>
+                        <Latitude>34.0020720830623</Latitude>
+                        <Longitude>-117.340241968632</Longitude>
+                        <Name>Far Sidewalk</Name>
+                        <PresetID>2</PresetID>
+                      </Preset>
+                    </PresetList>
+                    <CameraCoverageList>
+                      <LatLng>
+                        <Latitude>34.0027035455755</Latitude>
+                        <Longitude>-117.340247173131</Longitude>
+                      </LatLng>
+                      <LatLng>
+                        <Latitude>34.0032486756339</Latitude>
+                        <Longitude>-117.340258381747</Longitude>
+                      </LatLng>
+                      <LatLng>
+                        <Latitude>34.0032447843916</Latitude>
+                        <Longitude>-117.339692435645</Longitude>
+                      </LatLng>
+                      <LatLng>
+                        <Latitude>34.0028260987659</Latitude>
+                        <Longitude>-117.339980554729</Longitude>
+                      </LatLng>
+                    </CameraCoverageList>
+                    <Permissions>
+                      <CameraOrSitePermission>
+                        <UserOrGroupName>Tom.Hasslebeck</UserOrGroupName>
+                        <SettingType>SETTING_TYPE_USER</SettingType>
+                        <PermissionBitsDeny>135267328</PermissionBitsDeny>
+                        <PermissionBitsAllow>786432</PermissionBitsAllow>
+                      </CameraOrSitePermission>
+                      <CameraOrSitePermission>
+                        <UserOrGroupName>detect</UserOrGroupName>
+                        <SettingType>SETTING_TYPE_USER</SettingType>
+                        <PermissionBitsDeny>135266304</PermissionBitsDeny>
+                        <PermissionBitsAllow>786432</PermissionBitsAllow>
+                      </CameraOrSitePermission>
+                      <CameraOrSitePermission>
+                        <UserOrGroupName>keith.rhodes</UserOrGroupName>
+                        <SettingType>SETTING_TYPE_USER</SettingType>
+                        <PermissionBitsDeny>135266304</PermissionBitsDeny>
+                        <PermissionBitsAllow>786432</PermissionBitsAllow>
+                      </CameraOrSitePermission>
+                      <CameraOrSitePermission>
+                        <UserOrGroupName>SteveWolff</UserOrGroupName>
+                        <SettingType>SETTING_TYPE_USER</SettingType>
+                        <PermissionBitsDeny>640</PermissionBitsDeny>
+                        <PermissionBitsAllow>256</PermissionBitsAllow>
+                      </CameraOrSitePermission>
+                      <CameraOrSitePermission>
+                        <UserOrGroupName>MikeV</UserOrGroupName>
+                        <SettingType>SETTING_TYPE_USER</SettingType>
+                        <PermissionBitsDeny>135266304</PermissionBitsDeny>
+                        <PermissionBitsAllow>786432</PermissionBitsAllow>
+                      </CameraOrSitePermission>
+                      <CameraOrSitePermission>
+                        <UserOrGroupName>Josh Tolbert</UserOrGroupName>
+                        <SettingType>SETTING_TYPE_USER</SettingType>
+                        <PermissionBitsDeny>1024</PermissionBitsDeny>
+                        <PermissionBitsAllow>0</PermissionBitsAllow>
+                      </CameraOrSitePermission>
+                    </Permissions>
+                    <AlarmEntryList>
+                      <AlarmEntry>
+                        <AlarmType>AlarmTypeMotionAnalytic1</AlarmType>
+                        <AlarmPosition>-1</AlarmPosition>
+                        <AlarmPreset>-1</AlarmPreset>
+                        <AlarmSoundFile />
+                      </AlarmEntry>
+                    </AlarmEntryList>
+                  </CameraSystem>
+                  <CameraSystem>
+                    <CameraItem>
+                      <Latitude>34.0026213099449</Latitude>
+                      <Longitude>-117.340254038572</Longitude>
+                      <GUID>93096b95-9023-4bca-83bc-a00cfea0071f</GUID>
+                      <Name>Exterior Entrance_PTZ (Speaker)</Name>
+                      <ThreeDigitID>0</ThreeDigitID>
+                      <IPAddress>10.230.50.61</IPAddress>
+                      <VideoChannel>1</VideoChannel>
+                      <CameraType>CAMERA_TYPE_SAMSUNG_SUNAPI</CameraType>
+                      <Username>NVR</Username>
+                      <PasswordHash>3N1Ba2iWQUmjyIRMdG9EijxCwRzxHacR</PasswordHash>
+                      <StreamURL />
+                      <Indoor>false</Indoor>
+                      <RealTime>true</RealTime>
+                      <Range>0</Range>
+                      <HasMicrophone>false</HasMicrophone>
+                      <HasSpeaker>true</HasSpeaker>
+                      <HasPTZ>true</HasPTZ>
+                      <HasALPR>false</HasALPR>
+                      <HasFusion>false</HasFusion>
+                      <PTZType />
+                      <PrivacyMaskList />
+                    </CameraItem>
+                    <PresetList>
+                      <Preset>
+                        <Latitude>34.0026935763755</Latitude>
+                        <Longitude>-117.340252697468</Longitude>
+                        <Name>Suite G Door</Name>
+                        <PresetID>1</PresetID>
+                      </Preset>
+                      <Preset>
+                        <Latitude>34.0025340342504</Latitude>
+                        <Longitude>-117.340075001121</Longitude>
+                        <Name>Driveway</Name>
+                        <PresetID>2</PresetID>
+                      </Preset>
+                      <Preset>
+                        <Latitude>34.0025696116144</Latitude>
+                        <Longitude>-117.340091094375</Longitude>
+                        <Name>Sign on right</Name>
+                        <PresetID>3</PresetID>
+                      </Preset>
+                    </PresetList>
+                    <CameraCoverageList />
+                    <Permissions>
+                      <CameraOrSitePermission>
+                        <UserOrGroupName>detect</UserOrGroupName>
+                        <SettingType>SETTING_TYPE_USER</SettingType>
+                        <PermissionBitsDeny>135790592</PermissionBitsDeny>
+                        <PermissionBitsAllow>262144</PermissionBitsAllow>
+                      </CameraOrSitePermission>
+                      <CameraOrSitePermission>
+                        <UserOrGroupName>SteveWolff</UserOrGroupName>
+                        <SettingType>SETTING_TYPE_USER</SettingType>
+                        <PermissionBitsDeny>640</PermissionBitsDeny>
+                        <PermissionBitsAllow>256</PermissionBitsAllow>
+                      </CameraOrSitePermission>
+                      <CameraOrSitePermission>
+                        <UserOrGroupName>Evelin Sosa</UserOrGroupName>
+                        <SettingType>SETTING_TYPE_USER</SettingType>
+                        <PermissionBitsDeny>0</PermissionBitsDeny>
+                        <PermissionBitsAllow>9</PermissionBitsAllow>
+                      </CameraOrSitePermission>
+                      <CameraOrSitePermission>
+                        <UserOrGroupName />
+                        <SettingType>SETTING_TYPE_DEFAULT</SettingType>
+                        <PermissionBitsDeny>4194304</PermissionBitsDeny>
+                        <PermissionBitsAllow>0</PermissionBitsAllow>
+                      </CameraOrSitePermission>
+                    </Permissions>
+                    <AlarmEntryList />
+                  </CameraSystem>
+                  <CameraSystem>
+                    <CameraItem>
+                      <Latitude>34.0024527410026</Latitude>
+                      <Longitude>-117.340248217836</Longitude>
+                      <GUID>d4b2087d-f08d-4c62-9f2d-919b99e1ff0f</GUID>
+                      <Name>Front Entrance Bosch Autodome</Name>
+                      <ThreeDigitID>0</ThreeDigitID>
+                      <IPAddress>10.230.50.68</IPAddress>
+                      <VideoChannel>1</VideoChannel>
+                      <CameraType>CAMERA_TYPE_BOSCH</CameraType>
+                      <Username>service</Username>
+                      <PasswordHash>Ktzyh6fVVKxyX2w4vCVfWe/QjvZPOa0mVNhqEcGc0Rw=</PasswordHash>
+                      <StreamURL />
+                      <Indoor>false</Indoor>
+                      <RealTime>true</RealTime>
+                      <Range>0</Range>
+                      <HasMicrophone>false</HasMicrophone>
+                      <HasSpeaker>false</HasSpeaker>
+                      <HasPTZ>true</HasPTZ>
+                      <HasALPR>false</HasALPR>
+                      <HasFusion>false</HasFusion>
+                      <PTZType />
+                      <PrivacyMaskList />
+                    </CameraItem>
+                    <PresetList>
+                      <Preset>
+                        <Latitude>34.0023248846055</Latitude>
+                        <Longitude>-117.340139588371</Longitude>
+                        <Name>SE Lot</Name>
+                        <PresetID>1</PresetID>
+                      </Preset>
+                      <Preset>
+                        <Latitude>34.8903096322714</Latitude>
+                        <Longitude>-117.186439624086</Longitude>
+                        <Name>Sign</Name>
+                        <PresetID>4</PresetID>
+                      </Preset>
+                      <Preset>
+                        <Latitude>34.8903096322714</Latitude>
+                        <Longitude>-117.186439624086</Longitude>
+                        <Name>Intersection</Name>
+                        <PresetID>3</PresetID>
+                      </Preset>
+                      <Preset>
+                        <Latitude>34.8903096322714</Latitude>
+                        <Longitude>-117.186439624086</Longitude>
+                        <Name>Mail</Name>
+                        <PresetID>5</PresetID>
+                      </Preset>
+                      <Preset>
+                        <Latitude>34.8903096322714</Latitude>
+                        <Longitude>-117.186439624086</Longitude>
+                        <Name>NW Lot</Name>
+                        <PresetID>2</PresetID>
+                      </Preset>
+                      <Preset>
+                        <Latitude>34.0024949891611</Latitude>
+                        <Longitude>-117.34012751843</Longitude>
+                        <Name>Road Zoom</Name>
+                        <PresetID>6</PresetID>
+                      </Preset>
+                    </PresetList>
+                    <CameraCoverageList>
+                      <LatLng>
+                        <Latitude>34.0024021543642</Latitude>
+                        <Longitude>-117.340242853418</Longitude>
+                      </LatLng>
+                      <LatLng>
+                        <Latitude>34.0020007955715</Latitude>
+                        <Longitude>-117.340237489</Longitude>
+                      </LatLng>
+                      <LatLng>
+                        <Latitude>34.0019774477717</Latitude>
+                        <Longitude>-117.339880755201</Longitude>
+                      </LatLng>
+                      <LatLng>
+                        <Latitude>34.0024721973941</Latitude>
+                        <Longitude>-117.339920988336</Longitude>
+                      </LatLng>
+                    </CameraCoverageList>
+                    <Permissions>
+                      <CameraOrSitePermission>
+                        <UserOrGroupName>MikeV</UserOrGroupName>
+                        <SettingType>SETTING_TYPE_USER</SettingType>
+                        <PermissionBitsDeny>135266304</PermissionBitsDeny>
+                        <PermissionBitsAllow>786432</PermissionBitsAllow>
+                      </CameraOrSitePermission>
+                      <CameraOrSitePermission>
+                        <UserOrGroupName>SteveWolff</UserOrGroupName>
+                        <SettingType>SETTING_TYPE_USER</SettingType>
+                        <PermissionBitsDeny>768</PermissionBitsDeny>
+                        <PermissionBitsAllow>128</PermissionBitsAllow>
+                      </CameraOrSitePermission>
+                      <CameraOrSitePermission>
+                        <UserOrGroupName>administrator</UserOrGroupName>
+                        <SettingType>SETTING_TYPE_USER</SettingType>
+                        <PermissionBitsDeny>896</PermissionBitsDeny>
+                        <PermissionBitsAllow>0</PermissionBitsAllow>
+                      </CameraOrSitePermission>
+                    </Permissions>
+                    <AlarmEntryList />
+                  </CameraSystem>
+                  <CameraSystem>
+                    <CameraItem>
+                      <Latitude>34.0026581555753</Latitude>
+                      <Longitude>-117.34025320542</Longitude>
+                      <GUID>4150c402-3232-4c48-9eb0-bd65768e657f</GUID>
+                      <Name>Front Entrance LNV-6072R</Name>
+                      <ThreeDigitID>0</ThreeDigitID>
+                      <IPAddress>10.230.50.100</IPAddress>
+                      <VideoChannel>1</VideoChannel>
+                      <CameraType>CAMERA_TYPE_SAMSUNG_SUNAPI</CameraType>
+                      <Username>admin</Username>
+                      <PasswordHash>3BYC0+c3LEC5O3LP3YPc9T9o40ifUCL9</PasswordHash>
+                      <StreamURL />
+                      <Indoor>false</Indoor>
+                      <RealTime>true</RealTime>
+                      <Range>0</Range>
+                      <HasMicrophone>false</HasMicrophone>
+                      <HasSpeaker>false</HasSpeaker>
+                      <HasPTZ>false</HasPTZ>
+                      <HasALPR>false</HasALPR>
+                      <HasFusion>false</HasFusion>
+                      <PTZType />
+                      <PrivacyMaskList />
+                    </CameraItem>
+                    <PresetList />
+                    <CameraCoverageList />
+                    <Permissions />
+                    <AlarmEntryList />
+                  </CameraSystem>
+                  <CameraSystem>
+                    <CameraItem>
+                      <Latitude>34.0026495391928</Latitude>
+                      <Longitude>-117.34025320542</Longitude>
+                      <GUID>604f61d3-37c5-4020-b94c-b594ccc5c2da</GUID>
+                      <Name>Front Entrance QNV-6082R</Name>
+                      <ThreeDigitID>0</ThreeDigitID>
+                      <IPAddress>10.230.50.101</IPAddress>
+                      <VideoChannel>1</VideoChannel>
+                      <CameraType>CAMERA_TYPE_SAMSUNG_SUNAPI</CameraType>
+                      <Username>admin</Username>
+                      <PasswordHash>3BYC0+c3LEC5O3LP3YPc9T9o40ifUCL9</PasswordHash>
+                      <StreamURL />
+                      <Indoor>false</Indoor>
+                      <RealTime>true</RealTime>
+                      <Range>0</Range>
+                      <HasMicrophone>false</HasMicrophone>
+                      <HasSpeaker>false</HasSpeaker>
+                      <HasPTZ>false</HasPTZ>
+                      <HasALPR>false</HasALPR>
+                      <HasFusion>false</HasFusion>
+                      <PTZType />
+                      <PrivacyMaskList />
+                    </CameraItem>
+                    <PresetList />
+                    <CameraCoverageList />
+                    <Permissions>
+                      <CameraOrSitePermission>
+                        <UserOrGroupName>administrator</UserOrGroupName>
+                        <SettingType>SETTING_TYPE_USER</SettingType>
+                        <PermissionBitsDeny>896</PermissionBitsDeny>
+                        <PermissionBitsAllow>0</PermissionBitsAllow>
+                      </CameraOrSitePermission>
+                      <CameraOrSitePermission>
+                        <UserOrGroupName>Evelin Sosa</UserOrGroupName>
+                        <SettingType>SETTING_TYPE_USER</SettingType>
+                        <PermissionBitsDeny>0</PermissionBitsDeny>
+                        <PermissionBitsAllow>1</PermissionBitsAllow>
+                      </CameraOrSitePermission>
+                      <CameraOrSitePermission>
+                        <UserOrGroupName>Johnny User</UserOrGroupName>
+                        <SettingType>SETTING_TYPE_USER</SettingType>
+                        <PermissionBitsDeny>0</PermissionBitsDeny>
+                        <PermissionBitsAllow>1</PermissionBitsAllow>
+                      </CameraOrSitePermission>
+                    </Permissions>
+                    <AlarmEntryList />
+                  </CameraSystem>
+                  <CameraSystem>
+                    <CameraItem>
+                      <Latitude>34.0026414787052</Latitude>
+                      <Longitude>-117.340252534868</Longitude>
+                      <GUID>62a0cd29-5f98-4314-91e2-26e648f4b6d1</GUID>
+                      <Name>Front Driveway XNV-L6080R</Name>
+                      <ThreeDigitID>0</ThreeDigitID>
+                      <IPAddress>10.230.50.103</IPAddress>
+                      <VideoChannel>1</VideoChannel>
+                      <CameraType>CAMERA_TYPE_SAMSUNG_SUNAPI</CameraType>
+                      <Username>admin</Username>
+                      <PasswordHash>3BYC0+c3LEC5O3LP3YPc9T9o40ifUCL9</PasswordHash>
+                      <StreamURL />
+                      <Indoor>false</Indoor>
+                      <RealTime>true</RealTime>
+                      <Range>0</Range>
+                      <HasMicrophone>false</HasMicrophone>
+                      <HasSpeaker>false</HasSpeaker>
+                      <HasPTZ>false</HasPTZ>
+                      <HasALPR>false</HasALPR>
+                      <HasFusion>false</HasFusion>
+                      <PTZType />
+                      <PrivacyMaskList />
+                    </CameraItem>
+                    <PresetList />
+                    <CameraCoverageList />
+                    <Permissions />
+                    <AlarmEntryList />
+                  </CameraSystem>
+                </CameraSystemList>
+                <Permissions>
+                  <CameraOrSitePermission>
+                    <UserOrGroupName>Evelin Sosa</UserOrGroupName>
+                    <SettingType>SETTING_TYPE_USER</SettingType>
+                    <PermissionBitsDeny>768</PermissionBitsDeny>
+                    <PermissionBitsAllow>136</PermissionBitsAllow>
+                  </CameraOrSitePermission>
+                  <CameraOrSitePermission>
+                    <UserOrGroupName>Ray Leblond</UserOrGroupName>
+                    <SettingType>SETTING_TYPE_USER</SettingType>
+                    <PermissionBitsDeny>768</PermissionBitsDeny>
+                    <PermissionBitsAllow>128</PermissionBitsAllow>
+                  </CameraOrSitePermission>
+                  <CameraOrSitePermission>
+                    <UserOrGroupName>Johnny User</UserOrGroupName>
+                    <SettingType>SETTING_TYPE_USER</SettingType>
+                    <PermissionBitsDeny>768</PermissionBitsDeny>
+                    <PermissionBitsAllow>128</PermissionBitsAllow>
+                  </CameraOrSitePermission>
+                </Permissions>
+                <SiteList />
+              </Site>
+              <Site>
+                <Name>Rear</Name>
+                <SiteType>SITE_TYPE_BUSINESSPARK</SiteType>
+                <CameraSystemList>
+                  <CameraSystem>
+                    <CameraItem>
+                      <Latitude>34.002571279303</Latitude>
+                      <Longitude>-117.340498119593</Longitude>
+                      <GUID>f529a415-0f49-4fd4-9e63-707e1522ba17</GUID>
+                      <Name>Rear Building PTZ - OLD</Name>
+                      <ThreeDigitID>20</ThreeDigitID>
+                      <IPAddress>10.230.50.46</IPAddress>
+                      <VideoChannel>1</VideoChannel>
+                      <CameraType>CAMERA_TYPE_SAMSUNG_SUNAPI</CameraType>
+                      <Username>NVR</Username>
+                      <PasswordHash>3N1Ba2iWQUmjyIRMdG9EijxCwRzxHacR</PasswordHash>
+                      <StreamURL />
+                      <Indoor>false</Indoor>
+                      <RealTime>true</RealTime>
+                      <Range>0</Range>
+                      <HasMicrophone>false</HasMicrophone>
+                      <HasSpeaker>false</HasSpeaker>
+                      <HasPTZ>true</HasPTZ>
+                      <HasALPR>false</HasALPR>
+                      <HasFusion>false</HasFusion>
+                      <PTZType />
+                      <PrivacyMaskList />
+                    </CameraItem>
+                    <PresetList>
+                      <Preset>
+                        <Latitude>34.0025223604246</Latitude>
+                        <Longitude>-117.340547740459</Longitude>
+                        <Name>South Alley</Name>
+                        <PresetID>1</PresetID>
+                      </Preset>
+                      <Preset>
+                        <Latitude>34.0013994420623</Latitude>
+                        <Longitude>-117.340542376041</Longitude>
+                        <Name>Columbia Driveway</Name>
+                        <PresetID>2</PresetID>
+                      </Preset>
+                      <Preset>
+                        <Latitude>34.0026957999571</Latitude>
+                        <Longitude>-117.340547740459</Longitude>
+                        <Name>North Alley</Name>
+                        <PresetID>3</PresetID>
+                      </Preset>
+                      <Preset>
+                        <Latitude>34.001620691508</Latitude>
+                        <Longitude>-117.340636253357</Longitude>
+                        <Name>Dumpster Camp</Name>
+                        <PresetID>4</PresetID>
+                      </Preset>
+                    </PresetList>
+                    <CameraCoverageList>
+                      <LatLng>
+                        <Latitude>34.0034484789524</Latitude>
+                        <Longitude>-117.340486049652</Longitude>
+                      </LatLng>
+                      <LatLng>
+                        <Latitude>34.0034484789524</Latitude>
+                        <Longitude>-117.340663075447</Longitude>
+                      </LatLng>
+                      <LatLng>
+                        <Latitude>34.00315941543</Latitude>
+                        <Longitude>-117.340582609177</Longitude>
+                      </LatLng>
+                      <LatLng>
+                        <Latitude>34.0030304483103</Latitude>
+                        <Longitude>-117.340652346611</Longitude>
+                      </LatLng>
+                      <LatLng>
+                        <Latitude>34.0032216753487</Latitude>
+                        <Longitude>-117.340968847275</Longitude>
+                      </LatLng>
+                      <LatLng>
+                        <Latitude>34.0029859768443</Latitude>
+                        <Longitude>-117.340995669365</Longitude>
+                      </LatLng>
+                      <LatLng>
+                        <Latitude>34.0029815296964</Latitude>
+                        <Longitude>-117.340861558914</Longitude>
+                      </LatLng>
+                      <LatLng>
+                        <Latitude>34.0028525623066</Latitude>
+                        <Longitude>-117.340861558914</Longitude>
+                      </LatLng>
+                      <LatLng>
+                        <Latitude>34.0027636191651</Latitude>
+                        <Longitude>-117.340609431267</Longitude>
+                      </LatLng>
+                      <LatLng>
+                        <Latitude>34.002683570258</Latitude>
+                        <Longitude>-117.340630888939</Longitude>
+                      </LatLng>
+                      <LatLng>
+                        <Latitude>34.0026257571116</Latitude>
+                        <Longitude>-117.34087228775</Longitude>
+                      </LatLng>
+                      <LatLng>
+                        <Latitude>34.0023989513109</Latitude>
+                        <Longitude>-117.340880334377</Longitude>
+                      </LatLng>
+                      <LatLng>
+                        <Latitude>34.0025979623157</Latitude>
+                        <Longitude>-117.340624183416</Longitude>
+                      </LatLng>
+                      <LatLng>
+                        <Latitude>34.0025501552453</Latitude>
+                        <Longitude>-117.340617477894</Longitude>
+                      </LatLng>
+                      <LatLng>
+                        <Latitude>34.0023222374472</Latitude>
+                        <Longitude>-117.34081864357</Longitude>
+                      </LatLng>
+                      <LatLng>
+                        <Latitude>34.001620691508</Latitude>
+                        <Longitude>-117.340892404318</Longitude>
+                      </LatLng>
+                      <LatLng>
+                        <Latitude>34.0016284741414</Latitude>
+                        <Longitude>-117.340739518404</Longitude>
+                      </LatLng>
+                      <LatLng>
+                        <Latitude>34.0020531824788</Latitude>
+                        <Longitude>-117.340641617775</Longitude>
+                      </LatLng>
+                      <LatLng>
+                        <Latitude>34.0016773935345</Latitude>
+                        <Longitude>-117.340621501207</Longitude>
+                      </LatLng>
+                      <LatLng>
+                        <Latitude>34.0015673248603</Latitude>
+                        <Longitude>-117.340590655804</Longitude>
+                      </LatLng>
+                      <LatLng>
+                        <Latitude>34.0009847367749</Latitude>
+                        <Longitude>-117.34058663249</Longitude>
+                      </LatLng>
+                      <LatLng>
+                        <Latitude>34.0009891840273</Latitude>
+                        <Longitude>-117.340457886457</Longitude>
+                      </LatLng>
+                    </CameraCoverageList>
+                    <Permissions>
+                      <CameraOrSitePermission>
+                        <UserOrGroupName>detect</UserOrGroupName>
+                        <SettingType>SETTING_TYPE_USER</SettingType>
+                        <PermissionBitsDeny>135004160</PermissionBitsDeny>
+                        <PermissionBitsAllow>1048576</PermissionBitsAllow>
+                      </CameraOrSitePermission>
+                      <CameraOrSitePermission>
+                        <UserOrGroupName>SteveWolff</UserOrGroupName>
+                        <SettingType>SETTING_TYPE_USER</SettingType>
+                        <PermissionBitsDeny>640</PermissionBitsDeny>
+                        <PermissionBitsAllow>256</PermissionBitsAllow>
+                      </CameraOrSitePermission>
+                      <CameraOrSitePermission>
+                        <UserOrGroupName>Evelin Sosa</UserOrGroupName>
+                        <SettingType>SETTING_TYPE_USER</SettingType>
+                        <PermissionBitsDeny>0</PermissionBitsDeny>
+                        <PermissionBitsAllow>1</PermissionBitsAllow>
+                      </CameraOrSitePermission>
+                    </Permissions>
+                    <AlarmEntryList />
+                  </CameraSystem>
+                  <CameraSystem>
+                    <CameraItem>
+                      <Latitude>34.0026513374889</Latitude>
+                      <Longitude>-117.340529499079</Longitude>
+                      <GUID>c060094a-d9b0-45cb-930c-1546141d6e7b</GUID>
+                      <Name>Lab Demo LPR</Name>
+                      <ThreeDigitID>0</ThreeDigitID>
+                      <IPAddress>10.230.50.65</IPAddress>
+                      <VideoChannel>1</VideoChannel>
+                      <CameraType>CAMERA_TYPE_SAMSUNG_SUNAPI</CameraType>
+                      <Username>NVR</Username>
+                      <PasswordHash>3N1Ba2iWQUmjyIRMdG9EijxCwRzxHacR</PasswordHash>
+                      <StreamURL />
+                      <Indoor>false</Indoor>
+                      <RealTime>true</RealTime>
+                      <Range>0</Range>
+                      <HasMicrophone>false</HasMicrophone>
+                      <HasSpeaker>false</HasSpeaker>
+                      <HasPTZ>false</HasPTZ>
+                      <HasALPR>false</HasALPR>
+                      <HasFusion>false</HasFusion>
+                      <PTZType />
+                      <PrivacyMaskList />
+                    </CameraItem>
+                    <PresetList />
+                    <CameraCoverageList>
+                      <LatLng>
+                        <Latitude>34.0026422019002</Latitude>
+                        <Longitude>-117.340531964441</Longitude>
+                      </LatLng>
+                      <LatLng>
+                        <Latitude>34.0024390217714</Latitude>
+                        <Longitude>-117.340546046038</Longitude>
+                      </LatLng>
+                      <LatLng>
+                        <Latitude>34.0024387438229</Latitude>
+                        <Longitude>-117.340509836216</Longitude>
+                      </LatLng>
+                    </CameraCoverageList>
+                    <Permissions>
+                      <CameraOrSitePermission>
+                        <UserOrGroupName>SteveWolff</UserOrGroupName>
+                        <SettingType>SETTING_TYPE_USER</SettingType>
+                        <PermissionBitsDeny>640</PermissionBitsDeny>
+                        <PermissionBitsAllow>256</PermissionBitsAllow>
+                      </CameraOrSitePermission>
+                      <CameraOrSitePermission>
+                        <UserOrGroupName>Evelin Sosa</UserOrGroupName>
+                        <SettingType>SETTING_TYPE_USER</SettingType>
+                        <PermissionBitsDeny>0</PermissionBitsDeny>
+                        <PermissionBitsAllow>1</PermissionBitsAllow>
+                      </CameraOrSitePermission>
+                    </Permissions>
+                    <AlarmEntryList />
+                  </CameraSystem>
+                  <CameraSystem>
+                    <CameraItem>
+                      <Latitude>34.0026573276119</Latitude>
+                      <Longitude>-117.340499554747</Longitude>
+                      <GUID>5efd8500-fbcc-41d7-bf0f-dd9db6cd6b5d</GUID>
+                      <Name>Rear Panoramic - OLD</Name>
+                      <ThreeDigitID>0</ThreeDigitID>
+                      <IPAddress>10.230.50.56</IPAddress>
+                      <VideoChannel>1</VideoChannel>
+                      <CameraType>CAMERA_TYPE_SAMSUNG_SUNAPI</CameraType>
+                      <Username>NVR</Username>
+                      <PasswordHash>3N1Ba2iWQUmjyIRMdG9EijxCwRzxHacR</PasswordHash>
+                      <StreamURL />
+                      <Indoor>false</Indoor>
+                      <RealTime>true</RealTime>
+                      <Range>0</Range>
+                      <HasMicrophone>false</HasMicrophone>
+                      <HasSpeaker>false</HasSpeaker>
+                      <HasPTZ>false</HasPTZ>
+                      <HasALPR>false</HasALPR>
+                      <HasFusion>false</HasFusion>
+                      <PTZType />
+                      <PrivacyMaskList />
+                    </CameraItem>
+                    <PresetList />
+                    <CameraCoverageList />
+                    <Permissions>
+                      <CameraOrSitePermission>
+                        <UserOrGroupName>SteveWolff</UserOrGroupName>
+                        <SettingType>SETTING_TYPE_USER</SettingType>
+                        <PermissionBitsDeny>640</PermissionBitsDeny>
+                        <PermissionBitsAllow>256</PermissionBitsAllow>
+                      </CameraOrSitePermission>
+                      <CameraOrSitePermission>
+                        <UserOrGroupName>Evelin Sosa</UserOrGroupName>
+                        <SettingType>SETTING_TYPE_USER</SettingType>
+                        <PermissionBitsDeny>0</PermissionBitsDeny>
+                        <PermissionBitsAllow>1</PermissionBitsAllow>
+                      </CameraOrSitePermission>
+                    </Permissions>
+                    <AlarmEntryList />
+                  </CameraSystem>
+                  <CameraSystem>
+                    <CameraItem>
+                      <Latitude>34.0019680643986</Latitude>
+                      <Longitude>-117.340478799088</Longitude>
+                      <GUID>fe67436e-628d-48f6-9fad-216ac222ba32</GUID>
+                      <Name>SW Driveway LPR</Name>
+                      <ThreeDigitID>0</ThreeDigitID>
+                      <IPAddress>10.230.50.74</IPAddress>
+                      <VideoChannel>1</VideoChannel>
+                      <CameraType>CAMERA_TYPE_SAMSUNG_SUNAPI</CameraType>
+                      <Username>NVR</Username>
+                      <PasswordHash>3N1Ba2iWQUmjyIRMdG9EijxCwRzxHacR</PasswordHash>
+                      <StreamURL />
+                      <Indoor>false</Indoor>
+                      <RealTime>true</RealTime>
+                      <Range>0</Range>
+                      <HasMicrophone>false</HasMicrophone>
+                      <HasSpeaker>false</HasSpeaker>
+                      <HasPTZ>false</HasPTZ>
+                      <HasALPR>false</HasALPR>
+                      <HasFusion>false</HasFusion>
+                      <PTZType />
+                      <PrivacyMaskList />
+                    </CameraItem>
+                    <PresetList />
+                    <CameraCoverageList />
+                    <Permissions>
+                      <CameraOrSitePermission>
+                        <UserOrGroupName>SteveWolff</UserOrGroupName>
+                        <SettingType>SETTING_TYPE_USER</SettingType>
+                        <PermissionBitsDeny>640</PermissionBitsDeny>
+                        <PermissionBitsAllow>256</PermissionBitsAllow>
+                      </CameraOrSitePermission>
+                      <CameraOrSitePermission>
+                        <UserOrGroupName>MikeV</UserOrGroupName>
+                        <SettingType>SETTING_TYPE_USER</SettingType>
+                        <PermissionBitsDeny>135266304</PermissionBitsDeny>
+                        <PermissionBitsAllow>786432</PermissionBitsAllow>
+                      </CameraOrSitePermission>
+                      <CameraOrSitePermission>
+                        <UserOrGroupName>detect</UserOrGroupName>
+                        <SettingType>SETTING_TYPE_USER</SettingType>
+                        <PermissionBitsDeny>135266304</PermissionBitsDeny>
+                        <PermissionBitsAllow>786432</PermissionBitsAllow>
+                      </CameraOrSitePermission>
+                      <CameraOrSitePermission>
+                        <UserOrGroupName>Ray Leblond</UserOrGroupName>
+                        <SettingType>SETTING_TYPE_USER</SettingType>
+                        <PermissionBitsDeny>135266304</PermissionBitsDeny>
+                        <PermissionBitsAllow>786432</PermissionBitsAllow>
+                      </CameraOrSitePermission>
+                    </Permissions>
+                    <AlarmEntryList>
+                      <AlarmEntry>
+                        <AlarmType>AlarmTypeMotionAnalytic1</AlarmType>
+                        <AlarmPosition>-1</AlarmPosition>
+                        <AlarmPreset>-1</AlarmPreset>
+                        <AlarmSoundFile />
+                      </AlarmEntry>
+                    </AlarmEntryList>
+                  </CameraSystem>
+                </CameraSystemList>
+                <Permissions>
+                  <CameraOrSitePermission>
+                    <UserOrGroupName>Evelin Sosa</UserOrGroupName>
+                    <SettingType>SETTING_TYPE_USER</SettingType>
+                    <PermissionBitsDeny>768</PermissionBitsDeny>
+                    <PermissionBitsAllow>128</PermissionBitsAllow>
+                  </CameraOrSitePermission>
+                </Permissions>
+                <SiteList />
+              </Site>
+            </SiteList>
+          </Site>
+          <Site>
+            <Name>Offices</Name>
+            <SiteType>SITE_TYPE_BUSINESSPARK</SiteType>
+            <CameraSystemList>
+              <CameraSystem>
+                <CameraItem>
+                  <Latitude>34.0026146391943</Latitude>
+                  <Longitude>-117.340282201767</Longitude>
+                  <GUID>c7e9d4c8-9f48-42ac-bc25-da9feaf3c821</GUID>
+                  <Name>Kitchen Fisheye - OLD</Name>
+                  <ThreeDigitID>16</ThreeDigitID>
+                  <IPAddress>10.230.50.57</IPAddress>
+                  <VideoChannel>1</VideoChannel>
+                  <CameraType>CAMERA_TYPE_SAMSUNG</CameraType>
+                  <Username>NVR</Username>
+                  <PasswordHash>3N1Ba2iWQUmjyIRMdG9EijxCwRzxHacR</PasswordHash>
+                  <StreamURL />
+                  <Indoor>true</Indoor>
+                  <RealTime>true</RealTime>
+                  <Range>0</Range>
+                  <HasMicrophone>false</HasMicrophone>
+                  <HasSpeaker>false</HasSpeaker>
+                  <HasPTZ>false</HasPTZ>
+                  <HasALPR>false</HasALPR>
+                  <HasFusion>false</HasFusion>
+                  <PTZType />
+                  <PrivacyMaskList />
+                </CameraItem>
+                <PresetList />
+                <CameraCoverageList />
+                <Permissions>
+                  <CameraOrSitePermission>
+                    <UserOrGroupName>SteveWolff</UserOrGroupName>
+                    <SettingType>SETTING_TYPE_USER</SettingType>
+                    <PermissionBitsDeny>640</PermissionBitsDeny>
+                    <PermissionBitsAllow>256</PermissionBitsAllow>
+                  </CameraOrSitePermission>
+                </Permissions>
+                <AlarmEntryList />
+              </CameraSystem>
+              <CameraSystem>
+                <CameraItem>
+                  <Latitude>34.0026146391943</Latitude>
+                  <Longitude>-117.340282201767</Longitude>
+                  <GUID>d7e1b6e0-e4e7-4a4d-9515-a0a30dfab6a7</GUID>
+                  <Name>Reception - OLD</Name>
+                  <ThreeDigitID>8</ThreeDigitID>
+                  <IPAddress>10.230.50.45</IPAddress>
+                  <VideoChannel>1</VideoChannel>
+                  <CameraType>CAMERA_TYPE_SAMSUNG_SUNAPI</CameraType>
+                  <Username>admin</Username>
+                  <PasswordHash>3BYC0+c3LEC5O3LP3YPc9T9o40ifUCL9</PasswordHash>
+                  <StreamURL />
+                  <Indoor>true</Indoor>
+                  <RealTime>true</RealTime>
+                  <Range>0</Range>
+                  <HasMicrophone>true</HasMicrophone>
+                  <HasSpeaker>false</HasSpeaker>
+                  <HasPTZ>false</HasPTZ>
+                  <HasALPR>false</HasALPR>
+                  <HasFusion>false</HasFusion>
+                  <PTZType />
+                  <PrivacyMaskList>
+                    <PrivacyMask>
+                      <XPos>65.25</XPos>
+                      <YPos>58.333332061767578</YPos>
+                      <Width>0</Width>
+                      <Height>0</Height>
+                    </PrivacyMask>
+                  </PrivacyMaskList>
+                </CameraItem>
+                <PresetList />
+                <CameraCoverageList />
+                <Permissions>
+                  <CameraOrSitePermission>
+                    <UserOrGroupName>SteveWolff</UserOrGroupName>
+                    <SettingType>SETTING_TYPE_USER</SettingType>
+                    <PermissionBitsDeny>640</PermissionBitsDeny>
+                    <PermissionBitsAllow>256</PermissionBitsAllow>
+                  </CameraOrSitePermission>
+                </Permissions>
+                <AlarmEntryList />
+              </CameraSystem>
+            </CameraSystemList>
+            <Permissions>
+              <CameraOrSitePermission>
+                <UserOrGroupName>Jen.Hasselbeck</UserOrGroupName>
+                <SettingType>SETTING_TYPE_USER</SettingType>
+                <PermissionBitsDeny>768</PermissionBitsDeny>
+                <PermissionBitsAllow>128</PermissionBitsAllow>
+              </CameraOrSitePermission>
+            </Permissions>
+            <SiteList />
+          </Site>
+          <Site>
+            <Name>Lab</Name>
+            <SiteType>SITE_TYPE_HOSPITAL</SiteType>
+            <CameraSystemList />
+            <Permissions>
+              <CameraOrSitePermission>
+                <UserOrGroupName>keith.rhodes</UserOrGroupName>
+                <SettingType>SETTING_TYPE_USER</SettingType>
+                <PermissionBitsDeny>768</PermissionBitsDeny>
+                <PermissionBitsAllow>128</PermissionBitsAllow>
+              </CameraOrSitePermission>
+              <CameraOrSitePermission>
+                <UserOrGroupName>Jen.Hasselbeck</UserOrGroupName>
+                <SettingType>SETTING_TYPE_USER</SettingType>
+                <PermissionBitsDeny>768</PermissionBitsDeny>
+                <PermissionBitsAllow>128</PermissionBitsAllow>
+              </CameraOrSitePermission>
+            </Permissions>
+            <SiteList />
+          </Site>
+        </SiteList>
+      </Site>
+      <Site>
+        <Name>Interview Room 101</Name>
+        <SiteType>SITE_TYPE_INTERVIEW</SiteType>
+        <CameraSystemList>
+          <CameraSystem>
+            <CameraItem>
+              <Latitude>34.0026146391943</Latitude>
+              <Longitude>-117.340282201767</Longitude>
+              <GUID>9be05bfc-67ff-4c16-879e-c5de07a42a6a</GUID>
+              <Name>Thermostat Covert - Presales - OLD</Name>
+              <ThreeDigitID>0</ThreeDigitID>
+              <IPAddress>10.230.50.50</IPAddress>
+              <VideoChannel>1</VideoChannel>
+              <CameraType>CAMERA_TYPE_SAMSUNG</CameraType>
+              <Username>NVR</Username>
+              <PasswordHash>3N1Ba2iWQUmjyIRMdG9EijxCwRzxHacR</PasswordHash>
+              <StreamURL />
+              <Indoor>true</Indoor>
+              <RealTime>true</RealTime>
+              <Range>0</Range>
+              <HasMicrophone>false</HasMicrophone>
+              <HasSpeaker>false</HasSpeaker>
+              <HasPTZ>false</HasPTZ>
+              <HasALPR>false</HasALPR>
+              <HasFusion>false</HasFusion>
+              <PTZType />
+              <PrivacyMaskList />
+            </CameraItem>
+            <PresetList />
+            <CameraCoverageList />
+            <Permissions>
+              <CameraOrSitePermission>
+                <UserOrGroupName>SteveWolff</UserOrGroupName>
+                <SettingType>SETTING_TYPE_USER</SettingType>
+                <PermissionBitsDeny>640</PermissionBitsDeny>
+                <PermissionBitsAllow>256</PermissionBitsAllow>
+              </CameraOrSitePermission>
+              <CameraOrSitePermission>
+                <UserOrGroupName>Ray Leblond</UserOrGroupName>
+                <SettingType>SETTING_TYPE_USER</SettingType>
+                <PermissionBitsDeny>640</PermissionBitsDeny>
+                <PermissionBitsAllow>256</PermissionBitsAllow>
+              </CameraOrSitePermission>
+              <CameraOrSitePermission>
+                <UserOrGroupName>MikeV</UserOrGroupName>
+                <SettingType>SETTING_TYPE_USER</SettingType>
+                <PermissionBitsDeny>0</PermissionBitsDeny>
+                <PermissionBitsAllow>1</PermissionBitsAllow>
+              </CameraOrSitePermission>
+            </Permissions>
+            <AlarmEntryList />
+          </CameraSystem>
+        </CameraSystemList>
+        <Permissions>
+          <CameraOrSitePermission>
+            <UserOrGroupName>Johnny User</UserOrGroupName>
+            <SettingType>SETTING_TYPE_USER</SettingType>
+            <PermissionBitsDeny>4</PermissionBitsDeny>
+            <PermissionBitsAllow>1024</PermissionBitsAllow>
+          </CameraOrSitePermission>
+          <CameraOrSitePermission>
+            <UserOrGroupName>Evelin Sosa</UserOrGroupName>
+            <SettingType>SETTING_TYPE_USER</SettingType>
+            <PermissionBitsDeny>1</PermissionBitsDeny>
+            <PermissionBitsAllow>0</PermissionBitsAllow>
+          </CameraOrSitePermission>
+        </Permissions>
+        <SiteList />
+      </Site>
+      <Site>
+        <Name>Interview Room 102</Name>
+        <SiteType>SITE_TYPE_INTERVIEW</SiteType>
+        <CameraSystemList>
+          <CameraSystem>
+            <CameraItem>
+              <Latitude>34.0026146391943</Latitude>
+              <Longitude>-117.340282201767</Longitude>
+              <GUID>07bc61a1-bf8e-4210-894d-ad1eee45e294</GUID>
+              <Name>Conference Room Covert - OLD</Name>
+              <ThreeDigitID>13</ThreeDigitID>
+              <IPAddress>10.230.50.51</IPAddress>
+              <VideoChannel>1</VideoChannel>
+              <CameraType>CAMERA_TYPE_SAMSUNG</CameraType>
+              <Username>admin</Username>
+              <PasswordHash>3BYC0+c3LEC5O3LP3YPc9T9o40ifUCL9</PasswordHash>
+              <StreamURL />
+              <Indoor>true</Indoor>
+              <RealTime>true</RealTime>
+              <Range>0</Range>
+              <HasMicrophone>false</HasMicrophone>
+              <HasSpeaker>false</HasSpeaker>
+              <HasPTZ>false</HasPTZ>
+              <HasALPR>false</HasALPR>
+              <HasFusion>false</HasFusion>
+              <PTZType />
+              <PrivacyMaskList />
+            </CameraItem>
+            <PresetList />
+            <CameraCoverageList />
+            <Permissions>
+              <CameraOrSitePermission>
+                <UserOrGroupName>SteveWolff</UserOrGroupName>
+                <SettingType>SETTING_TYPE_USER</SettingType>
+                <PermissionBitsDeny>640</PermissionBitsDeny>
+                <PermissionBitsAllow>256</PermissionBitsAllow>
+              </CameraOrSitePermission>
+              <CameraOrSitePermission>
+                <UserOrGroupName>Ray Leblond</UserOrGroupName>
+                <SettingType>SETTING_TYPE_USER</SettingType>
+                <PermissionBitsDeny>640</PermissionBitsDeny>
+                <PermissionBitsAllow>256</PermissionBitsAllow>
+              </CameraOrSitePermission>
+              <CameraOrSitePermission>
+                <UserOrGroupName>MikeV</UserOrGroupName>
+                <SettingType>SETTING_TYPE_USER</SettingType>
+                <PermissionBitsDeny>1</PermissionBitsDeny>
+                <PermissionBitsAllow>0</PermissionBitsAllow>
+              </CameraOrSitePermission>
+            </Permissions>
+            <AlarmEntryList />
+          </CameraSystem>
+        </CameraSystemList>
+        <Permissions>
+          <CameraOrSitePermission>
+            <UserOrGroupName>Johnny User</UserOrGroupName>
+            <SettingType>SETTING_TYPE_USER</SettingType>
+            <PermissionBitsDeny>4</PermissionBitsDeny>
+            <PermissionBitsAllow>1024</PermissionBitsAllow>
+          </CameraOrSitePermission>
+        </Permissions>
+        <SiteList />
+      </Site>
+      <Site>
+        <Name>Interview Room 103</Name>
+        <SiteType>SITE_TYPE_INTERVIEW</SiteType>
+        <CameraSystemList />
+        <Permissions>
+          <CameraOrSitePermission>
+            <UserOrGroupName>Johnny User</UserOrGroupName>
+            <SettingType>SETTING_TYPE_USER</SettingType>
+            <PermissionBitsDeny>0</PermissionBitsDeny>
+            <PermissionBitsAllow>1024</PermissionBitsAllow>
+          </CameraOrSitePermission>
+        </Permissions>
+        <SiteList />
+      </Site>
+      <Site>
+        <Name>Hunter Hobby Park</Name>
+        <SiteType>SITE_TYPE_PARK</SiteType>
+        <CameraSystemList />
+        <Permissions>
+          <CameraOrSitePermission>
+            <UserOrGroupName>User.JenHass</UserOrGroupName>
+            <SettingType>SETTING_TYPE_USER</SettingType>
+            <PermissionBitsDeny>1</PermissionBitsDeny>
+            <PermissionBitsAllow>0</PermissionBitsAllow>
+          </CameraOrSitePermission>
+          <CameraOrSitePermission>
+            <UserOrGroupName>Johnny User</UserOrGroupName>
+            <SettingType>SETTING_TYPE_USER</SettingType>
+            <PermissionBitsDeny>0</PermissionBitsDeny>
+            <PermissionBitsAllow>1024</PermissionBitsAllow>
+          </CameraOrSitePermission>
+        </Permissions>
+        <SiteList />
+      </Site>
+      <Site>
+        <Name>Big Camera</Name>
+        <SiteType>SITE_TYPE_PARK</SiteType>
+        <CameraSystemList>
+          <CameraSystem>
+            <CameraItem>
+              <Latitude>34.0023390996708</Latitude>
+              <Longitude>-117.340347016693</Longitude>
+              <GUID>138a90f6-594d-4878-a67d-7095e5c2bf12</GUID>
+              <Name>Test 2</Name>
+              <ThreeDigitID>0</ThreeDigitID>
+              <IPAddress>10.230.50.112</IPAddress>
+              <VideoChannel>2</VideoChannel>
+              <CameraType>CAMERA_TYPE_SAMSUNG_SUNAPI</CameraType>
+              <Username>admin</Username>
+              <PasswordHash>3BYC0+c3LEC5O3LP3YPc9T9o40ifUCL9</PasswordHash>
+              <StreamURL />
+              <Indoor>false</Indoor>
+              <RealTime>true</RealTime>
+              <Range>0</Range>
+              <HasMicrophone>false</HasMicrophone>
+              <HasSpeaker>false</HasSpeaker>
+              <HasPTZ>false</HasPTZ>
+              <HasALPR>false</HasALPR>
+              <HasFusion>false</HasFusion>
+              <PTZType />
+              <PrivacyMaskList />
+            </CameraItem>
+            <PresetList />
+            <CameraCoverageList />
+            <Permissions>
+              <CameraOrSitePermission>
+                <UserOrGroupName />
+                <SettingType>SETTING_TYPE_DEFAULT</SettingType>
+                <PermissionBitsDeny>112</PermissionBitsDeny>
+                <PermissionBitsAllow>0</PermissionBitsAllow>
+              </CameraOrSitePermission>
+            </Permissions>
+            <AlarmEntryList />
+          </CameraSystem>
+          <CameraSystem>
+            <CameraItem>
+              <Latitude>34.0023390996708</Latitude>
+              <Longitude>-117.340347016693</Longitude>
+              <GUID>9135a39f-8f42-4658-8786-6a5f8204a4d0</GUID>
+              <Name>Test 3</Name>
+              <ThreeDigitID>0</ThreeDigitID>
+              <IPAddress>10.230.50.112</IPAddress>
+              <VideoChannel>3</VideoChannel>
+              <CameraType>CAMERA_TYPE_SAMSUNG_SUNAPI</CameraType>
+              <Username>admin</Username>
+              <PasswordHash>3BYC0+c3LEC5O3LP3YPc9T9o40ifUCL9</PasswordHash>
+              <StreamURL />
+              <Indoor>false</Indoor>
+              <RealTime>true</RealTime>
+              <Range>0</Range>
+              <HasMicrophone>false</HasMicrophone>
+              <HasSpeaker>false</HasSpeaker>
+              <HasPTZ>false</HasPTZ>
+              <HasALPR>false</HasALPR>
+              <HasFusion>false</HasFusion>
+              <PTZType />
+              <PrivacyMaskList />
+            </CameraItem>
+            <PresetList />
+            <CameraCoverageList />
+            <Permissions>
+              <CameraOrSitePermission>
+                <UserOrGroupName />
+                <SettingType>SETTING_TYPE_DEFAULT</SettingType>
+                <PermissionBitsDeny>112</PermissionBitsDeny>
+                <PermissionBitsAllow>0</PermissionBitsAllow>
+              </CameraOrSitePermission>
+            </Permissions>
+            <AlarmEntryList />
+          </CameraSystem>
+          <CameraSystem>
+            <CameraItem>
+              <Latitude>34.0023390996708</Latitude>
+              <Longitude>-117.340347016693</Longitude>
+              <GUID>4c3c3129-c11e-442d-9c56-f767b161932a</GUID>
+              <Name>Test 4</Name>
+              <ThreeDigitID>0</ThreeDigitID>
+              <IPAddress>10.230.50.112</IPAddress>
+              <VideoChannel>4</VideoChannel>
+              <CameraType>CAMERA_TYPE_SAMSUNG_SUNAPI</CameraType>
+              <Username>admin</Username>
+              <PasswordHash>3BYC0+c3LEC5O3LP3YPc9T9o40ifUCL9</PasswordHash>
+              <StreamURL />
+              <Indoor>false</Indoor>
+              <RealTime>true</RealTime>
+              <Range>0</Range>
+              <HasMicrophone>false</HasMicrophone>
+              <HasSpeaker>false</HasSpeaker>
+              <HasPTZ>false</HasPTZ>
+              <HasALPR>false</HasALPR>
+              <HasFusion>false</HasFusion>
+              <PTZType />
+              <PrivacyMaskList />
+            </CameraItem>
+            <PresetList />
+            <CameraCoverageList />
+            <Permissions>
+              <CameraOrSitePermission>
+                <UserOrGroupName />
+                <SettingType>SETTING_TYPE_DEFAULT</SettingType>
+                <PermissionBitsDeny>112</PermissionBitsDeny>
+                <PermissionBitsAllow>0</PermissionBitsAllow>
+              </CameraOrSitePermission>
+            </Permissions>
+            <AlarmEntryList />
+          </CameraSystem>
+          <CameraSystem>
+            <CameraItem>
+              <Latitude>34.0023390996708</Latitude>
+              <Longitude>-117.340347016693</Longitude>
+              <GUID>f03484e8-067d-405e-ac56-46409cfb0f13</GUID>
+              <Name>Test 1</Name>
+              <ThreeDigitID>0</ThreeDigitID>
+              <IPAddress>10.230.50.112</IPAddress>
+              <VideoChannel>1</VideoChannel>
+              <CameraType>CAMERA_TYPE_SAMSUNG_SUNAPI</CameraType>
+              <Username>admin</Username>
+              <PasswordHash>3BYC0+c3LEC5O3LP3YPc9T9o40ifUCL9</PasswordHash>
+              <StreamURL />
+              <Indoor>false</Indoor>
+              <RealTime>true</RealTime>
+              <Range>0</Range>
+              <HasMicrophone>false</HasMicrophone>
+              <HasSpeaker>false</HasSpeaker>
+              <HasPTZ>false</HasPTZ>
+              <HasALPR>false</HasALPR>
+              <HasFusion>false</HasFusion>
+              <PTZType />
+              <PrivacyMaskList />
+            </CameraItem>
+            <PresetList />
+            <CameraCoverageList />
+            <Permissions>
+              <CameraOrSitePermission>
+                <UserOrGroupName />
+                <SettingType>SETTING_TYPE_DEFAULT</SettingType>
+                <PermissionBitsDeny>112</PermissionBitsDeny>
+                <PermissionBitsAllow>0</PermissionBitsAllow>
+              </CameraOrSitePermission>
+            </Permissions>
+            <AlarmEntryList />
+          </CameraSystem>
+          <CameraSystem>
+            <CameraItem>
+              <Latitude>34.0023390996708</Latitude>
+              <Longitude>-117.340347016693</Longitude>
+              <GUID>44daffbc-faf9-4e11-8c13-4c8ca71c7e64</GUID>
+              <Name>Test 5</Name>
+              <ThreeDigitID>0</ThreeDigitID>
+              <IPAddress>10.230.50.112</IPAddress>
+              <VideoChannel>5</VideoChannel>
+              <CameraType>CAMERA_TYPE_SAMSUNG_SUNAPI</CameraType>
+              <Username>admin</Username>
+              <PasswordHash>3BYC0+c3LEC5O3LP3YPc9T9o40ifUCL9</PasswordHash>
+              <StreamURL />
+              <Indoor>false</Indoor>
+              <RealTime>true</RealTime>
+              <Range>0</Range>
+              <HasMicrophone>false</HasMicrophone>
+              <HasSpeaker>false</HasSpeaker>
+              <HasPTZ>true</HasPTZ>
+              <HasALPR>false</HasALPR>
+              <HasFusion>false</HasFusion>
+              <PTZType />
+              <PrivacyMaskList />
+            </CameraItem>
+            <PresetList />
+            <CameraCoverageList />
+            <Permissions />
+            <AlarmEntryList />
+          </CameraSystem>
+        </CameraSystemList>
+        <Permissions />
+        <SiteList />
+      </Site>
+    </SiteList>
+    <Permissions>
+      <CameraOrSitePermission>
+        <UserOrGroupName />
+        <SettingType>SETTING_TYPE_DEFAULT</SettingType>
+        <PermissionBitsDeny>96</PermissionBitsDeny>
+        <PermissionBitsAllow>4199455</PermissionBitsAllow>
+      </CameraOrSitePermission>
+      <CameraOrSitePermission>
+        <UserOrGroupName>DEMO ADMINS</UserOrGroupName>
+        <SettingType>SETTING_TYPE_GROUP</SettingType>
+        <PermissionBitsDeny>147456</PermissionBitsDeny>
+        <PermissionBitsAllow>111631</PermissionBitsAllow>
+      </CameraOrSitePermission>
+      <CameraOrSitePermission>
+        <UserOrGroupName>Mark.Domangue</UserOrGroupName>
+        <SettingType>SETTING_TYPE_USER</SettingType>
+        <PermissionBitsDeny>768</PermissionBitsDeny>
+        <PermissionBitsAllow>128</PermissionBitsAllow>
+      </CameraOrSitePermission>
+      <CameraOrSitePermission>
+        <UserOrGroupName>keith.rhodes</UserOrGroupName>
+        <SettingType>SETTING_TYPE_USER</SettingType>
+        <PermissionBitsDeny>135267072</PermissionBitsDeny>
+        <PermissionBitsAllow>786560</PermissionBitsAllow>
+      </CameraOrSitePermission>
+      <CameraOrSitePermission>
+        <UserOrGroupName>tom.hassleback</UserOrGroupName>
+        <SettingType>SETTING_TYPE_USER</SettingType>
+        <PermissionBitsDeny>768</PermissionBitsDeny>
+        <PermissionBitsAllow>128</PermissionBitsAllow>
+      </CameraOrSitePermission>
+      <CameraOrSitePermission>
+        <UserOrGroupName>Tom.Hasslebeck</UserOrGroupName>
+        <SettingType>SETTING_TYPE_USER</SettingType>
+        <PermissionBitsDeny>1573632</PermissionBitsDeny>
+        <PermissionBitsAllow>262272</PermissionBitsAllow>
+      </CameraOrSitePermission>
+      <CameraOrSitePermission>
+        <UserOrGroupName>administrator</UserOrGroupName>
+        <SettingType>SETTING_TYPE_USER</SettingType>
+        <PermissionBitsDeny>640</PermissionBitsDeny>
+        <PermissionBitsAllow>256</PermissionBitsAllow>
+      </CameraOrSitePermission>
+      <CameraOrSitePermission>
+        <UserOrGroupName>keithr</UserOrGroupName>
+        <SettingType>SETTING_TYPE_USER</SettingType>
+        <PermissionBitsDeny>1573504</PermissionBitsDeny>
+        <PermissionBitsAllow>262400</PermissionBitsAllow>
+      </CameraOrSitePermission>
+      <CameraOrSitePermission>
+        <UserOrGroupName>josht</UserOrGroupName>
+        <SettingType>SETTING_TYPE_USER</SettingType>
+        <PermissionBitsDeny>768</PermissionBitsDeny>
+        <PermissionBitsAllow>128</PermissionBitsAllow>
+      </CameraOrSitePermission>
+      <CameraOrSitePermission>
+        <UserOrGroupName>detect</UserOrGroupName>
+        <SettingType>SETTING_TYPE_USER</SettingType>
+        <PermissionBitsDeny>768</PermissionBitsDeny>
+        <PermissionBitsAllow>128</PermissionBitsAllow>
+      </CameraOrSitePermission>
+      <CameraOrSitePermission>
+        <UserOrGroupName>colinm</UserOrGroupName>
+        <SettingType>SETTING_TYPE_USER</SettingType>
+        <PermissionBitsDeny>768</PermissionBitsDeny>
+        <PermissionBitsAllow>128</PermissionBitsAllow>
+      </CameraOrSitePermission>
+      <CameraOrSitePermission>
+        <UserOrGroupName>Ray Leblond</UserOrGroupName>
+        <SettingType>SETTING_TYPE_USER</SettingType>
+        <PermissionBitsDeny>135267072</PermissionBitsDeny>
+        <PermissionBitsAllow>786560</PermissionBitsAllow>
+      </CameraOrSitePermission>
+      <CameraOrSitePermission>
+        <UserOrGroupName>Jen.Hasselbeck</UserOrGroupName>
+        <SettingType>SETTING_TYPE_USER</SettingType>
+        <PermissionBitsDeny>768</PermissionBitsDeny>
+        <PermissionBitsAllow>130</PermissionBitsAllow>
+      </CameraOrSitePermission>
+      <CameraOrSitePermission>
+        <UserOrGroupName>DEMO USERS</UserOrGroupName>
+        <SettingType>SETTING_TYPE_GROUP</SettingType>
+        <PermissionBitsDeny>0</PermissionBitsDeny>
+        <PermissionBitsAllow>4096</PermissionBitsAllow>
+      </CameraOrSitePermission>
+      <CameraOrSitePermission>
+        <UserOrGroupName>MikeV</UserOrGroupName>
+        <SettingType>SETTING_TYPE_USER</SettingType>
+        <PermissionBitsDeny>135267072</PermissionBitsDeny>
+        <PermissionBitsAllow>786560</PermissionBitsAllow>
+      </CameraOrSitePermission>
+      <CameraOrSitePermission>
+        <UserOrGroupName>Evelin Sosa</UserOrGroupName>
+        <SettingType>SETTING_TYPE_USER</SettingType>
+        <PermissionBitsDeny>13319</PermissionBitsDeny>
+        <PermissionBitsAllow>0</PermissionBitsAllow>
+      </CameraOrSitePermission>
+      <CameraOrSitePermission>
+        <UserOrGroupName>Johnny User</UserOrGroupName>
+        <SettingType>SETTING_TYPE_USER</SettingType>
+        <PermissionBitsDeny>1039</PermissionBitsDeny>
+        <PermissionBitsAllow>0</PermissionBitsAllow>
+      </CameraOrSitePermission>
+      <CameraOrSitePermission>
+        <UserOrGroupName>New Group</UserOrGroupName>
+        <SettingType>SETTING_TYPE_GROUP</SettingType>
+        <PermissionBitsDeny>0</PermissionBitsDeny>
+        <PermissionBitsAllow>1024</PermissionBitsAllow>
+      </CameraOrSitePermission>
+      <CameraOrSitePermission>
+        <UserOrGroupName>Alfred Ramirez</UserOrGroupName>
+        <SettingType>SETTING_TYPE_USER</SettingType>
+        <PermissionBitsDeny>768</PermissionBitsDeny>
+        <PermissionBitsAllow>128</PermissionBitsAllow>
+      </CameraOrSitePermission>
+    </Permissions>
+    <GeoSpaces>
+      <StimulusDefinitions>
+        <StimulusDefinition>
+          <Stimulus>STIMULUS_911CALL</Stimulus>
+          <StimulusName>911 Call</StimulusName>
+          <Priority>5</Priority>
+        </StimulusDefinition>
+        <StimulusDefinition>
+          <Stimulus>STIMULUS_CAMERA_ALARM</Stimulus>
+          <StimulusName>Motion Detect</StimulusName>
+          <Priority>5</Priority>
+        </StimulusDefinition>
+        <StimulusDefinition>
+          <Stimulus>STIMULUS_GUNSHOT</Stimulus>
+          <StimulusName>Gun Shot</StimulusName>
+          <Priority>5</Priority>
+        </StimulusDefinition>
+        <StimulusDefinition>
+          <Stimulus>STIMULUS_TRAFFIC_STOP</Stimulus>
+          <StimulusName>Traffic Stop</StimulusName>
+          <Priority>5</Priority>
+        </StimulusDefinition>
+        <StimulusDefinition>
+          <Stimulus>STIMULUS_MOUSE_CLICK</Stimulus>
+          <StimulusName>Mouse Click</StimulusName>
+          <Priority>5</Priority>
+        </StimulusDefinition>
+      </StimulusDefinitions>
+      <GeoSpaceList>
+        <GeoSpace>
+          <Name>Test</Name>
+          <Priority>5</Priority>
+          <GeoPointList>
+            <LatLng>
+              <Latitude>34.0031158252257</Latitude>
+              <Longitude>-117.340189681277</Longitude>
+            </LatLng>
+            <LatLng>
+              <Latitude>34.0031210986604</Latitude>
+              <Longitude>-117.339994568774</Longitude>
+            </LatLng>
+            <LatLng>
+              <Latitude>34.0030243732954</Latitude>
+              <Longitude>-117.339991886565</Longitude>
+            </LatLng>
+            <LatLng>
+              <Latitude>34.0029776782522</Latitude>
+              <Longitude>-117.340104539344</Longitude>
+            </LatLng>
+            <LatLng>
+              <Latitude>34.0028954059707</Latitude>
+              <Longitude>-117.340117950389</Longitude>
+            </LatLng>
+            <LatLng>
+              <Latitude>34.0028976295469</Latitude>
+              <Longitude>-117.340244014213</Longitude>
+            </LatLng>
+            <LatLng>
+              <Latitude>34.0030410500904</Latitude>
+              <Longitude>-117.340252060839</Longitude>
+            </LatLng>
+          </GeoPointList>
+          <GeoSpaceStimulus>
+            <Stimulus>
+              <StimulusEntry>
+                <Stimulus>STIMULUS_911CALL</Stimulus>
+                <StimulusValue>false</StimulusValue>
+              </StimulusEntry>
+              <StimulusEntry>
+                <Stimulus>STIMULUS_CAMERA_ALARM</Stimulus>
+                <StimulusValue>true</StimulusValue>
+              </StimulusEntry>
+              <StimulusEntry>
+                <Stimulus>STIMULUS_GUNSHOT</Stimulus>
+                <StimulusValue>false</StimulusValue>
+              </StimulusEntry>
+              <StimulusEntry>
+                <Stimulus>STIMULUS_TRAFFIC_STOP</Stimulus>
+                <StimulusValue>false</StimulusValue>
+              </StimulusEntry>
+              <StimulusEntry>
+                <Stimulus>STIMULUS_MOUSE_CLICK</Stimulus>
+                <StimulusValue>true</StimulusValue>
+              </StimulusEntry>
+            </Stimulus>
+          </GeoSpaceStimulus>
+          <GeoSpaceActions>
+            <GeoSpaceActionList>
+              <GeoSpaceAction>
+                <IPAddress />
+                <CameraGUID>9be05bfc-67ff-4c16-879e-c5de07a42a6a</CameraGUID>
+                <CameraPresetID>0</CameraPresetID>
+              </GeoSpaceAction>
+              <GeoSpaceAction>
+                <IPAddress />
+                <CameraGUID>f529a415-0f49-4fd4-9e63-707e1522ba17</CameraGUID>
+                <CameraPresetID>3</CameraPresetID>
+              </GeoSpaceAction>
+              <GeoSpaceAction>
+                <IPAddress />
+                <CameraGUID>93096b95-9023-4bca-83bc-a00cfea0071f</CameraGUID>
+                <CameraPresetID>1</CameraPresetID>
+              </GeoSpaceAction>
+              <GeoSpaceAction>
+                <IPAddress />
+                <CameraGUID>23c4254e-d15c-409d-bf3c-d0d7d22db026</CameraGUID>
+                <CameraPresetID>0</CameraPresetID>
+              </GeoSpaceAction>
+            </GeoSpaceActionList>
+          </GeoSpaceActions>
+        </GeoSpace>
+        <GeoSpace>
+          <Name>Test 2</Name>
+          <Priority>5</Priority>
+          <GeoPointList>
+            <LatLng>
+              <Latitude>34.0027629229788</Latitude>
+              <Longitude>-117.340248454885</Longitude>
+            </LatLng>
+            <LatLng>
+              <Latitude>34.002883552093</Latitude>
+              <Longitude>-117.34024711378</Longitude>
+            </LatLng>
+            <LatLng>
+              <Latitude>34.0029007848096</Latitude>
+              <Longitude>-117.340040583686</Longitude>
+            </LatLng>
+            <LatLng>
+              <Latitude>34.0026640936146</Latitude>
+              <Longitude>-117.340012420491</Longitude>
+            </LatLng>
+            <LatLng>
+              <Latitude>34.0026991150287</Latitude>
+              <Longitude>-117.340281982497</Longitude>
+            </LatLng>
+          </GeoPointList>
+          <GeoSpaceStimulus>
+            <Stimulus>
+              <StimulusEntry>
+                <Stimulus>STIMULUS_911CALL</Stimulus>
+                <StimulusValue>false</StimulusValue>
+              </StimulusEntry>
+              <StimulusEntry>
+                <Stimulus>STIMULUS_CAMERA_ALARM</Stimulus>
+                <StimulusValue>true</StimulusValue>
+              </StimulusEntry>
+              <StimulusEntry>
+                <Stimulus>STIMULUS_GUNSHOT</Stimulus>
+                <StimulusValue>false</StimulusValue>
+              </StimulusEntry>
+              <StimulusEntry>
+                <Stimulus>STIMULUS_TRAFFIC_STOP</Stimulus>
+                <StimulusValue>false</StimulusValue>
+              </StimulusEntry>
+              <StimulusEntry>
+                <Stimulus>STIMULUS_MOUSE_CLICK</Stimulus>
+                <StimulusValue>true</StimulusValue>
+              </StimulusEntry>
+            </Stimulus>
+          </GeoSpaceStimulus>
+          <GeoSpaceActions>
+            <GeoSpaceActionList>
+              <GeoSpaceAction>
+                <IPAddress />
+                <CameraGUID>f529a415-0f49-4fd4-9e63-707e1522ba17</CameraGUID>
+                <CameraPresetID>4</CameraPresetID>
+              </GeoSpaceAction>
+              <GeoSpaceAction>
+                <IPAddress />
+                <CameraGUID>23c4254e-d15c-409d-bf3c-d0d7d22db026</CameraGUID>
+                <CameraPresetID>0</CameraPresetID>
+              </GeoSpaceAction>
+              <GeoSpaceAction>
+                <IPAddress />
+                <CameraGUID>93096b95-9023-4bca-83bc-a00cfea0071f</CameraGUID>
+                <CameraPresetID>1</CameraPresetID>
+              </GeoSpaceAction>
+            </GeoSpaceActionList>
+          </GeoSpaceActions>
+        </GeoSpace>
+        <GeoSpace>
+          <Name>64bit test</Name>
+          <Priority>5</Priority>
+          <GeoPointList>
+            <LatLng>
+              <Latitude>34.0013678708719</Latitude>
+              <Longitude>-117.340189623235</Longitude>
+            </LatLng>
+            <LatLng>
+              <Latitude>34.0009876316434</Latitude>
+              <Longitude>-117.340130614637</Longitude>
+            </LatLng>
+            <LatLng>
+              <Latitude>34.0009587244979</Latitude>
+              <Longitude>-117.339508342146</Longitude>
+            </LatLng>
+            <LatLng>
+              <Latitude>34.0013878834157</Latitude>
+              <Longitude>-117.339583443998</Longitude>
+            </LatLng>
+          </GeoPointList>
+          <GeoSpaceStimulus>
+            <Stimulus>
+              <StimulusEntry>
+                <Stimulus>STIMULUS_911CALL</Stimulus>
+                <StimulusValue>false</StimulusValue>
+              </StimulusEntry>
+              <StimulusEntry>
+                <Stimulus>STIMULUS_CAMERA_ALARM</Stimulus>
+                <StimulusValue>false</StimulusValue>
+              </StimulusEntry>
+              <StimulusEntry>
+                <Stimulus>STIMULUS_GUNSHOT</Stimulus>
+                <StimulusValue>false</StimulusValue>
+              </StimulusEntry>
+              <StimulusEntry>
+                <Stimulus>STIMULUS_TRAFFIC_STOP</Stimulus>
+                <StimulusValue>false</StimulusValue>
+              </StimulusEntry>
+              <StimulusEntry>
+                <Stimulus>STIMULUS_MOUSE_CLICK</Stimulus>
+                <StimulusValue>true</StimulusValue>
+              </StimulusEntry>
+            </Stimulus>
+          </GeoSpaceStimulus>
+          <GeoSpaceActions>
+            <GeoSpaceActionList>
+              <GeoSpaceAction>
+                <IPAddress />
+                <CameraGUID>12935d1a-f740-4992-9279-b348962ad713</CameraGUID>
+                <CameraPresetID>0</CameraPresetID>
+              </GeoSpaceAction>
+            </GeoSpaceActionList>
+          </GeoSpaceActions>
+        </GeoSpace>
+        <GeoSpace>
+          <Name>LPR Action</Name>
+          <Priority>5</Priority>
+          <GeoPointList>
+            <LatLng>
+              <Latitude>34.0019945782483</Latitude>
+              <Longitude>-117.340940099802</Longitude>
+            </LatLng>
+            <LatLng>
+              <Latitude>34.0013572199228</Latitude>
+              <Longitude>-117.341009141086</Longitude>
+            </LatLng>
+            <LatLng>
+              <Latitude>34.0013471719166</Latitude>
+              <Longitude>-117.340416282057</Longitude>
+            </LatLng>
+            <LatLng>
+              <Latitude>34.002003079486</Latitude>
+              <Longitude>-117.340385331273</Longitude>
+            </LatLng>
+          </GeoPointList>
+          <GeoSpaceStimulus>
+            <Stimulus>
+              <StimulusEntry>
+                <Stimulus>STIMULUS_911CALL</Stimulus>
+                <StimulusValue>false</StimulusValue>
+              </StimulusEntry>
+              <StimulusEntry>
+                <Stimulus>STIMULUS_CAMERA_ALARM</Stimulus>
+                <StimulusValue>true</StimulusValue>
+              </StimulusEntry>
+              <StimulusEntry>
+                <Stimulus>STIMULUS_GUNSHOT</Stimulus>
+                <StimulusValue>false</StimulusValue>
+              </StimulusEntry>
+              <StimulusEntry>
+                <Stimulus>STIMULUS_TRAFFIC_STOP</Stimulus>
+                <StimulusValue>false</StimulusValue>
+              </StimulusEntry>
+              <StimulusEntry>
+                <Stimulus>STIMULUS_MOUSE_CLICK</Stimulus>
+                <StimulusValue>true</StimulusValue>
+              </StimulusEntry>
+            </Stimulus>
+          </GeoSpaceStimulus>
+          <GeoSpaceActions>
+            <GeoSpaceActionList>
+              <GeoSpaceAction>
+                <IPAddress />
+                <CameraGUID>f529a415-0f49-4fd4-9e63-707e1522ba17</CameraGUID>
+                <CameraPresetID>4</CameraPresetID>
+              </GeoSpaceAction>
+              <GeoSpaceAction>
+                <IPAddress />
+                <CameraGUID>5efd8500-fbcc-41d7-bf0f-dd9db6cd6b5d</CameraGUID>
+                <CameraPresetID>0</CameraPresetID>
+              </GeoSpaceAction>
+              <GeoSpaceAction>
+                <IPAddress />
+                <CameraGUID>c060094a-d9b0-45cb-930c-1546141d6e7b</CameraGUID>
+                <CameraPresetID>0</CameraPresetID>
+              </GeoSpaceAction>
+              <GeoSpaceAction>
+                <IPAddress />
+                <CameraGUID>fe67436e-628d-48f6-9fad-216ac222ba32</CameraGUID>
+                <CameraPresetID>0</CameraPresetID>
+              </GeoSpaceAction>
+            </GeoSpaceActionList>
+          </GeoSpaceActions>
+        </GeoSpace>
+        <GeoSpace>
+          <Name>LPR test</Name>
+          <Priority>5</Priority>
+          <GeoPointList />
+          <GeoSpaceStimulus>
+            <Stimulus>
+              <StimulusEntry>
+                <Stimulus>STIMULUS_911CALL</Stimulus>
+                <StimulusValue>false</StimulusValue>
+              </StimulusEntry>
+              <StimulusEntry>
+                <Stimulus>STIMULUS_CAMERA_ALARM</Stimulus>
+                <StimulusValue>false</StimulusValue>
+              </StimulusEntry>
+              <StimulusEntry>
+                <Stimulus>STIMULUS_GUNSHOT</Stimulus>
+                <StimulusValue>false</StimulusValue>
+              </StimulusEntry>
+              <StimulusEntry>
+                <Stimulus>STIMULUS_TRAFFIC_STOP</Stimulus>
+                <StimulusValue>false</StimulusValue>
+              </StimulusEntry>
+              <StimulusEntry>
+                <Stimulus>STIMULUS_MOUSE_CLICK</Stimulus>
+                <StimulusValue>false</StimulusValue>
+              </StimulusEntry>
+            </Stimulus>
+          </GeoSpaceStimulus>
+          <GeoSpaceActions>
+            <GeoSpaceActionList>
+              <GeoSpaceAction>
+                <IPAddress />
+                <CameraGUID>fe67436e-628d-48f6-9fad-216ac222ba32</CameraGUID>
+                <CameraPresetID>0</CameraPresetID>
+              </GeoSpaceAction>
+              <GeoSpaceAction>
+                <IPAddress />
+                <CameraGUID>c060094a-d9b0-45cb-930c-1546141d6e7b</CameraGUID>
+                <CameraPresetID>0</CameraPresetID>
+              </GeoSpaceAction>
+              <GeoSpaceAction>
+                <IPAddress />
+                <CameraGUID>f529a415-0f49-4fd4-9e63-707e1522ba17</CameraGUID>
+                <CameraPresetID>4</CameraPresetID>
+              </GeoSpaceAction>
+              <GeoSpaceAction>
+                <IPAddress />
+                <CameraGUID>5efd8500-fbcc-41d7-bf0f-dd9db6cd6b5d</CameraGUID>
+                <CameraPresetID>0</CameraPresetID>
+              </GeoSpaceAction>
+            </GeoSpaceActionList>
+          </GeoSpaceActions>
+        </GeoSpace>
+      </GeoSpaceList>
+    </GeoSpaces>
+  </CameraSystems>
+  <NVRs>
+    <NVRList>
+      <NVR>
+        <Latitude>34.0025768382646</Latitude>
+        <Longitude>-117.340322434902</Longitude>
+        <GUID>775ab17e-0d25-413f-87bf-9d6837ba56f6</GUID>
+        <Name>LEV-DEMO-NVR</Name>
+        <IPAddress>10.230.10.124</IPAddress>
+        <DIPIPAddress>10.230.10.189</DIPIPAddress>
+        <NVRType>NVR_TYPE_LEVERAGE_WINDOWS</NVRType>
+        <NVRCameraParametersList>
+          <NVRCameraParameters>
+            <CameraGUID>93096b95-9023-4bca-83bc-a00cfea0071f</CameraGUID>
+            <Primary>true</Primary>
+            <StreamURL />
+            <StreamProfile>Quality</StreamProfile>
+            <StreamType>STREAM_TYPE_TCP</StreamType>
+            <Width>0</Width>
+            <Height>0</Height>
+            <DaysRecordingConfigured>7</DaysRecordingConfigured>
+            <DaysThumbnailRetention>7</DaysThumbnailRetention>
+            <ThumbnailWidth>320</ThumbnailWidth>
+            <ThumbnailHeight>240</ThumbnailHeight>
+            <ThumbnailSecondsPerFrame>2</ThumbnailSecondsPerFrame>
+          </NVRCameraParameters>
+          <NVRCameraParameters>
+            <CameraGUID>23c4254e-d15c-409d-bf3c-d0d7d22db026</CameraGUID>
+            <Primary>true</Primary>
+            <StreamURL />
+            <StreamProfile>Quality</StreamProfile>
+            <StreamType>STREAM_TYPE_TCP</StreamType>
+            <Width>0</Width>
+            <Height>0</Height>
+            <DaysRecordingConfigured>7</DaysRecordingConfigured>
+            <DaysThumbnailRetention>7</DaysThumbnailRetention>
+            <ThumbnailWidth>320</ThumbnailWidth>
+            <ThumbnailHeight>240</ThumbnailHeight>
+            <ThumbnailSecondsPerFrame>2</ThumbnailSecondsPerFrame>
+          </NVRCameraParameters>
+          <NVRCameraParameters>
+            <CameraGUID>542efc9d-1662-4068-9912-2e56ef96c855</CameraGUID>
+            <Primary>true</Primary>
+            <StreamURL />
+            <StreamProfile>Quality</StreamProfile>
+            <StreamType>STREAM_TYPE_UDP</StreamType>
+            <Width>0</Width>
+            <Height>0</Height>
+            <DaysRecordingConfigured>7</DaysRecordingConfigured>
+            <DaysThumbnailRetention>7</DaysThumbnailRetention>
+            <ThumbnailWidth>320</ThumbnailWidth>
+            <ThumbnailHeight>240</ThumbnailHeight>
+            <ThumbnailSecondsPerFrame>2</ThumbnailSecondsPerFrame>
+          </NVRCameraParameters>
+          <NVRCameraParameters>
+            <CameraGUID>04910083-a623-4204-853a-58c8acb290f4</CameraGUID>
+            <Primary>true</Primary>
+            <StreamURL />
+            <StreamProfile>Quality</StreamProfile>
+            <StreamType>STREAM_TYPE_TCP</StreamType>
+            <Width>0</Width>
+            <Height>0</Height>
+            <DaysRecordingConfigured>7</DaysRecordingConfigured>
+            <DaysThumbnailRetention>7</DaysThumbnailRetention>
+            <ThumbnailWidth>320</ThumbnailWidth>
+            <ThumbnailHeight>240</ThumbnailHeight>
+            <ThumbnailSecondsPerFrame>2</ThumbnailSecondsPerFrame>
+          </NVRCameraParameters>
+          <NVRCameraParameters>
+            <CameraGUID>95e95bde-5a62-4a5b-ba98-6519a8346319</CameraGUID>
+            <Primary>true</Primary>
+            <StreamURL />
+            <StreamProfile>Quality</StreamProfile>
+            <StreamType>STREAM_TYPE_TCP</StreamType>
+            <Width>0</Width>
+            <Height>0</Height>
+            <DaysRecordingConfigured>7</DaysRecordingConfigured>
+            <DaysThumbnailRetention>7</DaysThumbnailRetention>
+            <ThumbnailWidth>320</ThumbnailWidth>
+            <ThumbnailHeight>240</ThumbnailHeight>
+            <ThumbnailSecondsPerFrame>2</ThumbnailSecondsPerFrame>
+          </NVRCameraParameters>
+          <NVRCameraParameters>
+            <CameraGUID>f529a415-0f49-4fd4-9e63-707e1522ba17</CameraGUID>
+            <Primary>true</Primary>
+            <StreamURL />
+            <StreamProfile>Quality</StreamProfile>
+            <StreamType>STREAM_TYPE_TCP</StreamType>
+            <Width>0</Width>
+            <Height>0</Height>
+            <DaysRecordingConfigured>7</DaysRecordingConfigured>
+            <DaysThumbnailRetention>7</DaysThumbnailRetention>
+            <ThumbnailWidth>320</ThumbnailWidth>
+            <ThumbnailHeight>240</ThumbnailHeight>
+            <ThumbnailSecondsPerFrame>2</ThumbnailSecondsPerFrame>
+          </NVRCameraParameters>
+          <NVRCameraParameters>
+            <CameraGUID>c7e9d4c8-9f48-42ac-bc25-da9feaf3c821</CameraGUID>
+            <Primary>true</Primary>
+            <StreamURL />
+            <StreamProfile>Quality</StreamProfile>
+            <StreamType>STREAM_TYPE_TCP</StreamType>
+            <Width>0</Width>
+            <Height>0</Height>
+            <DaysRecordingConfigured>7</DaysRecordingConfigured>
+            <DaysThumbnailRetention>7</DaysThumbnailRetention>
+            <ThumbnailWidth>320</ThumbnailWidth>
+            <ThumbnailHeight>240</ThumbnailHeight>
+            <ThumbnailSecondsPerFrame>2</ThumbnailSecondsPerFrame>
+          </NVRCameraParameters>
+          <NVRCameraParameters>
+            <CameraGUID>9be05bfc-67ff-4c16-879e-c5de07a42a6a</CameraGUID>
+            <Primary>true</Primary>
+            <StreamURL />
+            <StreamProfile>Quality</StreamProfile>
+            <StreamType>STREAM_TYPE_TCP</StreamType>
+            <Width>0</Width>
+            <Height>0</Height>
+            <DaysRecordingConfigured>7</DaysRecordingConfigured>
+            <DaysThumbnailRetention>7</DaysThumbnailRetention>
+            <ThumbnailWidth>320</ThumbnailWidth>
+            <ThumbnailHeight>240</ThumbnailHeight>
+            <ThumbnailSecondsPerFrame>2</ThumbnailSecondsPerFrame>
+          </NVRCameraParameters>
+          <NVRCameraParameters>
+            <CameraGUID>07bc61a1-bf8e-4210-894d-ad1eee45e294</CameraGUID>
+            <Primary>true</Primary>
+            <StreamURL />
+            <StreamProfile>Quality</StreamProfile>
+            <StreamType>STREAM_TYPE_TCP</StreamType>
+            <Width>0</Width>
+            <Height>0</Height>
+            <DaysRecordingConfigured>7</DaysRecordingConfigured>
+            <DaysThumbnailRetention>7</DaysThumbnailRetention>
+            <ThumbnailWidth>320</ThumbnailWidth>
+            <ThumbnailHeight>240</ThumbnailHeight>
+            <ThumbnailSecondsPerFrame>2</ThumbnailSecondsPerFrame>
+          </NVRCameraParameters>
+          <NVRCameraParameters>
+            <CameraGUID>d7e1b6e0-e4e7-4a4d-9515-a0a30dfab6a7</CameraGUID>
+            <Primary>true</Primary>
+            <StreamURL />
+            <StreamProfile>Quality</StreamProfile>
+            <StreamType>STREAM_TYPE_TCP</StreamType>
+            <Width>0</Width>
+            <Height>0</Height>
+            <DaysRecordingConfigured>7</DaysRecordingConfigured>
+            <DaysThumbnailRetention>7</DaysThumbnailRetention>
+            <ThumbnailWidth>320</ThumbnailWidth>
+            <ThumbnailHeight>240</ThumbnailHeight>
+            <ThumbnailSecondsPerFrame>2</ThumbnailSecondsPerFrame>
+          </NVRCameraParameters>
+          <NVRCameraParameters>
+            <CameraGUID>4af47376-1ae2-4294-8565-08d88b544119</CameraGUID>
+            <Primary>true</Primary>
+            <StreamURL />
+            <StreamProfile>Quality</StreamProfile>
+            <StreamType>STREAM_TYPE_TCP</StreamType>
+            <Width>0</Width>
+            <Height>0</Height>
+            <DaysRecordingConfigured>7</DaysRecordingConfigured>
+            <DaysThumbnailRetention>7</DaysThumbnailRetention>
+            <ThumbnailWidth>320</ThumbnailWidth>
+            <ThumbnailHeight>240</ThumbnailHeight>
+            <ThumbnailSecondsPerFrame>2</ThumbnailSecondsPerFrame>
+          </NVRCameraParameters>
+          <NVRCameraParameters>
+            <CameraGUID>26aaed92-5a78-4846-903a-5c5c2ba7cfe7</CameraGUID>
+            <Primary>true</Primary>
+            <StreamURL />
+            <StreamProfile>Quality</StreamProfile>
+            <StreamType>STREAM_TYPE_TCP</StreamType>
+            <Width>0</Width>
+            <Height>0</Height>
+            <DaysRecordingConfigured>7</DaysRecordingConfigured>
+            <DaysThumbnailRetention>7</DaysThumbnailRetention>
+            <ThumbnailWidth>320</ThumbnailWidth>
+            <ThumbnailHeight>240</ThumbnailHeight>
+            <ThumbnailSecondsPerFrame>2</ThumbnailSecondsPerFrame>
+          </NVRCameraParameters>
+          <NVRCameraParameters>
+            <CameraGUID>9aaa8c98-d0d0-46e2-a61d-ff8e6e7a4a47</CameraGUID>
+            <Primary>true</Primary>
+            <StreamURL />
+            <StreamProfile>Quality</StreamProfile>
+            <StreamType>STREAM_TYPE_TCP</StreamType>
+            <Width>0</Width>
+            <Height>0</Height>
+            <DaysRecordingConfigured>7</DaysRecordingConfigured>
+            <DaysThumbnailRetention>7</DaysThumbnailRetention>
+            <ThumbnailWidth>320</ThumbnailWidth>
+            <ThumbnailHeight>240</ThumbnailHeight>
+            <ThumbnailSecondsPerFrame>2</ThumbnailSecondsPerFrame>
+          </NVRCameraParameters>
+          <NVRCameraParameters>
+            <CameraGUID>5efd8500-fbcc-41d7-bf0f-dd9db6cd6b5d</CameraGUID>
+            <Primary>true</Primary>
+            <StreamURL />
+            <StreamProfile>Quality</StreamProfile>
+            <StreamType>STREAM_TYPE_TCP</StreamType>
+            <Width>0</Width>
+            <Height>0</Height>
+            <DaysRecordingConfigured>7</DaysRecordingConfigured>
+            <DaysThumbnailRetention>7</DaysThumbnailRetention>
+            <ThumbnailWidth>320</ThumbnailWidth>
+            <ThumbnailHeight>240</ThumbnailHeight>
+            <ThumbnailSecondsPerFrame>2</ThumbnailSecondsPerFrame>
+          </NVRCameraParameters>
+          <NVRCameraParameters>
+            <CameraGUID>2e9b5e92-4bdb-487c-a2fa-dda4635cba1a</CameraGUID>
+            <Primary>true</Primary>
+            <StreamURL />
+            <StreamProfile>Quality</StreamProfile>
+            <StreamType>STREAM_TYPE_TCP</StreamType>
+            <Width>0</Width>
+            <Height>0</Height>
+            <DaysRecordingConfigured>7</DaysRecordingConfigured>
+            <DaysThumbnailRetention>7</DaysThumbnailRetention>
+            <ThumbnailWidth>320</ThumbnailWidth>
+            <ThumbnailHeight>240</ThumbnailHeight>
+            <ThumbnailSecondsPerFrame>2</ThumbnailSecondsPerFrame>
+          </NVRCameraParameters>
+          <NVRCameraParameters>
+            <CameraGUID>c060094a-d9b0-45cb-930c-1546141d6e7b</CameraGUID>
+            <Primary>true</Primary>
+            <StreamURL />
+            <StreamProfile>Quality</StreamProfile>
+            <StreamType>STREAM_TYPE_TCP</StreamType>
+            <Width>0</Width>
+            <Height>0</Height>
+            <DaysRecordingConfigured>7</DaysRecordingConfigured>
+            <DaysThumbnailRetention>7</DaysThumbnailRetention>
+            <ThumbnailWidth>320</ThumbnailWidth>
+            <ThumbnailHeight>240</ThumbnailHeight>
+            <ThumbnailSecondsPerFrame>2</ThumbnailSecondsPerFrame>
+          </NVRCameraParameters>
+          <NVRCameraParameters>
+            <CameraGUID>d6930040-9b3c-4ad2-a868-f467baef44ab</CameraGUID>
+            <Primary>true</Primary>
+            <StreamURL />
+            <StreamProfile>Quality</StreamProfile>
+            <StreamType>STREAM_TYPE_UDP</StreamType>
+            <Width>0</Width>
+            <Height>0</Height>
+            <DaysRecordingConfigured>7</DaysRecordingConfigured>
+            <DaysThumbnailRetention>7</DaysThumbnailRetention>
+            <ThumbnailWidth>320</ThumbnailWidth>
+            <ThumbnailHeight>240</ThumbnailHeight>
+            <ThumbnailSecondsPerFrame>2</ThumbnailSecondsPerFrame>
+          </NVRCameraParameters>
+          <NVRCameraParameters>
+            <CameraGUID>d4b2087d-f08d-4c62-9f2d-919b99e1ff0f</CameraGUID>
+            <Primary>true</Primary>
+            <StreamURL />
+            <StreamProfile>Quality</StreamProfile>
+            <StreamType>STREAM_TYPE_TCP</StreamType>
+            <Width>0</Width>
+            <Height>0</Height>
+            <DaysRecordingConfigured>7</DaysRecordingConfigured>
+            <DaysThumbnailRetention>7</DaysThumbnailRetention>
+            <ThumbnailWidth>320</ThumbnailWidth>
+            <ThumbnailHeight>240</ThumbnailHeight>
+            <ThumbnailSecondsPerFrame>2</ThumbnailSecondsPerFrame>
+          </NVRCameraParameters>
+          <NVRCameraParameters>
+            <CameraGUID>604f61d3-37c5-4020-b94c-b594ccc5c2da</CameraGUID>
+            <Primary>true</Primary>
+            <StreamURL />
+            <StreamProfile>Quality</StreamProfile>
+            <StreamType>STREAM_TYPE_TCP</StreamType>
+            <Width>0</Width>
+            <Height>0</Height>
+            <DaysRecordingConfigured>7</DaysRecordingConfigured>
+            <DaysThumbnailRetention>7</DaysThumbnailRetention>
+            <ThumbnailWidth>320</ThumbnailWidth>
+            <ThumbnailHeight>240</ThumbnailHeight>
+            <ThumbnailSecondsPerFrame>2</ThumbnailSecondsPerFrame>
+          </NVRCameraParameters>
+          <NVRCameraParameters>
+            <CameraGUID>12935d1a-f740-4992-9279-b348962ad713</CameraGUID>
+            <Primary>true</Primary>
+            <StreamURL />
+            <StreamProfile>Quality</StreamProfile>
+            <StreamType>STREAM_TYPE_UDP</StreamType>
+            <Width>0</Width>
+            <Height>0</Height>
+            <DaysRecordingConfigured>7</DaysRecordingConfigured>
+            <DaysThumbnailRetention>7</DaysThumbnailRetention>
+            <ThumbnailWidth>320</ThumbnailWidth>
+            <ThumbnailHeight>240</ThumbnailHeight>
+            <ThumbnailSecondsPerFrame>2</ThumbnailSecondsPerFrame>
+          </NVRCameraParameters>
+          <NVRCameraParameters>
+            <CameraGUID>98135ded-7880-4aed-b9a6-3e66a98b51b0</CameraGUID>
+            <Primary>true</Primary>
+            <StreamURL />
+            <StreamProfile>Quality</StreamProfile>
+            <StreamType>STREAM_TYPE_TCP</StreamType>
+            <Width>0</Width>
+            <Height>0</Height>
+            <DaysRecordingConfigured>7</DaysRecordingConfigured>
+            <DaysThumbnailRetention>7</DaysThumbnailRetention>
+            <ThumbnailWidth>320</ThumbnailWidth>
+            <ThumbnailHeight>240</ThumbnailHeight>
+            <ThumbnailSecondsPerFrame>2</ThumbnailSecondsPerFrame>
+          </NVRCameraParameters>
+          <NVRCameraParameters>
+            <CameraGUID>62a0cd29-5f98-4314-91e2-26e648f4b6d1</CameraGUID>
+            <Primary>true</Primary>
+            <StreamURL />
+            <StreamProfile>Quality</StreamProfile>
+            <StreamType>STREAM_TYPE_TCP</StreamType>
+            <Width>0</Width>
+            <Height>0</Height>
+            <DaysRecordingConfigured>7</DaysRecordingConfigured>
+            <DaysThumbnailRetention>7</DaysThumbnailRetention>
+            <ThumbnailWidth>320</ThumbnailWidth>
+            <ThumbnailHeight>240</ThumbnailHeight>
+            <ThumbnailSecondsPerFrame>2</ThumbnailSecondsPerFrame>
+          </NVRCameraParameters>
+          <NVRCameraParameters>
+            <CameraGUID>fe67436e-628d-48f6-9fad-216ac222ba32</CameraGUID>
+            <Primary>false</Primary>
+            <StreamURL />
+            <StreamProfile>Quality</StreamProfile>
+            <StreamType>STREAM_TYPE_TCP</StreamType>
+            <Width>0</Width>
+            <Height>0</Height>
+            <DaysRecordingConfigured>7</DaysRecordingConfigured>
+            <DaysThumbnailRetention>7</DaysThumbnailRetention>
+            <ThumbnailWidth>320</ThumbnailWidth>
+            <ThumbnailHeight>240</ThumbnailHeight>
+            <ThumbnailSecondsPerFrame>2</ThumbnailSecondsPerFrame>
+          </NVRCameraParameters>
+          <NVRCameraParameters>
+            <CameraGUID>f03484e8-067d-405e-ac56-46409cfb0f13</CameraGUID>
+            <Primary>false</Primary>
+            <StreamURL />
+            <StreamProfile>Quality</StreamProfile>
+            <StreamType>STREAM_TYPE_TCP</StreamType>
+            <Width>0</Width>
+            <Height>0</Height>
+            <DaysRecordingConfigured>7</DaysRecordingConfigured>
+            <DaysThumbnailRetention>7</DaysThumbnailRetention>
+            <ThumbnailWidth>320</ThumbnailWidth>
+            <ThumbnailHeight>240</ThumbnailHeight>
+            <ThumbnailSecondsPerFrame>2</ThumbnailSecondsPerFrame>
+          </NVRCameraParameters>
+          <NVRCameraParameters>
+            <CameraGUID>ff98a29a-5ba5-4586-8101-4ea448f144f6</CameraGUID>
+            <Primary>true</Primary>
+            <StreamURL />
+            <StreamProfile>Quality</StreamProfile>
+            <StreamType>STREAM_TYPE_TCP</StreamType>
+            <Width>0</Width>
+            <Height>0</Height>
+            <DaysRecordingConfigured>7</DaysRecordingConfigured>
+            <DaysThumbnailRetention>7</DaysThumbnailRetention>
+            <ThumbnailWidth>320</ThumbnailWidth>
+            <ThumbnailHeight>240</ThumbnailHeight>
+            <ThumbnailSecondsPerFrame>2</ThumbnailSecondsPerFrame>
+          </NVRCameraParameters>
+        </NVRCameraParametersList>
+      </NVR>
+      <NVR>
+        <Latitude>34.002579214081</Latitude>
+        <Longitude>-117.340281096146</Longitude>
+        <GUID>0504f7aa-649e-40b6-9a49-0b16e4cec928</GUID>
+        <Name>LEV-DEMO-NVR-SEC</Name>
+        <IPAddress>10.230.50.20</IPAddress>
+        <DIPIPAddress>10.230.10.189</DIPIPAddress>
+        <NVRType>NVR_TYPE_LEVERAGE_WINDOWS</NVRType>
+        <NVRCameraParametersList>
+          <NVRCameraParameters>
+            <CameraGUID>12935d1a-f740-4992-9279-b348962ad713</CameraGUID>
+            <Primary>false</Primary>
+            <StreamURL />
+            <StreamProfile>Quality</StreamProfile>
+            <StreamType>STREAM_TYPE_UDP</StreamType>
+            <Width>0</Width>
+            <Height>0</Height>
+            <DaysRecordingConfigured>7</DaysRecordingConfigured>
+            <DaysThumbnailRetention>7</DaysThumbnailRetention>
+            <ThumbnailWidth>320</ThumbnailWidth>
+            <ThumbnailHeight>240</ThumbnailHeight>
+            <ThumbnailSecondsPerFrame>2</ThumbnailSecondsPerFrame>
+          </NVRCameraParameters>
+          <NVRCameraParameters>
+            <CameraGUID>2e9b5e92-4bdb-487c-a2fa-dda4635cba1a</CameraGUID>
+            <Primary>false</Primary>
+            <StreamURL />
+            <StreamProfile>Quality</StreamProfile>
+            <StreamType>STREAM_TYPE_TCP</StreamType>
+            <Width>0</Width>
+            <Height>0</Height>
+            <DaysRecordingConfigured>7</DaysRecordingConfigured>
+            <DaysThumbnailRetention>7</DaysThumbnailRetention>
+            <ThumbnailWidth>320</ThumbnailWidth>
+            <ThumbnailHeight>240</ThumbnailHeight>
+            <ThumbnailSecondsPerFrame>2</ThumbnailSecondsPerFrame>
+          </NVRCameraParameters>
+          <NVRCameraParameters>
+            <CameraGUID>62a0cd29-5f98-4314-91e2-26e648f4b6d1</CameraGUID>
+            <Primary>false</Primary>
+            <StreamURL />
+            <StreamProfile>Quality</StreamProfile>
+            <StreamType>STREAM_TYPE_TCP</StreamType>
+            <Width>0</Width>
+            <Height>0</Height>
+            <DaysRecordingConfigured>7</DaysRecordingConfigured>
+            <DaysThumbnailRetention>7</DaysThumbnailRetention>
+            <ThumbnailWidth>320</ThumbnailWidth>
+            <ThumbnailHeight>240</ThumbnailHeight>
+            <ThumbnailSecondsPerFrame>2</ThumbnailSecondsPerFrame>
+          </NVRCameraParameters>
+          <NVRCameraParameters>
+            <CameraGUID>98135ded-7880-4aed-b9a6-3e66a98b51b0</CameraGUID>
+            <Primary>false</Primary>
+            <StreamURL />
+            <StreamProfile>Quality</StreamProfile>
+            <StreamType>STREAM_TYPE_UDP</StreamType>
+            <Width>0</Width>
+            <Height>0</Height>
+            <DaysRecordingConfigured>7</DaysRecordingConfigured>
+            <DaysThumbnailRetention>7</DaysThumbnailRetention>
+            <ThumbnailWidth>320</ThumbnailWidth>
+            <ThumbnailHeight>240</ThumbnailHeight>
+            <ThumbnailSecondsPerFrame>2</ThumbnailSecondsPerFrame>
+          </NVRCameraParameters>
+          <NVRCameraParameters>
+            <CameraGUID>d6930040-9b3c-4ad2-a868-f467baef44ab</CameraGUID>
+            <Primary>false</Primary>
+            <StreamURL />
+            <StreamProfile>Quality</StreamProfile>
+            <StreamType>STREAM_TYPE_UDP</StreamType>
+            <Width>0</Width>
+            <Height>0</Height>
+            <DaysRecordingConfigured>7</DaysRecordingConfigured>
+            <DaysThumbnailRetention>7</DaysThumbnailRetention>
+            <ThumbnailWidth>320</ThumbnailWidth>
+            <ThumbnailHeight>240</ThumbnailHeight>
+            <ThumbnailSecondsPerFrame>2</ThumbnailSecondsPerFrame>
+          </NVRCameraParameters>
+          <NVRCameraParameters>
+            <CameraGUID>d4b2087d-f08d-4c62-9f2d-919b99e1ff0f</CameraGUID>
+            <Primary>false</Primary>
+            <StreamURL />
+            <StreamProfile>Quality</StreamProfile>
+            <StreamType>STREAM_TYPE_UDP</StreamType>
+            <Width>0</Width>
+            <Height>0</Height>
+            <DaysRecordingConfigured>7</DaysRecordingConfigured>
+            <DaysThumbnailRetention>7</DaysThumbnailRetention>
+            <ThumbnailWidth>320</ThumbnailWidth>
+            <ThumbnailHeight>240</ThumbnailHeight>
+            <ThumbnailSecondsPerFrame>2</ThumbnailSecondsPerFrame>
+          </NVRCameraParameters>
+          <NVRCameraParameters>
+            <CameraGUID>604f61d3-37c5-4020-b94c-b594ccc5c2da</CameraGUID>
+            <Primary>false</Primary>
+            <StreamURL />
+            <StreamProfile>Quality</StreamProfile>
+            <StreamType>STREAM_TYPE_UDP</StreamType>
+            <Width>0</Width>
+            <Height>0</Height>
+            <DaysRecordingConfigured>7</DaysRecordingConfigured>
+            <DaysThumbnailRetention>7</DaysThumbnailRetention>
+            <ThumbnailWidth>320</ThumbnailWidth>
+            <ThumbnailHeight>240</ThumbnailHeight>
+            <ThumbnailSecondsPerFrame>2</ThumbnailSecondsPerFrame>
+          </NVRCameraParameters>
+          <NVRCameraParameters>
+            <CameraGUID>759b5477-9b23-4fef-a0d7-76f19891305f</CameraGUID>
+            <Primary>true</Primary>
+            <StreamURL />
+            <StreamProfile>Quality</StreamProfile>
+            <StreamType>STREAM_TYPE_TCP</StreamType>
+            <Width>0</Width>
+            <Height>0</Height>
+            <DaysRecordingConfigured>7</DaysRecordingConfigured>
+            <DaysThumbnailRetention>7</DaysThumbnailRetention>
+            <ThumbnailWidth>320</ThumbnailWidth>
+            <ThumbnailHeight>240</ThumbnailHeight>
+            <ThumbnailSecondsPerFrame>2</ThumbnailSecondsPerFrame>
+          </NVRCameraParameters>
+          <NVRCameraParameters>
+            <CameraGUID>fe67436e-628d-48f6-9fad-216ac222ba32</CameraGUID>
+            <Primary>true</Primary>
+            <StreamURL />
+            <StreamProfile>Quality</StreamProfile>
+            <StreamType>STREAM_TYPE_TCP</StreamType>
+            <Width>0</Width>
+            <Height>0</Height>
+            <DaysRecordingConfigured>7</DaysRecordingConfigured>
+            <DaysThumbnailRetention>7</DaysThumbnailRetention>
+            <ThumbnailWidth>320</ThumbnailWidth>
+            <ThumbnailHeight>240</ThumbnailHeight>
+            <ThumbnailSecondsPerFrame>2</ThumbnailSecondsPerFrame>
+          </NVRCameraParameters>
+          <NVRCameraParameters>
+            <CameraGUID>4150c402-3232-4c48-9eb0-bd65768e657f</CameraGUID>
+            <Primary>false</Primary>
+            <StreamURL />
+            <StreamProfile>Quality</StreamProfile>
+            <StreamType>STREAM_TYPE_TCP</StreamType>
+            <Width>0</Width>
+            <Height>0</Height>
+            <DaysRecordingConfigured>7</DaysRecordingConfigured>
+            <DaysThumbnailRetention>7</DaysThumbnailRetention>
+            <ThumbnailWidth>320</ThumbnailWidth>
+            <ThumbnailHeight>240</ThumbnailHeight>
+            <ThumbnailSecondsPerFrame>2</ThumbnailSecondsPerFrame>
+          </NVRCameraParameters>
+        </NVRCameraParametersList>
+      </NVR>
+      <NVR>
+        <Latitude>0</Latitude>
+        <Longitude>0</Longitude>
+        <GUID>97b0f5ee-ed4c-4da7-b62d-d7968d9ed5a6</GUID>
+        <Name>LEV-DEMO-NVR-EXTRA</Name>
+        <IPAddress>10.230.10.189</IPAddress>
+        <DIPIPAddress>10.230.10.189</DIPIPAddress>
+        <NVRType>NVR_TYPE_LEVERAGE_WINDOWS</NVRType>
+        <NVRCameraParametersList>
+          <NVRCameraParameters>
+            <CameraGUID>f529a415-0f49-4fd4-9e63-707e1522ba17</CameraGUID>
+            <Primary>false</Primary>
+            <StreamURL />
+            <StreamProfile>Quality</StreamProfile>
+            <StreamType>STREAM_TYPE_TCP</StreamType>
+            <Width>0</Width>
+            <Height>0</Height>
+            <DaysRecordingConfigured>7</DaysRecordingConfigured>
+            <DaysThumbnailRetention>7</DaysThumbnailRetention>
+            <ThumbnailWidth>320</ThumbnailWidth>
+            <ThumbnailHeight>240</ThumbnailHeight>
+            <ThumbnailSecondsPerFrame>2</ThumbnailSecondsPerFrame>
+          </NVRCameraParameters>
+          <NVRCameraParameters>
+            <CameraGUID>4150c402-3232-4c48-9eb0-bd65768e657f</CameraGUID>
+            <Primary>true</Primary>
+            <StreamURL />
+            <StreamProfile>Quality</StreamProfile>
+            <StreamType>STREAM_TYPE_TCP</StreamType>
+            <Width>0</Width>
+            <Height>0</Height>
+            <DaysRecordingConfigured>7</DaysRecordingConfigured>
+            <DaysThumbnailRetention>7</DaysThumbnailRetention>
+            <ThumbnailWidth>320</ThumbnailWidth>
+            <ThumbnailHeight>240</ThumbnailHeight>
+            <ThumbnailSecondsPerFrame>2</ThumbnailSecondsPerFrame>
+          </NVRCameraParameters>
+        </NVRCameraParametersList>
+      </NVR>
+    </NVRList>
+  </NVRs>
+  <Fusions>
+    <FusionList>
+      <Fusion>
+        <Latitude>34.0027670935459</Latitude>
+        <Longitude>-117.340314979338</Longitude>
+        <GUID>e482b3b8-7e01-4583-8b32-c10719e610a7</GUID>
+        <Name>Fusion 1</Name>
+        <IPAddress>10.230.10.25</IPAddress>
+        <FusionType>FUSION_TYPE_LEVERAGE</FusionType>
+        <FusionCameraParametersList>
+          <FusionCameraParameters>
+            <CameraGUID>12935d1a-f740-4992-9279-b348962ad713</CameraGUID>
+            <Primary>true</Primary>
+            <StreamProfile>Quality</StreamProfile>
+            <StreamType>STREAM_TYPE_TCP</StreamType>
+          </FusionCameraParameters>
+        </FusionCameraParametersList>
+      </Fusion>
+      <Fusion>
+        <Latitude>34.0027159511994</Latitude>
+        <Longitude>-117.340406174445</Longitude>
+        <GUID>78a89e7f-26c7-4010-940e-d54f2e38de87</GUID>
+        <Name>Fusion 2</Name>
+        <IPAddress>10.230.10.189</IPAddress>
+        <FusionType>FUSION_TYPE_LEVERAGE</FusionType>
+        <FusionCameraParametersList>
+          <FusionCameraParameters>
+            <CameraGUID>12935d1a-f740-4992-9279-b348962ad713</CameraGUID>
+            <Primary>false</Primary>
+            <StreamProfile>Mobile</StreamProfile>
+            <StreamType>STREAM_TYPE_TCP</StreamType>
+          </FusionCameraParameters>
+          <FusionCameraParameters>
+            <CameraGUID>4150c402-3232-4c48-9eb0-bd65768e657f</CameraGUID>
+            <Primary>true</Primary>
+            <StreamProfile>Mobile</StreamProfile>
+            <StreamType>STREAM_TYPE_TCP</StreamType>
+          </FusionCameraParameters>
+          <FusionCameraParameters>
+            <CameraGUID>604f61d3-37c5-4020-b94c-b594ccc5c2da</CameraGUID>
+            <Primary>true</Primary>
+            <StreamProfile>Mobile</StreamProfile>
+            <StreamType>STREAM_TYPE_TCP</StreamType>
+          </FusionCameraParameters>
+          <FusionCameraParameters>
+            <CameraGUID>62a0cd29-5f98-4314-91e2-26e648f4b6d1</CameraGUID>
+            <Primary>true</Primary>
+            <StreamProfile>Mobile</StreamProfile>
+            <StreamType>STREAM_TYPE_TCP</StreamType>
+          </FusionCameraParameters>
+          <FusionCameraParameters>
+            <CameraGUID>98135ded-7880-4aed-b9a6-3e66a98b51b0</CameraGUID>
+            <Primary>true</Primary>
+            <StreamProfile>Quality</StreamProfile>
+            <StreamType>STREAM_TYPE_TCP</StreamType>
+          </FusionCameraParameters>
+        </FusionCameraParametersList>
+      </Fusion>
+      <Fusion>
+        <Latitude>34.0028220858806</Latitude>
+        <Longitude>-117.340407625083</Longitude>
+        <GUID>5f41971d-b430-452b-826f-cb7fc7c44cc9</GUID>
+        <Name>Fusion Non Existent</Name>
+        <IPAddress>10.0.2.15</IPAddress>
+        <FusionType>FUSION_TYPE_LEVERAGE</FusionType>
+        <FusionCameraParametersList />
+      </Fusion>
+    </FusionList>
+  </Fusions>
+  <NetworkNodes>
+    <NetworkNodeList>
+      <NetworkNode>
+        <Latitude>34.0025613224903</Latitude>
+        <Longitude>-117.340521556082</Longitude>
+        <GUID>5719d9b1-7f7e-4248-9ed2-9f0b6d5b4ec7</GUID>
+        <Name>DEMO-CORE-3560E</Name>
+        <Description>DEMO network core switch, runs L3/inter-vlan routing for network..</Description>
+        <Manufacturer>Cisco</Manufacturer>
+        <Model>WS-C3560E-48TD</Model>
+        <SerialNumber>FDO1351R07J</SerialNumber>
+        <FirmwareRevision>15.0(2)SE8 </FirmwareRevision>
+        <IPAddress>172.16.10.1</IPAddress>
+        <Username>leverage</Username>
+        <PasswordHash>3BYC0+c3LEC5O3LP3YPc9T9o40ifUCL9</PasswordHash>
+        <NetworkNodeType>NETWORK_NODE_TYPE_7</NetworkNodeType>
+        <ConnectingNodeList>
+          <Connection>
+            <ConnectingTo>99c633dc-416f-417a-9b2a-3e6536285920</ConnectingTo>
+            <ConnectionType>Wired_Ethernet</ConnectionType>
+            <Description>Local Port G 0/21 remote Port Fa 0/24</Description>
+            <Channel>0</Channel>
+            <BaselineRSSI>0</BaselineRSSI>
+            <BaselineSNR>0</BaselineSNR>
+            <TXRXSpeed>100</TXRXSpeed>
+          </Connection>
+        </ConnectingNodeList>
+        <ConnectingDeviceList>
+          <Connection>
+            <ConnectingTo>d7e1b6e0-e4e7-4a4d-9515-a0a30dfab6a7</ConnectingTo>
+            <ConnectionType>Wired_Ethernet</ConnectionType>
+            <Description>G 0/31</Description>
+            <Channel>0</Channel>
+            <BaselineRSSI>0</BaselineRSSI>
+            <BaselineSNR>0</BaselineSNR>
+            <TXRXSpeed>100</TXRXSpeed>
+          </Connection>
+          <Connection>
+            <ConnectingTo>f529a415-0f49-4fd4-9e63-707e1522ba17</ConnectingTo>
+            <ConnectionType>Wired_Ethernet</ConnectionType>
+            <Description>G 0/40</Description>
+            <Channel>0</Channel>
+            <BaselineRSSI>0</BaselineRSSI>
+            <BaselineSNR>0</BaselineSNR>
+            <TXRXSpeed>100</TXRXSpeed>
+          </Connection>
+          <Connection>
+            <ConnectingTo>5efd8500-fbcc-41d7-bf0f-dd9db6cd6b5d</ConnectingTo>
+            <ConnectionType>Wired_Ethernet</ConnectionType>
+            <Description>G 0/29</Description>
+            <Channel>0</Channel>
+            <BaselineRSSI>0</BaselineRSSI>
+            <BaselineSNR>0</BaselineSNR>
+            <TXRXSpeed>100</TXRXSpeed>
+          </Connection>
+          <Connection>
+            <ConnectingTo>fe67436e-628d-48f6-9fad-216ac222ba32</ConnectingTo>
+            <ConnectionType>Wired_Ethernet</ConnectionType>
+            <Description>G 0/37</Description>
+            <Channel>0</Channel>
+            <BaselineRSSI>0</BaselineRSSI>
+            <BaselineSNR>0</BaselineSNR>
+            <TXRXSpeed>100</TXRXSpeed>
+          </Connection>
+          <Connection>
+            <ConnectingTo>ff98a29a-5ba5-4586-8101-4ea448f144f6</ConnectingTo>
+            <ConnectionType>Wired_Ethernet</ConnectionType>
+            <Description />
+            <Channel>0</Channel>
+            <BaselineRSSI>0</BaselineRSSI>
+            <BaselineSNR>0</BaselineSNR>
+            <TXRXSpeed>100</TXRXSpeed>
+          </Connection>
+          <Connection>
+            <ConnectingTo>12935d1a-f740-4992-9279-b348962ad713</ConnectingTo>
+            <ConnectionType>Wired_Ethernet</ConnectionType>
+            <Description>G 0/35</Description>
+            <Channel>0</Channel>
+            <BaselineRSSI>0</BaselineRSSI>
+            <BaselineSNR>0</BaselineSNR>
+            <TXRXSpeed>100</TXRXSpeed>
+          </Connection>
+          <Connection>
+            <ConnectingTo>2e9b5e92-4bdb-487c-a2fa-dda4635cba1a</ConnectingTo>
+            <ConnectionType>Wired_Ethernet</ConnectionType>
+            <Description>G 0/25</Description>
+            <Channel>0</Channel>
+            <BaselineRSSI>0</BaselineRSSI>
+            <BaselineSNR>0</BaselineSNR>
+            <TXRXSpeed>100</TXRXSpeed>
+          </Connection>
+          <Connection>
+            <ConnectingTo>04910083-a623-4204-853a-58c8acb290f4</ConnectingTo>
+            <ConnectionType>Wired_Ethernet</ConnectionType>
+            <Description>G 0/27</Description>
+            <Channel>0</Channel>
+            <BaselineRSSI>0</BaselineRSSI>
+            <BaselineSNR>0</BaselineSNR>
+            <TXRXSpeed>100</TXRXSpeed>
+          </Connection>
+          <Connection>
+            <ConnectingTo>4af47376-1ae2-4294-8565-08d88b544119</ConnectingTo>
+            <ConnectionType>Wired_Ethernet</ConnectionType>
+            <Description>G 0/36</Description>
+            <Channel>0</Channel>
+            <BaselineRSSI>0</BaselineRSSI>
+            <BaselineSNR>0</BaselineSNR>
+            <TXRXSpeed>100</TXRXSpeed>
+          </Connection>
+          <Connection>
+            <ConnectingTo>26aaed92-5a78-4846-903a-5c5c2ba7cfe7</ConnectingTo>
+            <ConnectionType>Wired_Ethernet</ConnectionType>
+            <Description>G 0/29</Description>
+            <Channel>0</Channel>
+            <BaselineRSSI>0</BaselineRSSI>
+            <BaselineSNR>0</BaselineSNR>
+            <TXRXSpeed>100</TXRXSpeed>
+          </Connection>
+          <Connection>
+            <ConnectingTo>542efc9d-1662-4068-9912-2e56ef96c855</ConnectingTo>
+            <ConnectionType>Wired_Ethernet</ConnectionType>
+            <Description>G 0/33</Description>
+            <Channel>0</Channel>
+            <BaselineRSSI>0</BaselineRSSI>
+            <BaselineSNR>0</BaselineSNR>
+            <TXRXSpeed>100</TXRXSpeed>
+          </Connection>
+        </ConnectingDeviceList>
+      </NetworkNode>
+      <NetworkNode>
+        <Latitude>34.0025162948821</Latitude>
+        <Longitude>-117.340376716796</Longitude>
+        <GUID>99c633dc-416f-417a-9b2a-3e6536285920</GUID>
+        <Name>LAB_DEV_3560</Name>
+        <Description>Switch supporting connections to VLAN 117 (172.16.11.0/24)
+L3 capable, currently running L2 services only
+This is a Fast Ethernet switch with 2 SFP uplinks.  Currently connected over 100MB...</Description>
+        <Manufacturer>Cisco</Manufacturer>
+        <Model>WS-C3560-24PS-S</Model>
+        <SerialNumber>CAT1019Z0R1</SerialNumber>
+        <FirmwareRevision>12.2(46)SE </FirmwareRevision>
+        <IPAddress>172.16.11.2</IPAddress>
+        <Username>leverage</Username>
+        <PasswordHash>3BYC0+c3LEC5O3LP3YPc9T9o40ifUCL9</PasswordHash>
+        <NetworkNodeType>NETWORK_NODE_TYPE_7</NetworkNodeType>
+        <ConnectingNodeList />
+        <ConnectingDeviceList>
+          <Connection>
+            <ConnectingTo>07bc61a1-bf8e-4210-894d-ad1eee45e294</ConnectingTo>
+            <ConnectionType>Wired_Ethernet</ConnectionType>
+            <Description>Fa 0/17</Description>
+            <Channel>0</Channel>
+            <BaselineRSSI>0</BaselineRSSI>
+            <BaselineSNR>0</BaselineSNR>
+            <TXRXSpeed>100</TXRXSpeed>
+          </Connection>
+          <Connection>
+            <ConnectingTo>ce84cb87-eb67-407f-80c5-9d68bb8606df</ConnectingTo>
+            <ConnectionType>Wired_Ethernet</ConnectionType>
+            <Description>Fa 0/23</Description>
+            <Channel>0</Channel>
+            <BaselineRSSI>0</BaselineRSSI>
+            <BaselineSNR>0</BaselineSNR>
+            <TXRXSpeed>100</TXRXSpeed>
+          </Connection>
+        </ConnectingDeviceList>
+      </NetworkNode>
+      <NetworkNode>
+        <Latitude>34.0024862764634</Latitude>
+        <Longitude>-117.340404879991</Longitude>
+        <GUID>75a316bf-c80c-41ca-9ebc-775704babda2</GUID>
+        <Name>MVH-2955</Name>
+        <Description>L2 Demo switch in Mike's office.
+This thing is so old, it doesn't even support SSH - TELNET access only.</Description>
+        <Manufacturer>Cisco</Manufacturer>
+        <Model>WS-C2955T-12</Model>
+        <SerialNumber>FOC1237U3GS</SerialNumber>
+        <FirmwareRevision> 12.1(22)EA10a</FirmwareRevision>
+        <IPAddress>172.16.10.4</IPAddress>
+        <Username>leverage</Username>
+        <PasswordHash>3BYC0+c3LEC5O3LP3YPc9T9o40ifUCL9</PasswordHash>
+        <NetworkNodeType>NETWORK_NODE_TYPE_8</NetworkNodeType>
+        <ConnectingNodeList>
+          <Connection>
+            <ConnectingTo>5719d9b1-7f7e-4248-9ed2-9f0b6d5b4ec7</ConnectingTo>
+            <ConnectionType>Wired_Ethernet</ConnectionType>
+            <Description>Local Port G0/1 remote Port G0/19</Description>
+            <Channel>0</Channel>
+            <BaselineRSSI>0</BaselineRSSI>
+            <BaselineSNR>0</BaselineSNR>
+            <TXRXSpeed>1000</TXRXSpeed>
+          </Connection>
+        </ConnectingNodeList>
+        <ConnectingDeviceList />
+      </NetworkNode>
+      <NetworkNode>
+        <Latitude>34.0024880129014</Latitude>
+        <Longitude>-117.340443689094</Longitude>
+        <GUID>a141c349-4e0f-475d-a71d-35a993173137</GUID>
+        <Name>PETROV-3524-XL</Name>
+        <Description>Ancient 3524 switch in Tzvetelin's office.  Doesn't support SSH - TELNET only.
+So old the Serial number is stamped in Roman Numerals.
+So old the firmware should be called fossilwear.</Description>
+        <Manufacturer>Cisco</Manufacturer>
+        <Model>WS-C3524-PWR-XL</Model>
+        <SerialNumber>FAA0521F08F</SerialNumber>
+        <FirmwareRevision>12.0(5)WC17</FirmwareRevision>
+        <IPAddress />
+        <Username />
+        <PasswordHash />
+        <NetworkNodeType>NETWORK_NODE_TYPE_8</NetworkNodeType>
+        <ConnectingNodeList>
+          <Connection>
+            <ConnectingTo>5719d9b1-7f7e-4248-9ed2-9f0b6d5b4ec7</ConnectingTo>
+            <ConnectionType>Wired_Ethernet</ConnectionType>
+            <Description>Local port Fa 0/1 remote port G 0/14</Description>
+            <Channel>0</Channel>
+            <BaselineRSSI>0</BaselineRSSI>
+            <BaselineSNR>0</BaselineSNR>
+            <TXRXSpeed>100</TXRXSpeed>
+          </Connection>
+        </ConnectingNodeList>
+        <ConnectingDeviceList />
+      </NetworkNode>
+      <NetworkNode>
+        <Latitude>34.0026836883248</Latitude>
+        <Longitude>-117.340365234481</Longitude>
+        <GUID>981a631d-ac17-4c4c-9931-91a84ec06541</GUID>
+        <Name>Luke_Trendnet</Name>
+        <Description>Trendnet switch hardware power above false ceiling in the Pre-Sales Engineer Office.
+Accessible via SSH or Http</Description>
+        <Manufacturer>Trendnet</Manufacturer>
+        <Model>TI-PG541i</Model>
+        <SerialNumber>VK1711TI00993</SerialNumber>
+        <FirmwareRevision> V1.1.1.D0</FirmwareRevision>
+        <IPAddress>172.16.10.5</IPAddress>
+        <Username>leverage</Username>
+        <PasswordHash>3BYC0+c3LEC5O3LP3YPc9T9o40ifUCL9</PasswordHash>
+        <NetworkNodeType>NETWORK_NODE_TYPE_8</NetworkNodeType>
+        <ConnectingNodeList>
+          <Connection>
+            <ConnectingTo>5719d9b1-7f7e-4248-9ed2-9f0b6d5b4ec7</ConnectingTo>
+            <ConnectionType>Wired_Ethernet</ConnectionType>
+            <Description>Local Port G 1/0/5 remote port G0/23</Description>
+            <Channel>0</Channel>
+            <BaselineRSSI>0</BaselineRSSI>
+            <BaselineSNR>0</BaselineSNR>
+            <TXRXSpeed>1000</TXRXSpeed>
+          </Connection>
+        </ConnectingNodeList>
+        <ConnectingDeviceList />
+      </NetworkNode>
+      <NetworkNode>
+        <Latitude>34.0025452014975</Latitude>
+        <Longitude>-117.340522897187</Longitude>
+        <GUID>17d4aac9-f556-4629-9c57-64882ee6909e</GUID>
+        <Name>RIV-DEMO-819</Name>
+        <Description>VPN Router for DEMO Access.  Conencted to Layer 2 2960 splitting connection from ISP</Description>
+        <Manufacturer>Cisco</Manufacturer>
+        <Model>C819G-4G-NA-K9</Model>
+        <SerialNumber>FJC2014L3TL</SerialNumber>
+        <FirmwareRevision> 15.4(3r)M1</FirmwareRevision>
+        <IPAddress>172.16.10.254</IPAddress>
+        <Username>LukeL/JoshT</Username>
+        <PasswordHash />
+        <NetworkNodeType>NETWORK_NODE_TYPE_12</NetworkNodeType>
+        <ConnectingNodeList>
+          <Connection>
+            <ConnectingTo>5719d9b1-7f7e-4248-9ed2-9f0b6d5b4ec7</ConnectingTo>
+            <ConnectionType>Wired_Ethernet</ConnectionType>
+            <Description>local port Fa0 remote port G 0/48</Description>
+            <Channel>0</Channel>
+            <BaselineRSSI>0</BaselineRSSI>
+            <BaselineSNR>0</BaselineSNR>
+            <TXRXSpeed>100</TXRXSpeed>
+          </Connection>
+        </ConnectingNodeList>
+        <ConnectingDeviceList />
+      </NetworkNode>
+    </NetworkNodeList>
+  </NetworkNodes>
+  <Users>
+    <UserList>
+      <User>
+        <GUID>9d29cc6b-1e23-41fc-9880-62bb9c17692c</GUID>
+        <UserName>administrator</UserName>
+        <UserType>USER_TYPE_REGULAR</UserType>
+        <PasswordHash>I2huUWBoNidE0HkyliDlww==</PasswordHash>
+        <UserOrGroupPermission>
+          <PermissionBits>49213</PermissionBits>
+        </UserOrGroupPermission>
+        <GroupReference />
+        <GroupGUIDReference>00000000-0000-0000-0000-000000000000</GroupGUIDReference>
+        <AlarmEmail />
+      </User>
+      <User>
+        <GUID>5c5258aa-e981-41c1-99be-e4cf2278f0d3</GUID>
+        <UserName>MikeV</UserName>
+        <UserType>USER_TYPE_REGULAR</UserType>
+        <PasswordHash>CwST5DRZ/eUAyHV/xg2QJw==</PasswordHash>
+        <UserOrGroupPermission>
+          <PermissionBits>0</PermissionBits>
+        </UserOrGroupPermission>
+        <GroupReference>DEMO ADMINS</GroupReference>
+        <GroupGUIDReference>bcea9e9f-f2f0-4e81-badb-57cda5fda364</GroupGUIDReference>
+        <AlarmEmail />
+      </User>
+      <User>
+        <GUID>28fbfaa9-1acc-45f0-aae3-b5a64a3acda7</GUID>
+        <UserName>Administrator</UserName>
+        <UserType>USER_TYPE_ACTIVE_DIRECTORY</UserType>
+        <PasswordHash>n1JzEvDTosp+ZJ5r/LKLvA==</PasswordHash>
+        <UserOrGroupPermission>
+          <PermissionBits>16415</PermissionBits>
+        </UserOrGroupPermission>
+        <GroupReference>DEMO ADMINS</GroupReference>
+        <GroupGUIDReference>bcea9e9f-f2f0-4e81-badb-57cda5fda364</GroupGUIDReference>
+        <AlarmEmail />
+      </User>
+      <User>
+        <GUID>8ab2b15e-ce30-4605-a9b7-bb2dce4e99b9</GUID>
+        <UserName>scottd</UserName>
+        <UserType>USER_TYPE_REGULAR</UserType>
+        <PasswordHash>kiYfjQ2BXTGZW9HcSZT31A==</PasswordHash>
+        <UserOrGroupPermission>
+          <PermissionBits>0</PermissionBits>
+        </UserOrGroupPermission>
+        <GroupReference>DEMO ADMINS</GroupReference>
+        <GroupGUIDReference>bcea9e9f-f2f0-4e81-badb-57cda5fda364</GroupGUIDReference>
+        <AlarmEmail />
+      </User>
+      <User>
+        <GUID>37ac7166-ee80-4985-b901-1e3ec5ffb4c2</GUID>
+        <UserName>josht</UserName>
+        <UserType>USER_TYPE_REGULAR</UserType>
+        <PasswordHash>f57UIxhljfKaxaqm+vrNOg==</PasswordHash>
+        <UserOrGroupPermission>
+          <PermissionBits>0</PermissionBits>
+        </UserOrGroupPermission>
+        <GroupReference>DEMO ADMINS</GroupReference>
+        <GroupGUIDReference>bcea9e9f-f2f0-4e81-badb-57cda5fda364</GroupGUIDReference>
+        <AlarmEmail />
+      </User>
+      <User>
+        <GUID>d75d96e6-8434-461e-a747-c4a0d93fe557</GUID>
+        <UserName>DemoUser</UserName>
+        <UserType>USER_TYPE_REGULAR</UserType>
+        <PasswordHash>lzfWX8yjIotBdaTXP4iTDA==</PasswordHash>
+        <UserOrGroupPermission>
+          <PermissionBits>16777216</PermissionBits>
+        </UserOrGroupPermission>
+        <GroupReference>DEMO USERS</GroupReference>
+        <GroupGUIDReference>927893ea-16fb-4c16-9698-7d607709f3db</GroupGUIDReference>
+        <AlarmEmail />
+      </User>
+      <User>
+        <GUID>928d27ef-f42d-4d36-b3dd-beb25aedbb32</GUID>
+        <UserName>Luke.Leblond</UserName>
+        <UserType>USER_TYPE_REGULAR</UserType>
+        <PasswordHash>8A41f1/1P1X+5TMiSTZa7Q==</PasswordHash>
+        <UserOrGroupPermission>
+          <PermissionBits>0</PermissionBits>
+        </UserOrGroupPermission>
+        <GroupReference>DEMO ADMINS</GroupReference>
+        <GroupGUIDReference>bcea9e9f-f2f0-4e81-badb-57cda5fda364</GroupGUIDReference>
+        <AlarmEmail />
+      </User>
+      <User>
+        <GUID>ea39e548-1437-45bc-939f-467b01ee4a7b</GUID>
+        <UserName>Jen.Hasselbeck</UserName>
+        <UserType>USER_TYPE_REGULAR</UserType>
+        <PasswordHash>5g8OEhx3xi+VIfFFXaur6A==</PasswordHash>
+        <UserOrGroupPermission>
+          <PermissionBits>0</PermissionBits>
+        </UserOrGroupPermission>
+        <GroupReference>DEMO ADMINS</GroupReference>
+        <GroupGUIDReference>bcea9e9f-f2f0-4e81-badb-57cda5fda364</GroupGUIDReference>
+        <AlarmEmail />
+      </User>
+      <User>
+        <GUID>1a64d3a1-f90e-456d-8011-5b9b4a17a6d7</GUID>
+        <UserName>Test.User1</UserName>
+        <UserType>USER_TYPE_REGULAR</UserType>
+        <PasswordHash>c6v7twNrAgDGkd2ZK6VBWQ==</PasswordHash>
+        <UserOrGroupPermission>
+          <PermissionBits>0</PermissionBits>
+        </UserOrGroupPermission>
+        <GroupReference>DEMO ADMINS</GroupReference>
+        <GroupGUIDReference>bcea9e9f-f2f0-4e81-badb-57cda5fda364</GroupGUIDReference>
+        <AlarmEmail />
+      </User>
+      <User>
+        <GUID>4f64bb4a-0598-428b-a239-171089718d10</GUID>
+        <UserName>User.JenHass</UserName>
+        <UserType>USER_TYPE_REGULAR</UserType>
+        <PasswordHash>BhQtqqAiH+qmjZCesuugbw==</PasswordHash>
+        <UserOrGroupPermission>
+          <PermissionBits>1</PermissionBits>
+        </UserOrGroupPermission>
+        <GroupReference>DEMO USERS</GroupReference>
+        <GroupGUIDReference>927893ea-16fb-4c16-9698-7d607709f3db</GroupGUIDReference>
+        <AlarmEmail />
+      </User>
+      <User>
+        <GUID>a4a8fe31-23e7-4be2-8ac4-7f84b407be46</GUID>
+        <UserName>Josh Tolbert</UserName>
+        <UserType>USER_TYPE_ACTIVE_DIRECTORY</UserType>
+        <PasswordHash>zj+iuAkUrGgmn9XbrcrUaw==</PasswordHash>
+        <UserOrGroupPermission>
+          <PermissionBits>0</PermissionBits>
+        </UserOrGroupPermission>
+        <GroupReference>DEMO ADMINS</GroupReference>
+        <GroupGUIDReference>bcea9e9f-f2f0-4e81-badb-57cda5fda364</GroupGUIDReference>
+        <AlarmEmail />
+      </User>
+      <User>
+        <GUID>66929e8b-10ec-49fb-9fd7-dd8c6554b4c0</GUID>
+        <UserName>testuser</UserName>
+        <UserType>USER_TYPE_REGULAR</UserType>
+        <PasswordHash>Qs7boDEyak0hCME9lL6XIg==</PasswordHash>
+        <UserOrGroupPermission>
+          <PermissionBits>0</PermissionBits>
+        </UserOrGroupPermission>
+        <GroupReference>DEMO USERS</GroupReference>
+        <GroupGUIDReference>927893ea-16fb-4c16-9698-7d607709f3db</GroupGUIDReference>
+        <AlarmEmail />
+      </User>
+      <User>
+        <GUID>23d18889-f22a-427c-acc6-8d879d32c1cc</GUID>
+        <UserName>detect</UserName>
+        <UserType>USER_TYPE_REGULAR</UserType>
+        <PasswordHash>RYHeRdjfqiQ1HKFzFDPh/A==</PasswordHash>
+        <UserOrGroupPermission>
+          <PermissionBits>0</PermissionBits>
+        </UserOrGroupPermission>
+        <GroupReference>DEMO ADMINS</GroupReference>
+        <GroupGUIDReference>bcea9e9f-f2f0-4e81-badb-57cda5fda364</GroupGUIDReference>
+        <AlarmEmail />
+      </User>
+      <User>
+        <GUID>c6b75137-6918-4ec8-aec1-9cdfe44f920f</GUID>
+        <UserName>Ray Leblond</UserName>
+        <UserType>USER_TYPE_REGULAR</UserType>
+        <PasswordHash>eogv4Euqq7Ni5Yazzlw0MA==</PasswordHash>
+        <UserOrGroupPermission>
+          <PermissionBits>16692</PermissionBits>
+        </UserOrGroupPermission>
+        <GroupReference>DEMO ADMINS</GroupReference>
+        <GroupGUIDReference>bcea9e9f-f2f0-4e81-badb-57cda5fda364</GroupGUIDReference>
+        <AlarmEmail />
+      </User>
+      <User>
+        <GUID>fa7a896f-c8bc-4d4f-ae8a-781c8f4b7056</GUID>
+        <UserName>Johnny User</UserName>
+        <UserType>USER_TYPE_REGULAR</UserType>
+        <PasswordHash>FpDLcC4bAC00Y4lreNfQ4g==</PasswordHash>
+        <UserOrGroupPermission>
+          <PermissionBits>0</PermissionBits>
+        </UserOrGroupPermission>
+        <GroupReference>New Group</GroupReference>
+        <GroupGUIDReference>1def6528-f437-462a-85cd-58ff5fba9aed</GroupGUIDReference>
+        <AlarmEmail />
+      </User>
+      <User>
+        <GUID>8fe111ea-3d5e-445e-9654-c0b6fe62a3ec</GUID>
+        <UserName>Kraig Newkirk</UserName>
+        <UserType>USER_TYPE_REGULAR</UserType>
+        <PasswordHash>p8gFdlGplJXZ9JtvSaCh2g==</PasswordHash>
+        <UserOrGroupPermission>
+          <PermissionBits>0</PermissionBits>
+        </UserOrGroupPermission>
+        <GroupReference>DEMO ADMINS</GroupReference>
+        <GroupGUIDReference>bcea9e9f-f2f0-4e81-badb-57cda5fda364</GroupGUIDReference>
+        <AlarmEmail />
+      </User>
+      <User>
+        <GUID>c02bb40e-d8d2-4b73-bb0e-8ba1c6a98e13</GUID>
+        <UserName>Evelin Sosa</UserName>
+        <UserType>USER_TYPE_REGULAR</UserType>
+        <PasswordHash>9NXr83T6GG5/7MjqDdtpgA==</PasswordHash>
+        <UserOrGroupPermission>
+          <PermissionBits>0</PermissionBits>
+        </UserOrGroupPermission>
+        <GroupReference>New Group</GroupReference>
+        <GroupGUIDReference>1def6528-f437-462a-85cd-58ff5fba9aed</GroupGUIDReference>
+        <AlarmEmail />
+      </User>
+      <User>
+        <GUID>3448d891-f4dc-4333-acfc-72057617a7d3</GUID>
+        <UserName />
+        <UserType>USER_TYPE_REGULAR</UserType>
+        <PasswordHash>DiIMVRUbcRAi6j78F/L16w==</PasswordHash>
+        <UserOrGroupPermission>
+          <PermissionBits>0</PermissionBits>
+        </UserOrGroupPermission>
+        <GroupReference>DEMO ADMINS</GroupReference>
+        <GroupGUIDReference>bcea9e9f-f2f0-4e81-badb-57cda5fda364</GroupGUIDReference>
+        <AlarmEmail />
+      </User>
+      <User>
+        <GUID>b4108298-8d22-46f3-8833-89f0768506fa</GUID>
+        <UserName>Alfred R</UserName>
+        <UserType>USER_TYPE_REGULAR</UserType>
+        <PasswordHash>DDsHn9WD7yp0NKCisyMmCg==</PasswordHash>
+        <UserOrGroupPermission>
+          <PermissionBits>0</PermissionBits>
+        </UserOrGroupPermission>
+        <GroupReference>DEMO ADMINS</GroupReference>
+        <GroupGUIDReference>bcea9e9f-f2f0-4e81-badb-57cda5fda364</GroupGUIDReference>
+        <AlarmEmail />
+      </User>
+      <User>
+        <GUID>2493a9a5-0125-4cfa-9a2f-9b7357fc6aa8</GUID>
+        <UserName>Alfred Ramirez</UserName>
+        <UserType>USER_TYPE_ACTIVE_DIRECTORY</UserType>
+        <PasswordHash>sLhg4mglvcd5ouMnTwM1UA==</PasswordHash>
+        <UserOrGroupPermission>
+          <PermissionBits>0</PermissionBits>
+        </UserOrGroupPermission>
+        <GroupReference>DEMO ADMINS</GroupReference>
+        <GroupGUIDReference>bcea9e9f-f2f0-4e81-badb-57cda5fda364</GroupGUIDReference>
+        <AlarmEmail />
+      </User>
+      <User>
+        <GUID>0dee2d1b-bfe9-4ab6-96ce-e4fe64b65d1a</GUID>
+        <UserName>Test User</UserName>
+        <UserType>USER_TYPE_REGULAR</UserType>
+        <PasswordHash>Tu4f7mgBrD4DT59k0TabCw==</PasswordHash>
+        <UserOrGroupPermission>
+          <PermissionBits>2016</PermissionBits>
+        </UserOrGroupPermission>
+        <GroupReference>DEMO USERS</GroupReference>
+        <GroupGUIDReference>927893ea-16fb-4c16-9698-7d607709f3db</GroupGUIDReference>
+        <AlarmEmail />
+      </User>
+      <User>
+        <GUID>abe26755-503d-4d12-a60c-eb99cfce8e7c</GUID>
+        <UserName>admin2</UserName>
+        <UserType>USER_TYPE_REGULAR</UserType>
+        <PasswordHash>xWHtj0zy0/LhnE8ciYz7yw==</PasswordHash>
+        <UserOrGroupPermission>
+          <PermissionBits>0</PermissionBits>
+        </UserOrGroupPermission>
+        <GroupReference>DEMO ADMINS</GroupReference>
+        <GroupGUIDReference>bcea9e9f-f2f0-4e81-badb-57cda5fda364</GroupGUIDReference>
+        <AlarmEmail />
+      </User>
+      <User>
+        <GUID>4f328829-88a3-4f67-8ede-d0aaee8f115c</GUID>
+        <UserName>kraign</UserName>
+        <UserType>USER_TYPE_REGULAR</UserType>
+        <PasswordHash>2BDjD8lfMBEzOgbHMg7+JQ==</PasswordHash>
+        <UserOrGroupPermission>
+          <PermissionBits>0</PermissionBits>
+        </UserOrGroupPermission>
+        <GroupReference>DEMO ADMINS</GroupReference>
+        <GroupGUIDReference>bcea9e9f-f2f0-4e81-badb-57cda5fda364</GroupGUIDReference>
+        <AlarmEmail />
+      </User>
+      <User>
+        <GUID>9d1fa070-d2b3-463f-b8fd-fbcdfb24371a</GUID>
+        <UserName>Mikel</UserName>
+        <UserType>USER_TYPE_REGULAR</UserType>
+        <PasswordHash>tg3/4ilLc+XvuY3bqRX54g==</PasswordHash>
+        <UserOrGroupPermission>
+          <PermissionBits>0</PermissionBits>
+        </UserOrGroupPermission>
+        <GroupReference>DEMO ADMINS</GroupReference>
+        <GroupGUIDReference>bcea9e9f-f2f0-4e81-badb-57cda5fda364</GroupGUIDReference>
+        <AlarmEmail />
+      </User>
+    </UserList>
+  </Users>
+  <Groups>
+    <GroupList>
+      <Group>
+        <Name>DEMO ADMINS</Name>
+        <GUID>bcea9e9f-f2f0-4e81-badb-57cda5fda364</GUID>
+        <UserOrGroupPermission>
+          <PermissionBits>63120763528397695</PermissionBits>
+        </UserOrGroupPermission>
+        <ControllingSiteAdministrator>CONTROLLING_SITE_ADMINISTRATOR_NONE</ControllingSiteAdministrator>
+      </Group>
+      <Group>
+        <Name>DEMO USERS</Name>
+        <GUID>927893ea-16fb-4c16-9698-7d607709f3db</GUID>
+        <UserOrGroupPermission>
+          <PermissionBits>1</PermissionBits>
+        </UserOrGroupPermission>
+        <ControllingSiteAdministrator>CONTROLLING_SITE_ADMINISTRATOR_NONE</ControllingSiteAdministrator>
+      </Group>
+      <Group>
+        <Name>New Group</Name>
+        <GUID>1def6528-f437-462a-85cd-58ff5fba9aed</GUID>
+        <UserOrGroupPermission>
+          <PermissionBits>16</PermissionBits>
+        </UserOrGroupPermission>
+        <ControllingSiteAdministrator>CONTROLLING_SITE_ADMINISTRATOR_NONE</ControllingSiteAdministrator>
+      </Group>
+    </GroupList>
+  </Groups>
+  <GlobalLocations>
+    <GlobalLocationList>
+      <GlobalLocation>
+        <Location>Leverage Riverside Office</Location>
+        <Latitude>34.0024967</Latitude>
+        <Longitude>-117.34034810000003</Longitude>
+        <Range>-705670.58823529445</Range>
+        <Tilt>0</Tilt>
+        <Heading>0</Heading>
+      </GlobalLocation>
+      <GlobalLocation>
+        <Location>Leverage Woodinville Office</Location>
+        <Latitude>47.764925002307038</Latitude>
+        <Longitude>-122.15456399490658</Longitude>
+        <Range>353135.29411764722</Range>
+        <Tilt>0</Tilt>
+        <Heading>0</Heading>
+      </GlobalLocation>
+      <GlobalLocation>
+        <Location>Riverside Office</Location>
+        <Latitude>34.002624104025323</Latitude>
+        <Longitude>-117.34010354162524</Longitude>
+        <Range>-705670.58823529445</Range>
+        <Tilt>0</Tilt>
+        <Heading>0</Heading>
+      </GlobalLocation>
+      <GlobalLocation>
+        <Location>Columbia and the 215</Location>
+        <Latitude>34.001217190403345</Latitude>
+        <Longitude>-117.34498120615548</Longitude>
+        <Range>-352735.29411764722</Range>
+        <Tilt>0</Tilt>
+        <Heading>0</Heading>
+      </GlobalLocation>
+      <GlobalLocation>
+        <Location>Hunter Hobby Park</Location>
+        <Latitude>33.999484997540463</Latitude>
+        <Longitude>-117.34064658627754</Longitude>
+        <Range>200</Range>
+        <Tilt>0</Tilt>
+        <Heading>0</Heading>
+      </GlobalLocation>
+    </GlobalLocationList>
+  </GlobalLocations>
+  <ApplianceLocation>
+    <Appliance1>10.230.10.225</Appliance1>
+    <Appliance2 />
+  </ApplianceLocation>
+  <FolderLocations>
+    <IncidentsFolder />
+    <IncidentsFolderList>
+      <IncidentFolderItem>
+        <Name>DEMO LIBRARY</Name>
+        <Path>\\10.230.10.225\demo incident library2</Path>
+      </IncidentFolderItem>
+      <IncidentFolderItem>
+        <Name>Test1</Name>
+        <Path>\\10.230.10.225\demo incident library3</Path>
+      </IncidentFolderItem>
+      <IncidentFolderItem>
+        <Name />
+        <Path />
+      </IncidentFolderItem>
+      <IncidentFolderItem>
+        <Name>BriefCam</Name>
+        <Path>\\10.230.10.225\Briefcam\</Path>
+      </IncidentFolderItem>
+      <IncidentFolderItem>
+        <Name />
+        <Path />
+      </IncidentFolderItem>
+      <IncidentFolderItem>
+        <Name />
+        <Path />
+      </IncidentFolderItem>
+      <IncidentFolderItem>
+        <Name />
+        <Path />
+      </IncidentFolderItem>
+      <IncidentFolderItem>
+        <Name />
+        <Path />
+      </IncidentFolderItem>
+      <IncidentFolderItem>
+        <Name />
+        <Path />
+      </IncidentFolderItem>
+      <IncidentFolderItem>
+        <Name />
+        <Path />
+      </IncidentFolderItem>
+      <IncidentFolderItem>
+        <Name />
+        <Path />
+      </IncidentFolderItem>
+      <IncidentFolderItem>
+        <Name />
+        <Path />
+      </IncidentFolderItem>
+      <IncidentFolderItem>
+        <Name />
+        <Path />
+      </IncidentFolderItem>
+      <IncidentFolderItem>
+        <Name />
+        <Path />
+      </IncidentFolderItem>
+      <IncidentFolderItem>
+        <Name />
+        <Path />
+      </IncidentFolderItem>
+      <IncidentFolderItem>
+        <Name />
+        <Path />
+      </IncidentFolderItem>
+    </IncidentsFolderList>
+  </FolderLocations>
+  <OdbcLocations>
+    <OdbcConnectionAuditLog>database=LeverageAuditLog;driver=SQL Server;server=10.230.50.20\AUDITLOG;uid=sa;pwd=L3v3r@g3</OdbcConnectionAuditLog>
+  </OdbcLocations>
+  <NTPServers>
+    <NTPServerList>
+      <string>time-a.nist.gov</string>
+      <string>10.230.10.225</string>
+    </NTPServerList>
+  </NTPServers>
+  <EmailAddresses>
+    <GeneralLogEmail>DetectLogs@leverageis.com</GeneralLogEmail>
+    <CameraRecordingTrackerEmail>DetectCamTracker@leverageis.com</CameraRecordingTrackerEmail>
+  </EmailAddresses>
+  <SMTPSettings>
+    <EmailFrom>DetectSmart@detectsurveillance.com</EmailFrom>
+    <SmtpHost>mx1.hc4553-59.iphmx.com</SmtpHost>
+    <Port>25</Port>
+    <EnableSSL>false</EnableSSL>
+    <UserName />
+    <PasswordHash />
+    <Domain />
+  </SMTPSettings>
+  <MapSettings>
+    <MapType>MAP_TYPE_GOOGLE_MAPS</MapType>
+    <ESRIUrl>https://js.arcgis.com</ESRIUrl>
+    <OpenLayersUrlsParam>
+      <anyType xsi:type="xsd:string">http://a.tile.openstreetmap.org/${z}/${x}/${y}.png</anyType>
+      <anyType xsi:type="xsd:string">http://b.tile.openstreetmap.org/${z}/${x}/${y}.png</anyType>
+      <anyType xsi:type="xsd:string">http://c.tile.openstreetmap.org/${z}/${x}/${y}.png</anyType>
+    </OpenLayersUrlsParam>
+  </MapSettings>
+  <AlarmSettings>
+    <CameraPresetLockoutTime>600</CameraPresetLockoutTime>
+    <AlarmWindowList />
+  </AlarmSettings>
+  <AlarmScheduleProfiles>
+    <AlarmScheduleProfileArray>
+      <AlarmScheduleProfile>
+        <Name>Keith Test</Name>
+        <AlarmScheduleList>
+          <AlarmSchedule xsi:type="WeeklySchedule">
+            <Name>SightLogix</Name>
+            <StartTime>2018-05-02T17:00:00</StartTime>
+            <EndTime>2018-05-02T08:00:00</EndTime>
+            <SchedulingRange>
+              <StartDate>1753-01-01T00:00:00</StartDate>
+              <EndDate>9998-12-31T00:00:00</EndDate>
+            </SchedulingRange>
+            <Days>
+              <DayOfWeek>Monday</DayOfWeek>
+              <DayOfWeek>Wednesday</DayOfWeek>
+              <DayOfWeek>Friday</DayOfWeek>
+              <DayOfWeek>Tuesday</DayOfWeek>
+              <DayOfWeek>Thursday</DayOfWeek>
+            </Days>
+          </AlarmSchedule>
+          <AlarmSchedule xsi:type="WeeklySchedule">
+            <Name>Weekends</Name>
+            <StartTime>2018-05-02T00:00:00</StartTime>
+            <EndTime>2018-05-02T23:59:59</EndTime>
+            <SchedulingRange>
+              <StartDate>1753-01-01T00:00:00</StartDate>
+              <EndDate>9998-12-31T00:00:00</EndDate>
+            </SchedulingRange>
+            <Days>
+              <DayOfWeek>Sunday</DayOfWeek>
+              <DayOfWeek>Saturday</DayOfWeek>
+            </Days>
+          </AlarmSchedule>
+          <AlarmSchedule xsi:type="SingleSchedule">
+            <Name>Test1</Name>
+            <StartTime>2024-05-10T08:00:00-07:00</StartTime>
+            <EndTime>2024-05-10T17:00:00-07:00</EndTime>
+            <Date>2024-05-10T00:00:00-07:00</Date>
+          </AlarmSchedule>
+          <AlarmSchedule xsi:type="SimpleRepeatingSchedule">
+            <Name>Test2</Name>
+            <StartTime>2024-05-10T08:00:00-07:00</StartTime>
+            <EndTime>2024-05-10T17:00:00-07:00</EndTime>
+            <SchedulingRange>
+              <StartDate>2024-05-10T08:16:45.4789426-07:00</StartDate>
+              <EndDate>2024-05-10T08:16:45.4789426-07:00</EndDate>
+            </SchedulingRange>
+            <DaysBetween>7</DaysBetween>
+          </AlarmSchedule>
+          <AlarmSchedule xsi:type="WeeklySchedule">
+            <Name>Test3</Name>
+            <StartTime>2024-05-10T08:00:00-07:00</StartTime>
+            <EndTime>2024-05-10T17:00:00-07:00</EndTime>
+            <SchedulingRange>
+              <StartDate>2024-05-10T08:19:14.1761527-07:00</StartDate>
+              <EndDate>2024-05-10T08:19:14.1761527-07:00</EndDate>
+            </SchedulingRange>
+            <Days>
+              <DayOfWeek>Monday</DayOfWeek>
+              <DayOfWeek>Wednesday</DayOfWeek>
+              <DayOfWeek>Friday</DayOfWeek>
+            </Days>
+          </AlarmSchedule>
+          <AlarmSchedule xsi:type="MonthlySchedule">
+            <Name>Test5</Name>
+            <StartTime>2024-05-10T08:00:00-07:00</StartTime>
+            <EndTime>2024-05-10T17:00:00-07:00</EndTime>
+            <SchedulingRange>
+              <StartDate>2024-05-10T08:20:25.3228062-07:00</StartDate>
+              <EndDate>2024-05-10T08:20:25.3228062-07:00</EndDate>
+            </SchedulingRange>
+            <DayOfMonth>5</DayOfMonth>
+          </AlarmSchedule>
+          <AlarmSchedule xsi:type="YearlySchedule">
+            <Name>Test6</Name>
+            <StartTime>2024-05-10T08:00:00-07:00</StartTime>
+            <EndTime>2024-05-10T17:00:00-07:00</EndTime>
+            <SchedulingRange>
+              <StartDate>2024-05-10T08:21:05.4934739-07:00</StartDate>
+              <EndDate>2024-05-10T08:21:05.4934739-07:00</EndDate>
+            </SchedulingRange>
+            <DayOfMonth>5</DayOfMonth>
+            <Month>5</Month>
+          </AlarmSchedule>
+        </AlarmScheduleList>
+      </AlarmScheduleProfile>
+      <AlarmScheduleProfile>
+        <Name>Summer Day Shift</Name>
+        <AlarmScheduleList>
+          <AlarmSchedule xsi:type="WeeklySchedule">
+            <Name>Daily AM</Name>
+            <StartTime>2017-06-22T07:00:00</StartTime>
+            <EndTime>2017-06-22T12:00:00</EndTime>
+            <SchedulingRange>
+              <StartDate>2017-07-01T00:00:00</StartDate>
+              <EndDate>2017-08-31T00:00:00</EndDate>
+            </SchedulingRange>
+            <Days>
+              <DayOfWeek>Monday</DayOfWeek>
+              <DayOfWeek>Wednesday</DayOfWeek>
+              <DayOfWeek>Friday</DayOfWeek>
+              <DayOfWeek>Tuesday</DayOfWeek>
+              <DayOfWeek>Thursday</DayOfWeek>
+            </Days>
+          </AlarmSchedule>
+          <AlarmSchedule xsi:type="WeeklySchedule">
+            <Name>Daily PM</Name>
+            <StartTime>2017-06-22T13:00:00</StartTime>
+            <EndTime>2017-06-22T17:00:00-07:00</EndTime>
+            <SchedulingRange>
+              <StartDate>2017-07-01T00:00:00</StartDate>
+              <EndDate>2017-08-31T00:00:00</EndDate>
+            </SchedulingRange>
+            <Days>
+              <DayOfWeek>Monday</DayOfWeek>
+              <DayOfWeek>Wednesday</DayOfWeek>
+              <DayOfWeek>Friday</DayOfWeek>
+              <DayOfWeek>Tuesday</DayOfWeek>
+              <DayOfWeek>Thursday</DayOfWeek>
+            </Days>
+          </AlarmSchedule>
+        </AlarmScheduleList>
+      </AlarmScheduleProfile>
+      <AlarmScheduleProfile>
+        <Name>Always On Test</Name>
+        <AlarmScheduleList>
+          <AlarmSchedule xsi:type="WeeklySchedule">
+            <Name>Always</Name>
+            <StartTime>2018-05-02T00:00:00</StartTime>
+            <EndTime>2018-05-02T23:59:59</EndTime>
+            <SchedulingRange>
+              <StartDate>1753-01-01T00:00:00</StartDate>
+              <EndDate>9998-12-31T00:00:00</EndDate>
+            </SchedulingRange>
+            <Days>
+              <DayOfWeek>Monday</DayOfWeek>
+              <DayOfWeek>Wednesday</DayOfWeek>
+              <DayOfWeek>Friday</DayOfWeek>
+              <DayOfWeek>Sunday</DayOfWeek>
+              <DayOfWeek>Tuesday</DayOfWeek>
+              <DayOfWeek>Thursday</DayOfWeek>
+              <DayOfWeek>Saturday</DayOfWeek>
+            </Days>
+          </AlarmSchedule>
+        </AlarmScheduleList>
+      </AlarmScheduleProfile>
+      <AlarmScheduleProfile>
+        <Name>Entrance</Name>
+        <AlarmScheduleList>
+          <AlarmSchedule xsi:type="WeeklySchedule">
+            <Name>busness hours</Name>
+            <StartTime>2018-05-10T08:00:00-07:00</StartTime>
+            <EndTime>2018-05-10T17:00:00-07:00</EndTime>
+            <SchedulingRange>
+              <StartDate>2018-05-09T00:00:00</StartDate>
+              <EndDate>2018-06-29T00:00:00</EndDate>
+            </SchedulingRange>
+            <Days>
+              <DayOfWeek>Monday</DayOfWeek>
+              <DayOfWeek>Wednesday</DayOfWeek>
+              <DayOfWeek>Friday</DayOfWeek>
+              <DayOfWeek>Tuesday</DayOfWeek>
+              <DayOfWeek>Thursday</DayOfWeek>
+            </Days>
+          </AlarmSchedule>
+        </AlarmScheduleList>
+      </AlarmScheduleProfile>
+      <AlarmScheduleProfile xsi:nil="true" />
+      <AlarmScheduleProfile xsi:nil="true" />
+      <AlarmScheduleProfile xsi:nil="true" />
+      <AlarmScheduleProfile xsi:nil="true" />
+      <AlarmScheduleProfile xsi:nil="true" />
+      <AlarmScheduleProfile xsi:nil="true" />
+      <AlarmScheduleProfile xsi:nil="true" />
+      <AlarmScheduleProfile xsi:nil="true" />
+      <AlarmScheduleProfile xsi:nil="true" />
+      <AlarmScheduleProfile xsi:nil="true" />
+      <AlarmScheduleProfile xsi:nil="true" />
+    </AlarmScheduleProfileArray>
+  </AlarmScheduleProfiles>
+  <Signature xmlns="http://www.w3.org/2000/09/xmldsig#">
+    <SignedInfo>
+      <CanonicalizationMethod Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315" />
+      <SignatureMethod Algorithm="http://www.w3.org/2001/04/xmldsig-more#rsa-sha256" />
+      <Reference URI="">
+        <Transforms>
+          <Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature" />
+        </Transforms>
+        <DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256" />
+        <DigestValue>/078v1lGoiK+UcdsoJAIV3hh4eRwV0mzDOT8YywF+04=</DigestValue>
+      </Reference>
+    </SignedInfo>
+    <SignatureValue>PX5n9jSN41ByD8+eU5Z12jmz4pcsf2Jw3p//JI6wEu93c17br1+G0xvXPsFgHN7G0u6s8helJ5J4RChGma/RAjBIH8lIyXjnZyng7jvgzv0xdPacktLvHA99NU0lmjk6Leomg4pLWBSURhzfxm7W1PSJqByygZZ9Ehz3wRPv9QQ=</SignatureValue>
+  </Signature>
+</Database>

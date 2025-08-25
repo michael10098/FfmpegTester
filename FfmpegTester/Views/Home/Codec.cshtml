@@ -1,0 +1,26 @@
+﻿@model FfmpegTester.Models.CodecModel
+
+@{
+    await Html.RenderPartialAsync("_Style");
+}
+
+@using (Html.BeginForm("Codec", "Home", FormMethod.Post))
+{
+    @Html.HiddenFor(model => Model.PreviousUrl);
+    
+    <p>Select a VCodec for ffmpeg to use:
+    @Html.DropDownListFor(model => model.VcodecItemSelected, Model.VcodecItems)
+    </p>
+
+    <p>Select a ACodec for ffmpeg to use:
+    @Html.DropDownListFor(model => model.AcodecItemSelected, Model.AcodecItems)
+    @Html.ValidationMessageFor(model => model.AcodecItemSelected)
+    </p>
+
+    <p>
+        If this is checked, then we will use DASH:
+        @Html.CheckBoxFor(model => model.DASHChecked)
+    </p>
+
+    <button type="submit">Submit</button>
+}

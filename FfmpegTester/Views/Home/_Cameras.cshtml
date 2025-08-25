@@ -1,0 +1,49 @@
+﻿@model IEnumerable<FfmpegTester.Models.CameraDescriptor>
+
+<table>
+    <tr class="rowcolor">
+        <td>Camera</td>
+        <td>Start or Stop</td>
+        <td>Ffmpeg arguments or View camera</td>
+    </tr>
+    @foreach (var item in Model)
+    {
+        <tr>
+            <td>@Html.DisplayFor(a => item.Name)</td>
+            <td>
+                @if (item.Started)
+                {
+                    <input type="button" value="Stop Camera" onclick="stopCamera('@Html.DisplayFor(a => item.GuidString)', @(item.Quality ? "true" : "false"));">
+                }
+                else
+                {
+                    <input type="button" value="Start Camera" onclick="startCamera('@Html.DisplayFor(a => item.GuidString)', @(item.Quality ? "true" : "false"));">
+                }
+            </td>
+            @if (item.Started)
+            {
+                <td>
+                    <p>
+                        @{string cameraPath = item.GuidString + "_" + (item.Quality ? "Q" : "M");}
+                        @if (item.UseDASH == false)
+                        {
+                            <input type="submit" value="View" onclick="location.href='@Url.Action("Player", "Home", new {CameraName=item.Name, CameraPath=cameraPath})';" />
+                            <p>VCodec: @(item.VCodec), ACodec: @(item.ACodec), UseDASH: false</p>
+                        }
+                        else
+                        {
+                            <input type="submit" value="View" onclick="location.href='@Url.Action("PlayDash", "Home", new {CameraName=item.Name, CameraPath=cameraPath})';" />
+                            <p>VCodec: @(item.VCodec), ACodec: @(item.ACodec), UseDASH: true</p>
+                        }
+                    </p>
+                </td>
+            }
+            else
+            {
+                <td>
+                    <p>ffmpeg @item.FfmpegArguments</p>
+                </td>
+            }
+        </tr>
+    }
+</table>
